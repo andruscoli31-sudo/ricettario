@@ -43,6 +43,7 @@ export function calcolaNutrienti(
   const simili = new Set<string>()
   const stimate = new Set<string>()
   const aPiacere = new Set<string>()
+  const piccoli: string[] = []
   const pesate: { grammi: number; forma: FormaCompleta }[] = []
 
   for (const riga of ricetta.gruppi.flatMap((g) => g.righe)) {
@@ -58,13 +59,19 @@ export function calcolaNutrienti(
     }
     if (peso.conversione === 'stimata' || quota < 1) stimate.add(forma.nome)
     const edibile = riga.peso === 'lordo' ? (forma.parteEdibile ?? 1) : 1
-    if (!forma.nutrienti || !forma.collegamento) mancanti.push(`${forma.nome}: valori nutrizionali non collegati`)
+    if (!forma.nutrienti || !forma.collegamento) { /* si valuta sotto, quando il peso totale è noto */ }
     else if (forma.collegamento.corrispondenza === 'da_rivedere') daRivedere.add(forma.nome)
     else if (forma.collegamento.corrispondenza === 'simile') simili.add(forma.nome)
     pesate.push({ grammi: peso.grammi * quota * edibile, forma })
   }
 
   const pesoTotale = pesate.reduce((s, p) => s + p.grammi, 0)
+  const senzaDati = new Map<string, number>()
+  for (const { grammi, forma } of pesate) if (!forma.nutrienti || !forma.collegamento) senzaDati.set(forma.nome, (senzaDati.get(forma.nome) ?? 0) + grammi)
+  const pesoSenzaDati = [...senzaDati.values()].reduce((s, g) => s + g, 0)
+  // Fino all'1% del peso la mancanza sposta poco il totale: il valore resta una stima, dichiarata. Oltre, è incompleto.
+  if (pesoSenzaDati <= pesoTotale * 0.01) piccoli.push(...senzaDati.keys())
+  else mancanti.push(...[...senzaDati.keys()].map((n) => `${n}: valori nutrizionali non collegati`))
   const totali = {} as Record<Nutriente, Totale>
   for (const n of nutrienti) {
     let somma = 0, coperto = 0, tracce = false
@@ -93,13 +100,14 @@ export function calcolaNutrienti(
   const incompleta = mancanti.length > 0 || daRivedere.size > 0 || minima < 0.95
   if (simili.size) motivi.push(`Alimento simile, non identico, nella fonte: ${[...simili].join(', ')}`)
   if (stimate.size) motivi.push(`Peso consumato stimato: ${[...stimate].join(', ')}`)
+  if (piccoli.length) motivi.push(`Non conteggiati perché senza dati, meno dell’1% del peso: ${piccoli.join(', ')}`)
   if (aPiacere.size) motivi.push(`Non conteggiati perché "q.b.": ${[...aPiacere].join(', ')}`)
 
   return {
     ricetta: totali,
     porzione: dividi(ricetta.porzioni),
     per100g: ricetta.resa ? dividi(ricetta.resa.grammi / 100) : null,
-    affidabilita: incompleta ? 'incompleta' : simili.size || stimate.size || aPiacere.size ? 'stimata' : 'buona',
+    affidabilita: incompleta ? 'incompleta' : simili.size || stimate.size || aPiacere.size || piccoli.length ? 'stimata' : 'buona',
     motivi: motivi.length ? motivi : ['Tutti gli ingredienti hanno un peso dichiarato e una corrispondenza esatta nella fonte'],
   }
 }

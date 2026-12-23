@@ -1,56 +1,157 @@
 {
   "cerca": {
-    "spaghetti-aglio-olio": "spaghetti aglio olio peperoncino",
-    "risotto-allo-zafferano": "risotto alla milanese",
-    "pasta-e-fagioli": "pasta e fagioli",
-    "minestrone-di-verdure": "minestrone soup",
-    "parmigiana-di-melanzane": "parmigiana di melanzane",
-    "pesto-di-basilico": "pesto genovese basil sauce",
-    "pollo-alla-cacciatora": "pollo alla cacciatora",
-    "crema-pasticcera": "crème pâtissière",
-    "panna-cotta-ai-frutti": "panna cotta strawberry",
-    "gazpacho-andaluz": "gazpacho andaluz",
-    "gambas-al-ajillo": "gambas al ajillo",
-    "paella-de-verduras": "paella verduras vegetable",
-    "ratatouille": "ratatouille dish",
-    "omelette-alle-erbe": "omelette fines herbes",
-    "vinaigrette": "vinaigrette dressing",
-    "soupe-a-l-oignon": "soupe à l'oignon gratinée",
-    "crepes-dolci": "crêpes sucre plate",
-    "insalata-greca": "greek salad horiatiki",
-    "tzatziki": "tzatziki",
-    "tabbule": "tabbouleh",
-    "falafel": "falafel balls plate",
-    "mujaddara": "mujaddara",
-    "limonata-alla-menta": "mint lemonade",
-    "mercimek-corbasi": "mercimek çorbası",
-    "menemen": "menemen eggs",
-    "shakshuka": "shakshuka",
-    "couscous-alle-verdure": "couscous sept légumes",
-    "te-alla-menta": "moroccan mint tea glass",
-    "dal-tadka": "dal tadka",
-    "chana-masala": "chana masala",
-    "raita-di-cetriolo": "cucumber raita",
-    "lassi-al-mango": "mango lassi",
-    "chapati": "chapati roti",
-    "palak-paneer": "palak paneer",
-    "gaeng-khiao-wan": "green curry chicken Thai",
-    "fanqie-chao-jidan": "番茄炒蛋",
-    "dan-chao-fan": "egg fried rice",
-    "pai-huanggua": "smashed cucumber salad chinese",
-    "misoshiru": "miso soup tofu",
-    "oyakodon": "oyakodon",
-    "bibimbap": "bibimbap",
-    "goi-cuon": "gỏi cuốn",
-    "guacamole": "guacamole bowl",
-    "pico-de-gallo": "pico de gallo salsa",
-    "jollof-rice": "jollof rice",
-    "misir-wat": "misir wot lentils Ethiopian",
-    "gulyas": "gulyásleves",
-    "scones": "scones cream jam",
-    "pancakes": "blueberry pancakes stack",
-    "pao-de-queijo": "pão de queijo",
-    "quinoa-con-verdure": "quinoa salad"
+    "spaghetti-aglio-olio": [
+      "aglio olio peperoncino",
+      "spaghetti aglio olio"
+    ],
+    "minestrone-di-verdure": [
+      "Category:Minestrone",
+      "minestrone"
+    ],
+    "parmigiana-di-melanzane": [
+      "parmigiana melanzane",
+      "Category:Parmigiana"
+    ],
+    "pesto-di-basilico": [
+      "pesto genovese",
+      "Category:Pesto"
+    ],
+    "pollo-alla-cacciatora": [
+      "pollo cacciatora",
+      "chicken cacciatore"
+    ],
+    "panna-cotta-ai-frutti": [
+      "Category:Panna cotta",
+      "panna cotta"
+    ],
+    "gazpacho-andaluz": [
+      "Category:Gazpacho",
+      "gazpacho"
+    ],
+    "gambas-al-ajillo": [
+      "Category:Gambas al ajillo"
+    ],
+    "paella-de-verduras": [
+      "vegetable paella",
+      "paella vegetariana"
+    ],
+    "ratatouille": [
+      "Category:Ratatouille",
+      "ratatouille"
+    ],
+    "omelette-alle-erbe": [
+      "omelette herbs",
+      "French omelette"
+    ],
+    "vinaigrette": [
+      "Category:Vinaigrette",
+      "vinaigrette"
+    ],
+    "crepes-dolci": [
+      "Category:Crêpes",
+      "crepes"
+    ],
+    "insalata-greca": [
+      "Category:Greek salads",
+      "horiatiki",
+      "greek salad feta"
+    ],
+    "tzatziki": [
+      "Category:Tzatziki",
+      "tzatziki"
+    ],
+    "tabbule": [
+      "Category:Tabbouleh",
+      "tabbouleh"
+    ],
+    "falafel": [
+      "Category:Falafel",
+      "falafel"
+    ],
+    "mujaddara": [
+      "mujaddara",
+      "mujadara",
+      "Category:Mujaddara"
+    ],
+    "mercimek-corbasi": [
+      "mercimek",
+      "Category:Lentil soups"
+    ],
+    "menemen": [
+      "Category:Menemen (food)",
+      "menemen egg tomato"
+    ],
+    "couscous-alle-verdure": [
+      "couscous vegetables",
+      "Category:Couscous"
+    ],
+    "te-alla-menta": [
+      "moroccan mint tea",
+      "Category:Maghrebi mint tea"
+    ],
+    "dal-tadka": [
+      "dal tadka",
+      "Category:Dal"
+    ],
+    "chana-masala": [
+      "Category:Chana masala",
+      "chana masala"
+    ],
+    "lassi-al-mango": [
+      "Category:Mango lassi"
+    ],
+    "chapati": [
+      "Category:Chapati",
+      "chapati"
+    ],
+    "fanqie-chao-jidan": [
+      "tomato scrambled eggs chinese",
+      "Category:Stir-fried tomato and scrambled eggs",
+      "番茄炒蛋"
+    ],
+    "dan-chao-fan": [
+      "Category:Yangzhou fried rice",
+      "egg fried rice"
+    ],
+    "pai-huanggua": [
+      "拍黄瓜",
+      "smashed cucumber",
+      "cucumber salad chinese garlic"
+    ],
+    "misoshiru": [
+      "Category:Miso soup",
+      "miso soup"
+    ],
+    "oyakodon": [
+      "Category:Oyakodon",
+      "oyakodon"
+    ],
+    "bibimbap": [
+      "Category:Bibimbap",
+      "bibimbap"
+    ],
+    "pico-de-gallo": [
+      "Category:Pico de gallo",
+      "pico de gallo"
+    ],
+    "misir-wat": [
+      "misir wat",
+      "injera lentils",
+      "Category:Wat (food)"
+    ],
+    "gulyas": [
+      "Category:Goulash soup",
+      "gulyásleves",
+      "goulash soup"
+    ],
+    "scones": [
+      "Category:Scones",
+      "scones"
+    ],
+    "pao-de-queijo": [
+      "Category:Pão de queijo",
+      "pão de queijo"
+    ]
   },
   "scarica": {}
 }

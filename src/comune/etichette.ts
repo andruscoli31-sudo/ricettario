@@ -30,8 +30,10 @@ export const NUTRIENTE: Partial<Record<Nutriente, { nome: string; unita: string;
   proteine: { nome: 'Proteine', unita: 'g' },
 }
 export const TEMPI = [
-  { valore: 45, nome: 'fino a 45 minuti' },
-  { valore: 90, nome: 'fino a 1 ora e mezza' },
-  { valore: 300, nome: 'fino a 5 ore' },
+  { valore: 20, nome: 'fino a 20 minuti' },
+  { valore: 40, nome: 'fino a 40 minuti' },
+  { valore: 60, nome: 'fino a 1 ora' },
+  { valore: 120, nome: 'fino a 2 ore' },
 ]
+export const NUMERO_INGREDIENTI = [5, 8, 12]
 export const elenco = (voci: string[]) => new Intl.ListFormat('it', { type: 'conjunction' }).format(voci)

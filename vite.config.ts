@@ -25,14 +25,16 @@ export default defineConfig({
         ],
       },
       workbox: {
-        // Con 5 ricette si precarica tutto il testo; dalla fase 1 le schede si salvano quando si aprono.
-        globPatterns: ['**/*.{js,css,html,svg,json}', '**/*-latin-*.woff2', 'icona-192.png'],
+        // All'avvio: l'app e l'indice. Schede e foto si salvano quando si aprono, o tutte insieme da "Uso senza rete".
+        globPatterns: ['**/*.{js,css,html,svg}', 'dati/indice.json', '**/*-latin-*.woff2', 'icona-192.png'],
         globIgnores: ['**/*latin-ext*'],
-        runtimeCaching: [{
-          urlPattern: ({ url, sameOrigin }) => sameOrigin && /\/foto\/|\.woff2$/.test(url.pathname),
-          handler: 'CacheFirst',
-          options: { cacheName: 'foto-e-caratteri', expiration: { maxEntries: 300 } },
-        }],
+        cleanupOutdatedCaches: true,
+        // I nomi dei depositi sono gli stessi di src/dati/offline.ts.
+        runtimeCaching: [
+          { urlPattern: ({ url, sameOrigin }) => sameOrigin && /\/dati\/.*\.json$/.test(url.pathname) && url.searchParams.has('v'), handler: 'CacheFirst', options: { cacheName: 'schede' } },
+          { urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname.includes('/foto/'), handler: 'CacheFirst', options: { cacheName: 'foto' } },
+          { urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname.endsWith('.woff2'), handler: 'CacheFirst', options: { cacheName: 'caratteri' } },
+        ],
       },
     }),
   ],

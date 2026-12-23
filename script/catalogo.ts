@@ -6,6 +6,7 @@ import { Categoria, Cucina, Forma, IngredienteBase, ProfiloNutrienti, Ricetta } 
 import type { FormaCompleta } from '../src/modello/schema.ts'
 import { riferimenti, righeRicetta } from '../src/logica/testo.ts'
 import { inGrammi } from '../src/logica/unita.ts'
+import { leggiDisegno } from '../src/logica/disegno.ts'
 
 export const RADICE = join(import.meta.dirname, '..')
 const leggi = (p: string): unknown => JSON.parse(readFileSync(join(RADICE, 'catalogo', p), 'utf8'))
@@ -103,7 +104,7 @@ export function controllaRicetta(
     if (x.unita === 'pezzo' && !forma.pezzo) err(`"${x.id}": manca il nome del pezzo per "${x.forma}"`)
     if (x.quantita === null) continue
     const peso = inGrammi(x.quantita, x.unita, forma)
-    if (!peso) avvisi.push(`${r.id}: "${x.id}" non convertibile in grammi`)
+    if (!peso && x.quotaConsumata?.valore !== 0) avvisi.push(`${r.id}: "${x.id}" non convertibile in grammi`)
     pesoConsumato += (peso?.grammi ?? x.normalizzata?.valore ?? 0) * (x.quotaConsumata?.valore ?? 1)
     if (['sale-fino', 'sale-grosso'].includes(x.forma) && peso && (peso.grammi * (x.quotaConsumata?.valore ?? 1)) / r.porzioni > 4) err('più di 4 g di sale per porzione')
   }
@@ -125,6 +126,20 @@ export function controllaRicetta(
     if (Math.abs(v - dichiarato) > Math.max(5, dichiarato * 0.2)) err(`${k}: dichiarati ${dichiarato} min, i passaggi ne sommano ${v}`)
   }
   if (r.fonte.tipo === 'licenza_aperta' && !r.fonte.link) err('una ricetta con licenza aperta richiede il link')
+  if (r.disegno) try { leggiDisegno(r.disegno) } catch (e) { err((e as Error).message) }
+  if (!r.sicurezza.length && r.tecniche.includes('frittura_profonda')) err('una frittura profonda richiede note di sicurezza')
+
+  // Peso finale ricavato dagli ingredienti: solo se non si cuoce e non si scarta nulla
+  if (r.resa?.origine === 'somma_ingredienti') {
+    if (r.passaggi.some((p) => p.fase === 'cottura' && !p.durata.attesa)) err('la resa non può essere la somma degli ingredienti: la ricetta si cuoce')
+    let somma = 0
+    for (const x of righe) if (x.quantita !== null) {
+      const peso = forme[x.forma] && inGrammi(x.quantita, x.unita, forme[x.forma]!)
+      if (!peso) err(`resa: "${x.id}" non è convertibile in grammi`)
+      somma += (peso?.grammi ?? 0) * (x.quotaConsumata?.valore ?? 1)
+    }
+    if (Math.abs(somma - r.resa.grammi) > 1) err(`resa ${r.resa.grammi} g, ma gli ingredienti pesano ${Math.round(somma)} g`)
+  }
   if (r.immagine) {
     const foto = join(RADICE, 'public', r.immagine.file)
     if (!r.immagine.file.startsWith('foto/')) err('le foto devono stare in public/foto')

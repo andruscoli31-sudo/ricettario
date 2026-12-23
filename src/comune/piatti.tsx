@@ -1,4 +1,4 @@
-/** Illustrazioni originali dei piatti, visti dall'alto. Riquadro 400 × 400. */
+/** Illustrazioni originali disegnate una per una. Piatti visti dall'alto, riquadro 400 × 400. */
 import type { ReactNode } from 'react'
 
 /** Numeri pseudo-casuali sempre uguali: il disegno non cambia a ogni apertura. */
@@ -9,7 +9,7 @@ export function caso(seme: number) {
 const r1 = (n: number) => Math.round(n * 10) / 10
 
 /** Punti distribuiti in un cerchio senza sovrapporsi troppo. */
-function sparsi(n: number, cx: number, cy: number, raggio: number, minimo: number, seme: number) {
+export function sparsi(n: number, cx: number, cy: number, raggio: number, minimo: number, seme: number) {
   const c = caso(seme)
   const punti: { x: number; y: number; g: number }[] = []
   for (let i = 0; i < n * 40 && punti.length < n; i++) {
@@ -144,15 +144,7 @@ function Mango() {
   )
 }
 
-const DISEGNI: Record<string, () => ReactNode> = {
+/** I cinque piatti della prima versione, disegnati a mano. */
+export const DISEGNI: Record<string, () => ReactNode> = {
   hummus: Hummus, 'mapo-tofu': Mapo, 'focaccia-in-teglia': Focaccia, 'tortilla-de-patatas': Tortilla, 'riso-mango-e-cocco': Mango,
-}
-
-export function PiattoIllustrato({ id, className }: { id: string; className?: string }) {
-  const Disegno = DISEGNI[id]
-  return (
-    <svg viewBox="0 0 400 400" className={className} aria-hidden="true">
-      {Disegno ? <Disegno /> : <Piatto bordo="#dfe5dc" dentro="#ffffff" />}
-    </svg>
-  )
 }

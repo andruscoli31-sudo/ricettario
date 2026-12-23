@@ -227,7 +227,7 @@ export const Ricetta = z.object({
   stato: z.enum(['bozza', 'da_provare', 'provata']),
   creata: Data,
   immagine: Immagine.nullable(),
-  /** Illustrazione usata quando manca la foto; la sintassi è in src/comune/disegno.ts. */
+  /** Illustrazione usata quando manca la foto; la sintassi è in src/logica/disegno.ts. */
   disegno: Testo.optional(),
 })
 
@@ -255,9 +255,27 @@ export type VoceIndice = Pick<Ricetta,
   'tempi' | 'difficolta' | 'tecniche' | 'porzioni' | 'stato' | 'immagine' | 'disegno'> & {
   /** Nomi di ingredienti e sinonimi, per la ricerca. */
   ingredienti: string[]
+  /** Paesi di origine. */
+  paesi: string[]
+  /** Ingredienti diversi, acqua esclusa. */
+  numeroIngredienti: number
+  /** Forme usate, senza l'acqua. */
+  forme: string[]
+  /** Forme che compaiono solo come facoltative. */
+  facoltative: string[]
+  /** Cambia quando cambia la scheda: la copia salvata sul telefono non resta vecchia. */
+  versione: string
 }
 
-export type Indice = { cucine: Cucina[]; ricette: VoceIndice[] }
+/** Catalogo degli ingredienti, caricato quando serve. */
+export type CatalogoIngredienti = { categorie: Categoria[]; basi: IngredienteBase[]; forme: Forma[] }
+/** Profili nutrizionali per ID di forma. */
+export type CatalogoNutrienti = Record<string, ProfiloNutrienti>
+/** Quello che serve per usare l'app senza rete: percorsi relativi e byte. */
+export type ElencoFile = { schede: [string, number][]; foto: [string, number][]; dati: [string, number][] }
+
+/** `dati`: versione dei file caricati solo quando servono. */
+export type Indice = { cucine: Cucina[]; ricette: VoceIndice[]; dati: Record<'ingredienti' | 'nutrienti', string> }
 
 export type FormaCompleta = Forma & { nutrienti: ProfiloNutrienti | null }
 

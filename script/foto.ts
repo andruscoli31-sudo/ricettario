@@ -13,7 +13,7 @@ const USCITA = join(RADICE, '.scarico', 'foto')
 const AGENTE = 'Ricettario/0.1 (https://github.com/andruscoli31-sudo/ricettario)'
 const LICENZE = /^(CC0|Public domain|CC BY(-SA)? [234]\.[05])$/i
 
-type Richieste = { cerca: Record<string, string>; scarica: Record<string, string> }
+type Richieste = { cerca: Record<string, string[]>; scarica: Record<string, string> }
 type Pagina = { index?: number; title: string; imageinfo?: { url: string; thumburl: string; descriptionurl: string; width: number; height: number; mime: string; extmetadata: Record<string, { value: string }> }[] }
 
 const richieste = JSON.parse(readFileSync(join(RADICE, 'catalogo', 'foto-richieste.json'), 'utf8')) as Richieste
@@ -53,17 +53,21 @@ async function interroga(parametri: Record<string, string>, larghezza: number) {
 
 const elenco: Record<string, unknown> = {}
 if (process.argv[2] === 'cerca') {
-  for (const [ricetta, testo] of Object.entries(richieste.cerca)) try {
-    const trovate = await interroga(testo.startsWith('Category:')
-      ? { generator: 'categorymembers', gcmtitle: testo, gcmtype: 'file', gcmlimit: '50' }
-      : { generator: 'search', gsrnamespace: '6', gsrlimit: '30', gsrsearch: testo }, 330)
-    console.log(ricetta, 'trovate', trovate.length, [...new Set(trovate.map((f) => `${f.tipo} ${f.licenza}`))].join('; '))
-    const adatte = trovate
-      .filter((f) => f.tipo === 'image/jpeg' && f.larghezza >= 1400 && LICENZE.test(f.licenza)).slice(0, 7)
-    for (const [n, f] of adatte.entries()) writeFileSync(join(USCITA, `${ricetta}-${n}.jpg`), Buffer.from(await (await prendi(f.miniatura)).arrayBuffer()))
-    elenco[ricetta] = adatte
-    console.log(ricetta, adatte.length)
-  } catch (e) { console.log(ricetta, 'errore', String(e)) }
+  for (const [ricetta, testi] of Object.entries(richieste.cerca)) {
+    const adatte: Awaited<ReturnType<typeof interroga>> = []
+    for (const testo of testi) if (adatte.length < 7) try {
+      const cerca = () => interroga(testo.startsWith('Category:')
+        ? { generator: 'categorymembers', gcmtitle: testo, gcmtype: 'file', gcmlimit: '50' }
+        : { generator: 'search', gsrnamespace: '6', gsrlimit: '30', gsrsearch: testo }, 330)
+      let trovate = await cerca()
+      // A volte la ricerca risponde vuota senza motivo: si riprova una volta.
+      if (!trovate.length && !testo.startsWith('Category:')) { await aspetta(6000); trovate = await cerca() }
+      console.log(ricetta, testo, 'trovate', trovate.length)
+      adatte.push(...trovate.filter((f) => f.tipo === 'image/jpeg' && f.larghezza >= 1400 && LICENZE.test(f.licenza) && !adatte.some((a) => a.titolo === f.titolo)))
+    } catch (e) { console.log(ricetta, testo, 'errore', String(e)) }
+    elenco[ricetta] = adatte.slice(0, 7)
+    for (const [n, f] of adatte.slice(0, 7).entries()) writeFileSync(join(USCITA, `${ricetta}-${n}.jpg`), Buffer.from(await (await prendi(f.miniatura)).arrayBuffer()))
+  }
 } else {
   for (const [ricetta, titolo] of Object.entries(richieste.scarica)) {
     const [f] = await interroga({ titles: titolo }, 1600)

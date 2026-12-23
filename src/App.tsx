@@ -1,69 +1,34 @@
 import { Component, lazy, Suspense, useEffect, useRef, type ReactNode } from 'react'
 import { useRegisterSW } from 'virtual:pwa-register/react'
-import { Altro } from './comune/Altro.tsx'
-import { useCottura, useSchermoAttivo } from './comune/ganci.ts'
-import { imposta, usePreferenze, type NomeProposta } from './comune/preferenze.ts'
-import { leggiRotta, useHash, type Rotta } from './comune/rotta.ts'
+import { Nav } from './comune/navigazione.tsx'
+import { leggiPorzioni, leggiRotta, sistemaScorrimento, useHash, type Rotta } from './comune/rotta.ts'
 import { FornitoreTimer } from './comune/timer.tsx'
-import { NonTrovata, useScheda } from './dati/catalogo.ts'
-import type { Proposta } from './proposte/tipi.ts'
+import { NonTrovata } from './dati/catalogo.ts'
+import { Cucina } from './pagine/Cucina.tsx'
+import { Home } from './pagine/Home.tsx'
+import { Ricette } from './pagine/Ricette.tsx'
+import { Scheda } from './pagine/Scheda.tsx'
 
-const MODULI: Record<NomeProposta, () => Promise<{ default: Proposta }>> = {
-  mercato: () => import('./proposte/mercato/index.tsx'),
-  rivista: () => import('./proposte/rivista/index.tsx'),
-  colori: () => import('./proposte/colori/index.tsx'),
-}
-const VISTE = Object.fromEntries(Object.entries(MODULI).map(([nome, carica]) => [nome, lazy(async () => {
-  const P = (await carica()).default
-  return { default: ({ rotta }: { rotta: Rotta }) => <Vista P={P} rotta={rotta} /> }
-})])) as Record<NomeProposta, ReturnType<typeof lazy<(p: { rotta: Rotta }) => ReactNode>>>
+const Cucine = lazy(async () => ({ default: (await import('./pagine/Cucine.tsx')).Cucine }))
+const Ingredienti = lazy(async () => ({ default: (await import('./pagine/Ingredienti.tsx')).Ingredienti }))
+const Ingrediente = lazy(async () => ({ default: (await import('./pagine/Ingredienti.tsx')).Ingrediente }))
+const Altro = lazy(async () => ({ default: (await import('./pagine/Altro.tsx')).Altro }))
+const Offline = lazy(async () => ({ default: (await import('./pagine/Altro.tsx')).Offline }))
+const Crediti = lazy(async () => ({ default: (await import('./pagine/Altro.tsx')).Crediti }))
 
-const NOMI: [NomeProposta, string, string][] = [['mercato', 'A', 'Mercato'], ['rivista', 'B', 'Rivista'], ['colori', 'C', 'Colori']]
-
-function Selettore() {
-  const { proposta } = usePreferenze()
-  return (
-    <div className="selettore" role="group" aria-label="Proposta di design">
-      {NOMI.map(([id, lettera, nome]) => (
-        <button key={id} type="button" aria-pressed={id === proposta} onClick={() => imposta({ proposta: id })}><b>{lettera}</b> {nome}</button>
-      ))}
-    </div>
-  )
-}
-
-function PaginaScheda({ P, id, porzioni }: { P: Proposta; id: string; porzioni: number | null }) {
-  const scheda = useScheda(id)
-  useEffect(() => { document.title = `${scheda.ricetta.nome} · Ricettario` }, [scheda])
-  return <P.Scheda scheda={scheda} porzioni={porzioni ?? scheda.ricetta.porzioni} />
-}
-
-function PaginaCottura({ P, id, porzioni }: { P: Proposta; id: string; porzioni: number | null }) {
-  const scheda = useScheda(id)
-  const stato = useCottura(scheda, porzioni)
-  const schermoAttivo = useSchermoAttivo()
-  const { vai, passo } = stato ?? {}
-  useEffect(() => {
-    if (!vai || passo === undefined) return
-    const tasti = (e: KeyboardEvent) => {
-      if (e.key === 'ArrowRight') vai(passo + 1)
-      if (e.key === 'ArrowLeft') vai(passo - 1)
-    }
-    addEventListener('keydown', tasti)
-    return () => removeEventListener('keydown', tasti)
-  }, [vai, passo])
-  return stato && <P.Cottura stato={stato} scheda={scheda} schermoAttivo={schermoAttivo} />
-}
-
-function Vista({ P, rotta }: { P: Proposta; rotta: Rotta }) {
-  if (rotta.pagina === 'cucina') return <PaginaCottura key={rotta.id} P={P} id={rotta.id} porzioni={rotta.porzioni} />
-  return (
-    <P.Telaio pagina={rotta.pagina}>
-      {rotta.pagina === 'home' && <P.Home />}
-      {rotta.pagina === 'ricette' && <P.Elenco parametri={rotta.parametri} />}
-      {rotta.pagina === 'ricetta' && <PaginaScheda key={rotta.id} P={P} id={rotta.id} porzioni={rotta.porzioni} />}
-      {rotta.pagina === 'altro' && <Altro />}
-    </P.Telaio>
-  )
+function Contenuto({ r }: { r: Rotta }): ReactNode {
+  switch (r.pagina) {
+    case 'home': return <Home />
+    case 'ricette': return <Ricette parametri={r.parametri} />
+    case 'ricetta': return <Scheda key={r.id} id={r.id} porzioni={leggiPorzioni(r.parametri)} fissa={r.parametri.get('fissa')} />
+    case 'cucina': return <Cucina key={r.id} id={r.id} porzioni={leggiPorzioni(r.parametri)} />
+    case 'cucine': return <Cucine />
+    case 'ingredienti': return <Ingredienti parametri={r.parametri} />
+    case 'ingrediente': return <Ingrediente id={r.id} />
+    case 'altro': return <Altro />
+    case 'offline': return <Offline />
+    case 'crediti': return <Crediti />
+  }
 }
 
 class Riparo extends Component<{ children: ReactNode }, { errore: Error | null }> {
@@ -72,13 +37,16 @@ class Riparo extends Component<{ children: ReactNode }, { errore: Error | null }
   override render() {
     const { errore } = this.state
     if (!errore) return this.props.children
+    const assente = errore instanceof NonTrovata
     return (
-      <main className="messaggio">
-        <h1>{errore instanceof NonTrovata ? 'Questa ricetta non c’è' : 'La pagina non si è caricata'}</h1>
-        <p>{errore instanceof NonTrovata ? 'Il link potrebbe essere vecchio o incompleto.' : 'Controlla la connessione e riprova. I tuoi dati sono al sicuro sul telefono.'}</p>
+      <div className="messaggio">
+        <h1>{assente ? 'Questa pagina non c’è' : navigator.onLine ? 'La pagina non si è caricata' : 'Questa pagina non è sul telefono'}</h1>
+        <p>{assente ? 'Il link potrebbe essere vecchio o incompleto.'
+          : navigator.onLine ? 'Controlla la connessione e riprova. I tuoi dati restano sul telefono.'
+            : 'Senza rete si aprono solo le ricette già viste o scaricate. Quando torni in rete puoi scaricarle tutte da Altro.'}</p>
         <p><a href="#/ricette">Vedi tutte le ricette</a></p>
         <button type="button" onClick={() => location.reload()}>Riprova</button>
-      </main>
+      </div>
     )
   }
 }
@@ -95,27 +63,37 @@ function Aggiornamento() {
   )
 }
 
-const TITOLI: Partial<Record<Rotta['pagina'], string>> = { home: 'Ricettario', ricette: 'Ricette · Ricettario', altro: 'Altro · Ricettario' }
+const TITOLI: Partial<Record<Rotta['pagina'], string>> = {
+  ricette: 'Ricette', cucine: 'Cucine del mondo', ingredienti: 'Ingredienti', ingrediente: 'Ingrediente', altro: 'Altro', offline: 'Uso senza rete', crediti: 'Crediti',
+}
 
 export function App() {
-  const hash = useHash()
-  const { proposta } = usePreferenze()
-  const rotta = leggiRotta(hash)
+  const rotta = leggiRotta(useHash())
   const luogo = `${rotta.pagina}/${'id' in rotta ? rotta.id : ''}`
+  const principale = useRef<HTMLElement>(null)
   const primo = useRef(true)
   useEffect(() => {
+    if (rotta.pagina === 'home') document.title = 'Ricettario'
     const t = TITOLI[rotta.pagina]
-    if (t) document.title = t
-    if (primo.current) { primo.current = false; return }
-    scrollTo(0, 0)
+    if (t) document.title = `${t} · Ricettario`
+    sistemaScorrimento()
+    // Chi usa un lettore di schermo o la tastiera riparte dall'inizio della pagina nuova.
+    if (!primo.current) principale.current?.focus({ preventScroll: true })
+    primo.current = false
   }, [luogo])
-  const V = VISTE[proposta]
+  const pagina = (
+    <Riparo key={luogo}>
+      <Suspense fallback={<p className="caricamento" role="status">Un attimo…</p>}><Contenuto r={rotta} /></Suspense>
+    </Riparo>
+  )
   return (
     <FornitoreTimer>
-      <Selettore />
-      <Riparo key={luogo}>
-        <Suspense fallback={<p className="caricamento" role="status">Un attimo…</p>}><V rotta={rotta} /></Suspense>
-      </Riparo>
+      {rotta.pagina === 'cucina' ? pagina : (
+        <div className="telaio">
+          <header className="testata contenitore"><a className="logo" href="#/">Ricettario</a><Nav pagina={rotta.pagina} /></header>
+          <main ref={principale} tabIndex={-1}>{pagina}</main>
+        </div>
+      )}
       <Aggiornamento />
     </FornitoreTimer>
   )

@@ -1,9 +1,10 @@
-/** Parti usate da tutte le proposte: stesso contenuto e stesse regole, aspetto deciso dai fogli di stile. */
+/** Le parti della scheda e della modalità cucina. */
+import { useState } from 'react'
 import { allergeniRicetta } from '../logica/allergeni.ts'
 import { calcolaNutrienti, saleDaSodio, type Totale } from '../logica/nutrienti.ts'
-import { cambioGrande, fattorePorzioni, scala } from '../logica/porzioni.ts'
+import { cambioGrande, fattorePorzioni, porzioniDaIngrediente, scala } from '../logica/porzioni.ts'
 import { componiPassaggio, righeRicetta } from '../logica/testo.ts'
-import { formattaMinuti, formattaQuantita, numero } from '../logica/unita.ts'
+import { formattaMinuti, formattaQuantita, numero, simbolo } from '../logica/unita.ts'
 import type { Forma, Immagine, Passaggio, RigaIngrediente, SchedaRicetta, VoceIndice } from '../modello/schema.ts'
 import { ALLERGENE, DOVE, NUTRIENTE, elenco } from './etichette.ts'
 import { IconaAvviso, IconaChiudi, IconaMeno, IconaOrologio, IconaPausa, IconaPiu, IconaTermometro, IconaVia } from './icone.tsx'
@@ -29,13 +30,41 @@ export function StatoVerifica({ stato }: { stato: VoceIndice['stato'] }) {
 }
 
 export function Porzioni({ id, porzioni }: { id: string; porzioni: number }) {
-  const cambia = (n: number) => sostituisci(urlRicetta(id, n))
+  const cambia = (n: number) => sostituisci(urlRicetta(id, Math.min(99, Math.max(1, n))))
+  const intere = Number.isInteger(porzioni)
   return (
     <div className="porzioni" role="group" aria-label="Porzioni">
-      <button type="button" onClick={() => cambia(porzioni - 1)} disabled={porzioni <= 1} aria-label="Una porzione in meno"><IconaMeno /></button>
-      <output aria-live="polite"><strong>{porzioni}</strong> {porzioni === 1 ? 'porzione' : 'porzioni'}</output>
-      <button type="button" onClick={() => cambia(porzioni + 1)} disabled={porzioni >= 99} aria-label="Una porzione in più"><IconaPiu /></button>
+      <button type="button" onClick={() => cambia(Math.ceil(porzioni) - 1)} disabled={porzioni <= 1} aria-label="Una porzione in meno"><IconaMeno /></button>
+      <output aria-live="polite">{!intere && 'circa '}<strong>{numero(porzioni, 1)}</strong> {porzioni === 1 ? 'porzione' : 'porzioni'}</output>
+      <button type="button" onClick={() => cambia(Math.floor(porzioni) + 1)} disabled={porzioni >= 99} aria-label="Una porzione in più"><IconaPiu /></button>
     </div>
+  )
+}
+
+/** Al contrario: si parte da quanto ingrediente c'è e si ricavano le porzioni. */
+export function DaIngrediente({ scheda, porzioni, fissa }: { scheda: SchedaRicetta; porzioni: number; fissa: string | null }) {
+  const righe = righeRicetta(scheda.ricetta).filter((r) => r.quantita !== null && r.scala !== 'fisso' && r.scala !== 'da_regolare' && r.forma !== 'acqua-potabile')
+  const { id, porzioni: base } = scheda.ricetta
+  const [idFissa, valoreFisso] = (fissa ?? '').split(':')
+  const [scelta, setScelta] = useState(idFissa || righe[0]?.id)
+  const [testo, setTesto] = useState(valoreFisso ?? '')
+  const riga = righe.find((r) => r.id === scelta)
+  if (!riga) return null
+  const calcolate = porzioniDaIngrediente(base, riga, Number(testo.replace(',', '.')))
+  const valide = calcolate !== null && calcolate >= 0.1 && calcolate <= 99
+  const nome = (r: RigaIngrediente) => scheda.forme[r.forma]!.nome
+  const bloccata = righe.find((r) => r.id === idFissa)
+  return (
+    <details className="da-ingrediente piega" open={!!bloccata}>
+      <summary>Parti da quello che hai</summary>
+      <form onSubmit={(e) => { e.preventDefault(); if (valide) sostituisci(urlRicetta(id, Number(calcolate.toFixed(4)), `${riga.id}:${testo.replace(',', '.')}`)) }}>
+        <label>Ingrediente<select value={scelta} onChange={(e) => { setScelta(e.target.value); setTesto('') }}>{righe.map((r) => <option key={r.id} value={r.id}>{nome(r)}</option>)}</select></label>
+        <label>Quanto ne hai ({riga.unita === 'pezzo' ? scheda.forme[riga.forma]!.pezzo?.plurale ?? 'pezzi' : simbolo(riga.unita)})
+          <input inputMode="decimal" value={testo} onChange={(e) => setTesto(e.target.value)} placeholder={numero(scala(riga, porzioni / base).valore ?? 0)} /></label>
+        <button type="submit" className="pulsante" disabled={!valide}>{valide ? `Dosi per ${numero(calcolate, 1)}` : 'Calcola le dosi'}</button>
+      </form>
+      {bloccata && <p role="status">Dosi calcolate per {formattaQuantita(Number(valoreFisso), bloccata.unita, scheda.forme[bloccata.forma]!.pezzo)} di {nome(bloccata)}. <button type="button" className="testuale" onClick={() => sostituisci(urlRicetta(id))}>Torna a {base} porzioni</button></p>}
+    </details>
   )
 }
 
@@ -116,6 +145,20 @@ export function IngredientiPassaggio({ passaggio, scheda, fattore }: { passaggio
 export function durataPassaggio(p: Passaggio): string {
   const { minuti, finoA } = p.durata
   return finoA ? `${minuti}–${finoA} min` : formattaMinuti(minuti)
+}
+
+/** La ricetta nel tempo: ogni tratto è un passaggio, largo quanto dura (scala compressa, altrimenti l'ammollo coprirebbe tutto). */
+export function LineaTempo({ passaggi, corrente }: { passaggi: Passaggio[]; corrente?: number }) {
+  return (
+    <ol className="linea-tempo" aria-label="La ricetta nel tempo">
+      {passaggi.map((p, i) => (
+        <li key={p.id} style={{ flexGrow: Math.sqrt(p.durata.minuti) }} aria-current={i === corrente ? 'step' : undefined}
+          className={`${p.durata.attesa ? 'attesa' : p.fase} ${corrente !== undefined && i < corrente ? 'fatto' : ''}`}>
+          <span className="solo-lettori">{p.titolo}, {durataPassaggio(p)}{p.durata.attesa && ' di attesa'}</span>
+        </li>
+      ))}
+    </ol>
+  )
 }
 
 export function DettagliPassaggio({ passaggio: p }: { passaggio: Passaggio }) {
@@ -213,13 +256,13 @@ export function CreditoFoto({ immagine }: { immagine: Immagine }) {
   )
 }
 
-export function Fonte({ scheda, conFoto }: { scheda: SchedaRicetta; conFoto: boolean }) {
+export function Fonte({ scheda }: { scheda: SchedaRicetta }) {
   const { fonte, autore, licenza, immagine } = scheda.ricetta
   return (
     <>
       <p>{fonte.descrizione}. {fonte.link && <a href={fonte.link} target="_blank" rel="noreferrer">Fonte</a>}</p>
       <p>{autore}. Testo con licenza {licenza}.</p>
-      {conFoto && immagine ? <CreditoFoto immagine={immagine} /> : <p>Illustrazione originale del progetto.</p>}
+      {immagine ? <CreditoFoto immagine={immagine} /> : <p>Illustrazione originale del progetto: non è la foto del piatto.</p>}
     </>
   )
 }

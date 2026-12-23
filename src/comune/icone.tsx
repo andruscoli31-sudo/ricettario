@@ -11,6 +11,7 @@ export const IconaRicette = crea(<><path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8
 export const IconaAltro = crea(<><path d="M4 7h10M18 7h2M4 17h2M10 17h10" /><circle cx="16" cy="7" r="2" /><circle cx="8" cy="17" r="2" /></>)
 export const IconaCerca = crea(<><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></>)
 export const IconaOrologio = crea(<><circle cx="12" cy="12" r="8" /><path d="M12 7.5V12l3 2" /></>)
+export const IconaCuore = crea(<path d="M12 20C5 15.5 3 11.8 3.6 8.6 4.3 5.2 9 3.6 12 7.6c3-4 7.7-2.4 8.4 1C21 11.8 19 15.5 12 20Z" />)
 export const IconaMeno = crea(<path d="M6 12h12" />)
 export const IconaPiu = crea(<path d="M6 12h12M12 6v12" />)
 export const IconaIndietro = crea(<path d="M19 12H5m6-6-6 6 6 6" />)

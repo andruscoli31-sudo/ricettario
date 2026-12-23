@@ -1,4 +1,4 @@
-/* Regole comuni: struttura, accessibilità e parti condivise. I colori arrivano dalle variabili di ogni proposta. */
+/* Regole comuni: struttura, accessibilità e parti condivise. I colori stanno in app.css e cucine.css. */
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body { margin: 0; background: var(--fondo, #fff); color: var(--testo, #1a1a1a); font-family: var(--corpo, system-ui); font-size: 1.0625rem; line-height: 1.5; }
@@ -16,12 +16,6 @@ p { text-wrap: pretty; }
 .solo-lettori { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .contenitore { width: 100%; max-width: 1120px; margin-inline: auto; padding-inline: 20px; }
 @media (min-width: 800px) { .contenitore { padding-inline: 40px; } }
-
-/* Selettore delle proposte: volutamente neutro */
-.selettore { display: flex; justify-content: center; gap: 4px; padding: 4px 8px; background: #16181a; color: #fff; font: 500 .875rem/1 system-ui, sans-serif; }
-.selettore button { flex: 1; max-width: 150px; border-radius: 6px; padding: 0 8px; color: #c9ced2; }
-.selettore button[aria-pressed='true'] { background: #fff; color: #16181a; }
-.selettore :focus-visible { outline-color: #fff; }
 
 .messaggio, .caricamento { max-width: 34rem; margin: 12vh auto; padding: 20px; display: grid; gap: 14px; justify-items: start; }
 .messaggio button, .aggiornamento button { border: 1.5px solid currentColor; border-radius: 8px; padding: 0 16px; }
@@ -78,7 +72,7 @@ p { text-wrap: pretty; }
 .affidabilita.stimata::before { background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
 
 /* Cottura */
-.cottura { min-height: calc(100dvh - 52px); display: flex; flex-direction: column; }
+.cottura { min-height: 100dvh; display: flex; flex-direction: column; }
 .cottura .testo-passaggio { font-size: clamp(1.375rem, 1.1rem + 1.3vw, 2rem); line-height: 1.42; max-width: 30em; }
 .cottura .comandi { position: sticky; bottom: 0; display: grid; grid-template-columns: 1fr 2fr; padding-bottom: env(safe-area-inset-bottom); z-index: 5; }
 .cottura .comandi :is(button, a) { min-height: 80px; display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 1.25rem; font-weight: 700; }
@@ -102,3 +96,6 @@ p { text-wrap: pretty; }
 .scelta { display: flex; flex-wrap: wrap; gap: 8px; }
 .scelta button { padding: 0 18px; border: 1.5px solid var(--linea); border-radius: var(--raggio, 8px); }
 .scelta button[aria-pressed='true'] { background: var(--testo); color: var(--fondo); border-color: var(--testo); }
+
+main:focus { outline: 0; }
+select, input { border-radius: var(--raggio); }
