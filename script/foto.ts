@@ -31,9 +31,17 @@ async function prendi(url: string): Promise<Response> {
 }
 
 async function interroga(parametri: Record<string, string>, larghezza: number) {
-  const q = new URLSearchParams({ action: 'query', format: 'json', prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: String(larghezza), ...parametri })
-  const j = await (await prendi(`https://commons.wikimedia.org/w/api.php?${q}`)).json() as { query?: { pages: Record<string, Pagina> } }
-  return Object.values(j.query?.pages ?? {}).sort((a, b) => (a.index ?? 0) - (b.index ?? 0)).flatMap((p) => {
+  // La risposta può arrivare a pezzi: si continua finché "continue" è presente.
+  const pagine: Record<string, Pagina> = {}
+  let seguito: Record<string, string> | undefined = {}
+  for (let giro = 0; seguito && giro < 8; giro++) {
+    const q = new URLSearchParams({ action: 'query', format: 'json', prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: String(larghezza), ...parametri, ...seguito })
+    const j = await (await prendi(`https://commons.wikimedia.org/w/api.php?${q}`)).json() as { continue?: Record<string, string>; query?: { pages: Record<string, Pagina> } }
+    for (const [id, p] of Object.entries(j.query?.pages ?? {})) pagine[id] = { ...pagine[id], ...p }
+    // "gsroffset" aprirebbe un'altra pagina di risultati: non serve.
+    seguito = j.continue && !('gsroffset' in j.continue) ? j.continue : undefined
+  }
+  return Object.values(pagine).sort((a, b) => (a.index ?? 0) - (b.index ?? 0)).flatMap((p) => {
     const i = p.imageinfo?.[0]
     if (!i) return []
     const m = (k: string) => (i.extmetadata[k]?.value ?? '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()
