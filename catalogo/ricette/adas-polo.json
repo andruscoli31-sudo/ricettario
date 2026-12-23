@@ -1,0 +1,318 @@
+{
+  "id": "adas-polo",
+  "nome": "Riso con lenticchie e datteri",
+  "nomeOriginale": {
+    "lingua": "fa",
+    "testo": "عدس پلو",
+    "traslitterazione": "adas polo"
+  },
+  "nomiAlternativi": [
+    "Adas polo"
+  ],
+  "descrizione": "Riso basmati con lenticchie, cipolla dorata, uvetta e datteri.",
+  "portate": [
+    "piatto_unico",
+    "contorno"
+  ],
+  "sottocategorie": [],
+  "porzioni": 6,
+  "tempi": {
+    "preparazione": 0,
+    "cottura": 81,
+    "attesa": 30,
+    "totale": 111
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "bollitura",
+    "vapore",
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Iran"
+    }
+  ],
+  "cucine": [
+    "iran"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "riso",
+          "forma": "riso-basmati",
+          "testoOriginale": "400 g di riso basmati, crudo",
+          "quantita": 400,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "lenticchie",
+          "forma": "lenticchie-secche",
+          "testoOriginale": "150 g di lenticchie secche",
+          "quantita": 150,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "300 g di cipolla, sbucciata, affettata",
+          "quantita": 300,
+          "unita": "g",
+          "preparazione": "affettata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 300,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "burro",
+          "forma": "burro-dolce",
+          "testoOriginale": "60 g di burro",
+          "quantita": 60,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "uvetta",
+          "forma": "uvetta",
+          "testoOriginale": "60 g di uvetta",
+          "quantita": 60,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "datteri",
+          "forma": "datteri-secchi",
+          "testoOriginale": "100 g di datteri, denocciolati, a pezzi",
+          "quantita": 100,
+          "unita": "g",
+          "preparazione": "a pezzi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cannella",
+          "forma": "cannella-macinata",
+          "testoOriginale": "1 cucchiaino di cannella in polvere",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "zafferano",
+          "forma": "zafferano-pistilli",
+          "testoOriginale": "½ cucchiaino di zafferano, pestati",
+          "quantita": 0.5,
+          "unita": "cucchiaino",
+          "preparazione": "pestati",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "10 g di sale fino, per l’acqua",
+          "quantita": 10,
+          "unita": "g",
+          "preparazione": "per l’acqua",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "quotaConsumata": {
+            "valore": 0.3,
+            "nota": "Stima: il riso scolato trattiene circa un terzo del sale"
+          },
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Regola il sale sulla quantità di acqua: circa 10 g per litro."
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "30 ml di acqua, calda",
+          "quantita": 30,
+          "unita": "ml",
+          "preparazione": "calda",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "lava-e-ammolla",
+      "titolo": "Lava e ammolla il riso",
+      "fase": "preparazione",
+      "testo": "Sciacqua {{riso}} di riso e lascialo in acqua fredda. Sciogli {{zafferano}} di zafferano in {{acqua}} di acqua calda.",
+      "ingredienti": [
+        "riso",
+        "zafferano",
+        "acqua"
+      ],
+      "durata": {
+        "minuti": 30,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "L’acqua del riso è chiara."
+    },
+    {
+      "id": "lessa-le-lenticchie",
+      "titolo": "Lessa le lenticchie",
+      "fase": "cottura",
+      "testo": "Cuoci {{lenticchie}} di lenticchie in acqua bollente e scolale.",
+      "ingredienti": [
+        "lenticchie"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": false
+      },
+      "tecnica": "bollitura",
+      "attrezzatura": [
+        "Pentola"
+      ],
+      "risultato": "Sono tenere ma intere."
+    },
+    {
+      "id": "dora-la-cipolla",
+      "titolo": "Dora la cipolla",
+      "fase": "cottura",
+      "testo": "Cuoci {{cipolla}} di cipolla in {{burro|0.5}} di burro. Alla fine aggiungi {{uvetta}} di uvetta, {{datteri}} di datteri e {{cannella}} di cannella.",
+      "ingredienti": [
+        "cipolla",
+        "burro",
+        "uvetta",
+        "datteri",
+        "cannella"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella"
+      ],
+      "risultato": "La cipolla è ben dorata."
+    },
+    {
+      "id": "lessa-il-riso",
+      "titolo": "Lessa il riso",
+      "fase": "cottura",
+      "testo": "Cuoci il riso in molta acqua bollente con {{sale}} di sale, poi scolalo.",
+      "ingredienti": [
+        "sale",
+        "riso"
+      ],
+      "durata": {
+        "minuti": 6,
+        "attesa": false
+      },
+      "tecnica": "bollitura",
+      "attrezzatura": [],
+      "risultato": "È morbido fuori e ancora sodo al centro."
+    },
+    {
+      "id": "finisci-a-vapore",
+      "titolo": "Finisci a vapore",
+      "fase": "cottura",
+      "testo": "Sciogli {{burro|0.5}} di burro nella pentola. Fai strati di riso, lenticchie e cipolla e versa lo zafferano. Avvolgi il coperchio in un panno e cuoci al minimo.",
+      "ingredienti": [
+        "burro",
+        "riso",
+        "lenticchie",
+        "cipolla"
+      ],
+      "durata": {
+        "minuti": 35,
+        "attesa": false
+      },
+      "tecnica": "vapore",
+      "attrezzatura": [
+        "Pentola antiaderente",
+        "Panno pulito"
+      ],
+      "risultato": "Il vapore esce dai bordi e il fondo è dorato."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Per il doppio usa una pentola più larga, non più alta.",
+  "note": [],
+  "sicurezza": [
+    "Fissa bene il panno sopra il coperchio, lontano dalla fiamma.",
+    "Metti il riso avanzato in frigorifero entro un’ora e consumalo entro un giorno."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "piatto:#1f7a94:#fffaf0|riso#fff8e6/#f7d060*130|fagioli#5a3a22*22@.6|palline#4a2418*10@.6|pezzi#8a4a22*7|strisce#c9822a*9"
+}

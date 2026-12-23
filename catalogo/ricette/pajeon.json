@@ -1,0 +1,281 @@
+{
+  "id": "pajeon",
+  "nome": "Frittata di cipollotti",
+  "nomeOriginale": {
+    "lingua": "ko",
+    "testo": "파전",
+    "traslitterazione": "pajeon"
+  },
+  "nomiAlternativi": [
+    "Pajeon"
+  ],
+  "descrizione": "Una pastella croccante piena di cipollotti, con salsa di soia.",
+  "portate": [
+    "antipasto",
+    "snack"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 12,
+    "cottura": 14,
+    "attesa": 0,
+    "totale": 26
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Corea del Sud"
+    }
+  ],
+  "cucine": [
+    "corea"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "cipollotto",
+          "forma": "cipollotto-fresco",
+          "testoOriginale": "200 g di cipollotti, a pezzi lunghi",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "a pezzi lunghi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "farina",
+          "forma": "farina-00",
+          "testoOriginale": "150 g di farina di frumento tipo 00",
+          "quantita": 150,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "amido",
+          "forma": "amido-di-mais",
+          "testoOriginale": "30 g di amido di mais",
+          "quantita": 30,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "220 ml di acqua, fredda",
+          "quantita": 220,
+          "unita": "ml",
+          "preparazione": "fredda",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 220,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "1 uovo",
+          "quantita": 1,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "3 g di sale fino",
+          "quantita": 3,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 3,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "olio",
+          "forma": "olio-di-girasole",
+          "testoOriginale": "45 ml di olio di girasole",
+          "quantita": 45,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 45,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "salsa",
+          "forma": "salsa-di-soia-chiara",
+          "testoOriginale": "30 ml di salsa di soia chiara",
+          "quantita": 30,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aceto",
+          "forma": "aceto-di-mele",
+          "testoOriginale": "10 ml di aceto di mele",
+          "quantita": 10,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sesamo",
+          "forma": "sesamo-semi",
+          "testoOriginale": "3 g di semi di sesamo",
+          "quantita": 3,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 3,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "fai-la-pastella",
+      "titolo": "Fai la pastella",
+      "fase": "preparazione",
+      "testo": "Mescola {{farina}} di farina, {{amido}} di amido, {{acqua}} di acqua, {{uova}} e {{sale}} di sale.",
+      "ingredienti": [
+        "farina",
+        "amido",
+        "acqua",
+        "uova",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Ciotola"
+      ],
+      "risultato": "È fluida, con pochi grumi."
+    },
+    {
+      "id": "cuoci",
+      "titolo": "Cuoci",
+      "fase": "cottura",
+      "testo": "Scalda {{olio}} di olio. Disponi {{cipollotto}} di cipollotti, versa la pastella e cuoci da entrambi i lati. Fai due frittate.",
+      "ingredienti": [
+        "olio",
+        "cipollotto"
+      ],
+      "durata": {
+        "minuti": 14,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella antiaderente"
+      ],
+      "risultato": "I bordi sono dorati e croccanti."
+    },
+    {
+      "id": "fai-la-salsa",
+      "titolo": "Fai la salsa",
+      "fase": "preparazione",
+      "testo": "Mescola {{salsa}} di salsa di soia, {{aceto}} di aceto e {{sesamo}} di sesamo.",
+      "ingredienti": [
+        "salsa",
+        "aceto",
+        "sesamo"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "È pronta da intingere."
+    },
+    {
+      "id": "taglia",
+      "titolo": "Taglia",
+      "fase": "assemblaggio",
+      "testo": "Taglia le frittate a quadrati e servi con la salsa.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Sono ancora croccanti."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Fai frittate sottili: per più persone aumenta il loro numero, non lo spessore.",
+  "note": [],
+  "sicurezza": [],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "piatto:#9fb4b8:#ffffff|cerchio#e8bc62/#c98f35@.85|strisce#5a9a3c/#a8d07a*18@1.3|punti#a86a24*20"
+}

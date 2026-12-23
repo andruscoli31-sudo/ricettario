@@ -1,0 +1,266 @@
+{
+  "id": "mutabbal",
+  "nome": "Crema di melanzane e tahina",
+  "nomeOriginale": {
+    "lingua": "ar",
+    "testo": "متبل",
+    "traslitterazione": "mutabbal"
+  },
+  "nomiAlternativi": [
+    "Baba ganoush"
+  ],
+  "descrizione": "Melanzane arrostite, dal gusto affumicato, con tahina e limone.",
+  "portate": [
+    "antipasto",
+    "salsa_e_condimento"
+  ],
+  "sottocategorie": [],
+  "porzioni": 6,
+  "tempi": {
+    "preparazione": 7,
+    "cottura": 45,
+    "attesa": 20,
+    "totale": 72
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "forno"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Libano",
+      "areaCulturale": "Levante"
+    },
+    {
+      "continente": "Asia",
+      "paese": "Siria",
+      "areaCulturale": "Levante"
+    }
+  ],
+  "cucine": [
+    "levante"
+  ],
+  "notaOrigine": "I nomi mutabbal e baba ganoush cambiano significato da un posto all’altro.",
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "melanzane",
+          "forma": "melanzane-crude",
+          "testoOriginale": "900 g di melanzane",
+          "quantita": 900,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 900,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "tahina",
+          "forma": "tahina",
+          "testoOriginale": "70 g di tahina",
+          "quantita": 70,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 70,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "limone",
+          "forma": "limone-succo",
+          "testoOriginale": "40 ml di succo di limone",
+          "quantita": 40,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "1 spicchio di aglio, schiacciato",
+          "quantita": 1,
+          "unita": "spicchio",
+          "preparazione": "schiacciato",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "5 g di sale fino",
+          "quantita": 5,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 5,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "20 ml di olio extravergine di oliva",
+          "quantita": 20,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "melagrana",
+          "forma": "melagrana-chicchi",
+          "testoOriginale": "30 g di chicchi di melagrana",
+          "quantita": 30,
+          "unita": "g",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "prezzemolo",
+          "forma": "prezzemolo-fresco",
+          "testoOriginale": "5 g di prezzemolo fresco, tritato",
+          "quantita": 5,
+          "unita": "g",
+          "preparazione": "tritato",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 5,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "arrostisci-le-melanzane",
+      "titolo": "Arrostisci le melanzane",
+      "fase": "cottura",
+      "testo": "Accendi il grill del forno. Buca {{melanzane}} di melanzane e cuocile, girandole, vicino al grill.",
+      "ingredienti": [
+        "melanzane"
+      ],
+      "durata": {
+        "minuti": 45,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 230,
+        "dove": "forno"
+      },
+      "tecnica": "forno",
+      "attrezzatura": [
+        "Teglia"
+      ],
+      "risultato": "La buccia è bruciacchiata e l’interno è molle."
+    },
+    {
+      "id": "scola-la-polpa",
+      "titolo": "Scola la polpa",
+      "fase": "preparazione",
+      "testo": "Taglia le melanzane, prendi la polpa con un cucchiaio e lasciala in un colino.",
+      "ingredienti": [
+        "melanzane"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": true
+      },
+      "attrezzatura": [
+        "Colino"
+      ],
+      "risultato": "Ha perso gran parte dell’acqua."
+    },
+    {
+      "id": "mescola",
+      "titolo": "Mescola",
+      "fase": "preparazione",
+      "testo": "Schiaccia la polpa con {{tahina}} di tahina, {{limone}} di succo di limone, {{aglio}} di aglio e {{sale}} di sale.",
+      "ingredienti": [
+        "tahina",
+        "limone",
+        "aglio",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Forchetta"
+      ],
+      "risultato": "È cremosa, con qualche pezzetto."
+    },
+    {
+      "id": "completa",
+      "titolo": "Completa",
+      "fase": "assemblaggio",
+      "testo": "Versa {{olio}} di olio e aggiungi {{melagrana}} di melagrana e {{prezzemolo}} di prezzemolo.",
+      "ingredienti": [
+        "olio",
+        "melagrana",
+        "prezzemolo"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "È pronta da servire."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Quando raddoppi, aggiungi limone e sale poco alla volta e assaggia.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma entro 3 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "ciotola:#3c6e71:#d8c49a|salsa#d6c094|ricciolo#efe2bf|palline#c0283a*12@.5|foglie#3c8a3a*9|gocce#b9a32c*7"
+}

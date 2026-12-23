@@ -1,0 +1,331 @@
+{
+  "id": "aloo-gobi",
+  "nome": "Patate e cavolfiore speziati",
+  "nomeOriginale": {
+    "lingua": "hi",
+    "testo": "आलू गोभी",
+    "traslitterazione": "ālū gobhī"
+  },
+  "nomiAlternativi": [
+    "Aloo gobi"
+  ],
+  "descrizione": "Cavolfiore e patate cotti quasi a secco con curcuma e zenzero.",
+  "portate": [
+    "contorno",
+    "secondo"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 15,
+    "cottura": 32,
+    "attesa": 0,
+    "totale": 47
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "India",
+      "regione": "Punjab"
+    }
+  ],
+  "cucine": [
+    "india"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "cavolfiore",
+          "forma": "cavolfiore-crudo",
+          "testoOriginale": "600 g di cavolfiore, a cimette",
+          "quantita": 600,
+          "unita": "g",
+          "preparazione": "a cimette",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 600,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "patate",
+          "forma": "patate-crude",
+          "testoOriginale": "400 g di patate, sbucciate, a cubi",
+          "quantita": 400,
+          "unita": "g",
+          "preparazione": "a cubi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-di-girasole",
+          "testoOriginale": "40 ml di olio di girasole",
+          "quantita": 40,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cumino",
+          "forma": "cumino-semi",
+          "testoOriginale": "1½ cucchiaini di semi di cumino",
+          "quantita": 1.5,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "120 g di cipolla, sbucciata, tritata",
+          "quantita": 120,
+          "unita": "g",
+          "preparazione": "tritata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 120,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "zenzero",
+          "forma": "zenzero-fresco",
+          "testoOriginale": "15 g di zenzero fresco, grattugiato",
+          "quantita": 15,
+          "unita": "g",
+          "preparazione": "grattugiato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "peperoncino",
+          "forma": "peperoncino-verde-fresco",
+          "testoOriginale": "1 peperoncino verde, a rondelle",
+          "quantita": 1,
+          "unita": "pezzo",
+          "preparazione": "a rondelle",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "curcuma",
+          "forma": "curcuma-macinata",
+          "testoOriginale": "1 cucchiaino di curcuma in polvere",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "coriandolo-semi",
+          "forma": "coriandolo-macinato",
+          "testoOriginale": "2 cucchiaini di semi di coriandolo macinati",
+          "quantita": 2,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "pomodori",
+          "forma": "pomodori-freschi",
+          "testoOriginale": "200 g di pomodori maturi, a cubetti",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "a cubetti",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "8 g di sale fino",
+          "quantita": 8,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 8,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "60 ml di acqua",
+          "quantita": 60,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "coriandolo",
+          "forma": "coriandolo-fresco",
+          "testoOriginale": "10 g di coriandolo fresco",
+          "quantita": 10,
+          "unita": "g",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "taglia-le-verdure",
+      "titolo": "Taglia le verdure",
+      "fase": "preparazione",
+      "testo": "Prepara {{cavolfiore}} di cavolfiore, {{patate}} di patate e {{cipolla}} di cipolla.",
+      "ingredienti": [
+        "cavolfiore",
+        "patate",
+        "cipolla"
+      ],
+      "durata": {
+        "minuti": 15,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Pezzi di circa 3 cm."
+    },
+    {
+      "id": "tosta-il-cumino",
+      "titolo": "Tosta il cumino",
+      "fase": "cottura",
+      "testo": "Scalda {{olio}} di olio con {{cumino}} di cumino. Quando sfrigola aggiungi la cipolla, {{zenzero}} di zenzero e {{peperoncino}}.",
+      "ingredienti": [
+        "olio",
+        "cumino",
+        "zenzero",
+        "peperoncino",
+        "cipolla"
+      ],
+      "durata": {
+        "minuti": 6,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Padella larga con coperchio"
+      ],
+      "risultato": "La cipolla è dorata."
+    },
+    {
+      "id": "cuoci-coperto",
+      "titolo": "Cuoci coperto",
+      "fase": "cottura",
+      "testo": "Unisci {{curcuma}} di curcuma, {{coriandolo-semi}} di coriandolo macinato, le patate, il cavolfiore, {{pomodori}} di pomodori, {{sale}} di sale e {{acqua}} di acqua. Copri e gira ogni tanto.",
+      "ingredienti": [
+        "curcuma",
+        "coriandolo-semi",
+        "pomodori",
+        "sale",
+        "acqua",
+        "patate",
+        "cavolfiore"
+      ],
+      "durata": {
+        "minuti": 22,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [],
+      "risultato": "Le patate sono tenere e il cavolfiore è intero."
+    },
+    {
+      "id": "asciuga",
+      "titolo": "Asciuga",
+      "fase": "cottura",
+      "testo": "Togli il coperchio e alza il fuoco. Completa con {{coriandolo}} di coriandolo.",
+      "ingredienti": [
+        "coriandolo"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Non c’è più liquido sul fondo."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Per il doppio usa due padelle: il cavolfiore ammassato si sfalda.",
+  "note": [],
+  "sicurezza": [],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "padella:#2f3437:#d9a23a|pezzi#f2dc9a/#e0b84a*16@1.3|cubi#e8b030*11|cubi#d9402a*6@.6|foglie#3c8a3a*11"
+}

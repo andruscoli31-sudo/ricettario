@@ -1,0 +1,255 @@
+{
+  "id": "spanakopita",
+  "nome": "Torta di spinaci e feta",
+  "nomeOriginale": {
+    "lingua": "el",
+    "testo": "Σπανακόπιτα",
+    "traslitterazione": "Spanakópita"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Fogli di pasta fillo croccanti, con spinaci, feta e aneto.",
+  "portate": [
+    "antipasto",
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 8,
+  "tempi": {
+    "preparazione": 25,
+    "cottura": 46,
+    "attesa": 0,
+    "totale": 71
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "forno",
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Grecia"
+    }
+  ],
+  "cucine": [
+    "grecia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "spinaci",
+          "forma": "spinaci-freschi",
+          "testoOriginale": "800 g di spinaci freschi",
+          "quantita": 800,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 800,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "feta",
+          "forma": "feta",
+          "testoOriginale": "300 g di feta, sbriciolata",
+          "quantita": 300,
+          "unita": "g",
+          "preparazione": "sbriciolata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 300,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "2 uova",
+          "quantita": 2,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "cipollotto",
+          "forma": "cipollotto-fresco",
+          "testoOriginale": "100 g di cipollotti, a rondelle",
+          "quantita": 100,
+          "unita": "g",
+          "preparazione": "a rondelle",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aneto",
+          "forma": "aneto-fresco",
+          "testoOriginale": "15 g di aneto fresco, tritato",
+          "quantita": 15,
+          "unita": "g",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pasta",
+          "forma": "pasta-fillo",
+          "testoOriginale": "250 g di pasta fillo",
+          "quantita": 250,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "80 ml di olio extravergine di oliva",
+          "quantita": 80,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 80,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pepe",
+          "forma": "pepe-nero",
+          "testoOriginale": "½ cucchiaino di pepe nero",
+          "quantita": 0.5,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "appassisci-gli-spinaci",
+      "titolo": "Appassisci gli spinaci",
+      "fase": "cottura",
+      "testo": "Cuoci {{spinaci}} di spinaci in padella con la sola acqua del lavaggio. Raffredda, strizza molto bene e trita.",
+      "ingredienti": [
+        "spinaci"
+      ],
+      "durata": {
+        "minuti": 6,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella larga"
+      ],
+      "risultato": "Strizzando non esce più acqua."
+    },
+    {
+      "id": "fai-il-ripieno",
+      "titolo": "Fai il ripieno",
+      "fase": "preparazione",
+      "testo": "Mescola gli spinaci con {{feta}} di feta, {{uova}}, {{cipollotto}} di cipollotto, {{aneto}} di aneto e {{pepe}} di pepe.",
+      "ingredienti": [
+        "feta",
+        "uova",
+        "cipollotto",
+        "aneto",
+        "pepe",
+        "spinaci"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il ripieno è asciutto e uniforme."
+    },
+    {
+      "id": "monta-la-torta",
+      "titolo": "Monta la torta",
+      "fase": "assemblaggio",
+      "testo": "Accendi il forno. Fodera la teglia con metà dei {{pasta}} di fogli, ungendoli uno per uno con {{olio}} di olio. Versa il ripieno e copri con gli altri fogli, unti allo stesso modo. Incidi le porzioni.",
+      "ingredienti": [
+        "pasta",
+        "olio"
+      ],
+      "durata": {
+        "minuti": 15,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Teglia da 30 × 20 cm",
+        "Pennello"
+      ],
+      "risultato": "I fogli sono unti ma non fradici."
+    },
+    {
+      "id": "cuoci",
+      "titolo": "Cuoci",
+      "fase": "cottura",
+      "testo": "Inforna nella parte bassa.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 40,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 180,
+        "dove": "forno"
+      },
+      "tecnica": "forno",
+      "attrezzatura": [],
+      "risultato": "È dorata e croccante anche sotto."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Per il doppio usa due teglie. Tieni la pasta fillo coperta: si secca in pochi minuti.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma entro 3 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "teglia:#6d7378:#e0a54a|triangoli#e8b45c/#c98a35*16@1.7|punti#4c7a35*26|scaglie#fff4d6*10"
+}

@@ -1,0 +1,308 @@
+{
+  "id": "fasolada",
+  "nome": "Zuppa di fagioli greca",
+  "nomeOriginale": {
+    "lingua": "el",
+    "testo": "Φασολάδα",
+    "traslitterazione": "Fasoláda"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Fagioli bianchi, carote, sedano e molto olio d’oliva.",
+  "portate": [
+    "primo",
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 6,
+  "tempi": {
+    "preparazione": 0,
+    "cottura": 85,
+    "attesa": 720,
+    "totale": 805
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "stufatura",
+    "bollitura"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Grecia"
+    }
+  ],
+  "cucine": [
+    "grecia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "fagioli",
+          "forma": "fagioli-bianchi-secchi",
+          "testoOriginale": "400 g di fagioli bianchi secchi",
+          "quantita": 400,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua-ammollo",
+          "forma": "acqua-potabile",
+          "testoOriginale": "2 l di acqua, per l’ammollo",
+          "quantita": 2,
+          "unita": "l",
+          "preparazione": "per l’ammollo",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "quotaConsumata": {
+            "valore": 0.0,
+            "nota": "Si scarta dopo l’ammollo"
+          },
+          "normalizzata": {
+            "valore": 2000,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "1,8 l di acqua",
+          "quantita": 1.8,
+          "unita": "l",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 1800,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "200 g di cipolla, sbucciata, tritata",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "tritata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "carote",
+          "forma": "carote-crude",
+          "testoOriginale": "200 g di carote, a rondelle",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "a rondelle",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sedano",
+          "forma": "sedano-crudo",
+          "testoOriginale": "150 g di sedano, a fettine",
+          "quantita": 150,
+          "unita": "g",
+          "preparazione": "a fettine",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "concentrato",
+          "forma": "concentrato-di-pomodoro",
+          "testoOriginale": "40 g di concentrato di pomodoro",
+          "quantita": 40,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "90 ml di olio extravergine di oliva",
+          "quantita": 90,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 90,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "alloro",
+          "forma": "alloro-foglie",
+          "testoOriginale": "1 cucchiaino di foglie di alloro, sbriciolato",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "preparazione": "sbriciolato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "10 g di sale fino",
+          "quantita": 10,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "limone",
+          "forma": "limone-succo",
+          "testoOriginale": "20 ml di succo di limone",
+          "quantita": 20,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "ammolla-i-fagioli",
+      "titolo": "Ammolla i fagioli",
+      "fase": "preparazione",
+      "testo": "Copri {{fagioli}} di fagioli con {{acqua-ammollo}} di acqua fredda. Poi scola e sciacqua.",
+      "ingredienti": [
+        "fagioli",
+        "acqua-ammollo"
+      ],
+      "durata": {
+        "minuti": 720,
+        "attesa": true
+      },
+      "attrezzatura": [
+        "Ciotola capiente"
+      ],
+      "risultato": "I fagioli sono raddoppiati."
+    },
+    {
+      "id": "fai-bollire-forte",
+      "titolo": "Fai bollire forte",
+      "fase": "cottura",
+      "testo": "Copri i fagioli con {{acqua}} di acqua e fai bollire forte per almeno 10 minuti. Togli la schiuma.",
+      "ingredienti": [
+        "acqua",
+        "fagioli"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "tecnica": "bollitura",
+      "attrezzatura": [
+        "Pentola capiente"
+      ],
+      "risultato": "La schiuma non si forma quasi più."
+    },
+    {
+      "id": "cuoci-con-le",
+      "titolo": "Cuoci con le verdure",
+      "fase": "cottura",
+      "testo": "Unisci {{cipolla}} di cipolla, {{carote}} di carote, {{sedano}} di sedano, {{concentrato}} di concentrato, {{alloro}} di alloro e {{olio}} di olio. Copri a metà.",
+      "ingredienti": [
+        "cipolla",
+        "carote",
+        "sedano",
+        "concentrato",
+        "alloro",
+        "olio"
+      ],
+      "durata": {
+        "minuti": 70,
+        "attesa": false
+      },
+      "tecnica": "stufatura",
+      "attrezzatura": [],
+      "risultato": "I fagioli si schiacciano tra le dita."
+    },
+    {
+      "id": "regola",
+      "titolo": "Regola",
+      "fase": "cottura",
+      "testo": "Aggiungi {{sale}} di sale e {{limone}} di succo di limone.",
+      "ingredienti": [
+        "sale",
+        "limone"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il brodo è un po’ denso."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Raddoppiando, i tempi restano simili ma serve più tempo per arrivare al bollore.",
+  "note": [],
+  "sicurezza": [
+    "I fagioli secchi vanno sempre bolliti forte per almeno 10 minuti: poco cotti possono far male."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "ciotola:#d5dfe6:#d9843f|salsa#d98a42|fagioli#fff4dc*24|dischi#f08a24*10@.7|dischi#a9cf6e*8@.5|foglie#3c7d3a*7"
+}

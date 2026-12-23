@@ -2,7 +2,7 @@
 import { useSyncExternalStore } from 'react'
 
 const CON_ID = ['ricetta', 'cucina', 'ingrediente', 'modifica'] as const
-const SENZA_ID = ['home', 'ricette', 'cucine', 'ingredienti', 'altro', 'offline', 'crediti', 'casa', 'spesa', 'mie', 'backup', 'importa'] as const
+const SENZA_ID = ['home', 'ricette', 'cucine', 'ingredienti', 'altro', 'offline', 'crediti', 'casa', 'spesa', 'mie', 'backup', 'importa', 'confronto'] as const
 export type Rotta =
   | { pagina: (typeof SENZA_ID)[number]; parametri: URLSearchParams }
   | { pagina: (typeof CON_ID)[number]; id: string; parametri: URLSearchParams }

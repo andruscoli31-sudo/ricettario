@@ -1,0 +1,271 @@
+{
+  "id": "patatas-bravas",
+  "nome": "Patatas bravas",
+  "nomeOriginale": {
+    "lingua": "es",
+    "testo": "Patatas bravas"
+  },
+  "nomiAlternativi": [
+    "Patate piccanti"
+  ],
+  "descrizione": "Patate croccanti con una salsa rossa alla paprica.",
+  "portate": [
+    "antipasto",
+    "contorno"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 12,
+    "cottura": 55,
+    "attesa": 0,
+    "totale": 67
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "forno"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Spagna",
+      "regione": "Comunità di Madrid",
+      "localita": "Madrid"
+    }
+  ],
+  "cucine": [
+    "spagna"
+  ],
+  "notaOrigine": "Di solito le patate si friggono: qui sono al forno.",
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "patate",
+          "forma": "patate-crude",
+          "testoOriginale": "800 g di patate, sbucciate, a cubi",
+          "quantita": 800,
+          "unita": "g",
+          "preparazione": "a cubi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 800,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "60 ml di olio extravergine di oliva",
+          "quantita": 60,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "6 g di sale fino",
+          "quantita": 6,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 6,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "80 g di cipolla, sbucciata, tritata",
+          "quantita": 80,
+          "unita": "g",
+          "preparazione": "tritata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 80,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "2 spicchi di aglio, tritati",
+          "quantita": 2,
+          "unita": "spicchio",
+          "preparazione": "tritati",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "paprica",
+          "forma": "paprica-affumicata",
+          "testoOriginale": "2 cucchiaini di paprica affumicata",
+          "quantita": 2,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "peperoncino",
+          "forma": "peperoncino-macinato",
+          "testoOriginale": "½ cucchiaino di peperoncino macinato",
+          "quantita": 0.5,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "passata",
+          "forma": "passata-di-pomodoro",
+          "testoOriginale": "250 g di passata di pomodoro",
+          "quantita": 250,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aceto",
+          "forma": "aceto-di-vino-rosso",
+          "testoOriginale": "15 ml di aceto di vino rosso",
+          "quantita": 15,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "prepara-le-patate",
+      "titolo": "Prepara le patate",
+      "fase": "preparazione",
+      "testo": "Accendi il forno. Taglia {{patate}} di patate, asciugale e condiscile con {{olio|0.6}} di olio e {{sale|0.7}} di sale.",
+      "ingredienti": [
+        "patate",
+        "olio",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Teglia"
+      ],
+      "risultato": "I cubi sono asciutti e unti."
+    },
+    {
+      "id": "cuoci-le-patate",
+      "titolo": "Cuoci le patate",
+      "fase": "cottura",
+      "testo": "Inforna in un solo strato e gira a metà.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 40,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 210,
+        "dove": "forno"
+      },
+      "tecnica": "forno",
+      "attrezzatura": [],
+      "risultato": "Sono dorate e croccanti."
+    },
+    {
+      "id": "fai-la-salsa",
+      "titolo": "Fai la salsa",
+      "fase": "cottura",
+      "testo": "Cuoci {{cipolla}} di cipolla e {{aglio}} di aglio in {{olio|0.4}} di olio. Aggiungi {{paprica}} di paprica, {{peperoncino}} di peperoncino, {{passata}} di passata, {{aceto}} di aceto e {{sale|0.3}} di sale.",
+      "ingredienti": [
+        "cipolla",
+        "aglio",
+        "olio",
+        "paprica",
+        "peperoncino",
+        "passata",
+        "aceto",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 15,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Pentolino"
+      ],
+      "risultato": "La salsa è densa."
+    },
+    {
+      "id": "servi",
+      "titolo": "Servi",
+      "fase": "assemblaggio",
+      "testo": "Versa la salsa sulle patate appena sfornate.",
+      "ingredienti": [
+        "patate"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Le patate sono ancora croccanti."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Le patate vogliono spazio: per il doppio usa due teglie.",
+  "note": [],
+  "sicurezza": [],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "piatto:#d9c7a8:#fff7e8|cubi#e8b24a/#c98a2e*24@1.1|gocce#c8361f*16@1.3|foglie#3c8a3a*6"
+}

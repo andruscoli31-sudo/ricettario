@@ -301,3 +301,25 @@ textarea { resize: vertical; }
 .anteprima :is(th, td) { padding: 8px 6px 8px 0; text-align: left; font-weight: 400; border-top: 1px solid var(--linea); }
 .anteprima td { font-weight: 700; font-variant-numeric: tabular-nums; }
 .anteprima .avviso { padding: 0; }
+
+/* Valori a confronto */
+.confronto-pagina { display: grid; gap: 22px; padding-block: 8px 56px; max-width: 860px; }
+.confronto-pagina > * { min-width: 0; }
+.confronto-pagina h1 { font-size: clamp(2.375rem, 1.7rem + 3vw, 3.5rem); }
+.scelti { display: grid; gap: 14px 24px; }
+@media (min-width: 700px) { .scelti { grid-template-columns: 1fr 1fr; } }
+.scelto { display: grid; gap: 4px; align-content: start; justify-items: start; }
+.scelto label { display: grid; gap: 4px; width: 100%; }
+.scelto .casella-testo { min-height: 52px; }
+.scelto strong { font-size: 1.1875rem; line-height: 1.3; }
+.confronto { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.confronto :is(th, td) { padding: 10px 10px 10px 0; text-align: left; vertical-align: top; border-top: 1px solid var(--linea); font-weight: 400; overflow-wrap: anywhere; hyphens: auto; }
+.confronto thead th { border-top: 0; font-weight: 700; line-height: 1.25; }
+.confronto thead span { display: block; font-weight: 400; font-size: .9375rem; color: var(--tenue); }
+.confronto td { font-weight: 700; font-variant-numeric: tabular-nums; }
+.confronto small { display: block; font-weight: 400; font-size: .875rem; color: var(--tenue); }
+.confronto .rientro th { padding-left: 12px; color: var(--tenue); }
+.confronto .rientro td { font-weight: 400; }
+.barra { display: block; height: 8px; margin-top: 6px; background: var(--linea); }
+.barra i { display: block; height: 100%; background: var(--g2); }
+.confronto td:last-child .barra i { background: var(--g3); }

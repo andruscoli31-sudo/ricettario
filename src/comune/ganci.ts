@@ -30,14 +30,15 @@ export function useFiltri(parametri: URLSearchParams) {
     return {
       testo: p.get('testo') ?? '', portata: p.get('portata'), cucina: p.get('cucina'), paese: p.get('paese'), tecnica: p.get('tecnica'),
       tempo: Number(p.get('tempo')) || null, difficolta: p.get('difficolta'), ingredienti: Number(p.get('ingredienti')) || null,
+      energia: p.get('energia'), proteine: p.get('proteine'), carboidrati: p.get('carboidrati'), grassi: p.get('grassi'), fibre: p.get('fibre'),
       preferiti: p.has('preferiti'),
     }
   }, [chiave])
   // Mentre si scrive la casella resta pronta: l'elenco può arrivare un attimo dopo.
   const lenti = useDeferredValue(valori)
   const ricette = useMemo(() => {
-    const { preferiti: solo, ...f } = lenti
-    return filtra(indice.ricette, { ...f, solo: solo ? preferiti : null })
+    const { preferiti: solo, energia, proteine, carboidrati, grassi, fibre, ...f } = lenti
+    return filtra(indice.ricette, { ...f, valori: [energia, proteine, carboidrati, grassi, fibre], solo: solo ? preferiti : null })
   }, [indice, lenti, preferiti])
   const cambia = (nuovi: Partial<Record<keyof typeof valori, string | number | null>>) =>
     sostituisci(urlRicette({ ...valori, preferiti: valori.preferiti ? 1 : null, ...nuovi }))

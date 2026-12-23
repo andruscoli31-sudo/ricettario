@@ -1,48 +1,170 @@
 {
-  "cerca": {},
-  "scarica": {
-    "risotto-allo-zafferano": "File:Risotto alla Milanese.JPG",
-    "pasta-e-fagioli": "File:Pasta e fagioli cannellini.jpg",
-    "crema-pasticcera": "File:Pastry cream.jpg",
-    "soupe-a-l-oignon": "File:Soupe à l'oignon.jpg",
-    "limonata-alla-menta": "File:Mint lemonade (Homemade).jpg",
-    "shakshuka": "File:Shakshuka by Calliopejen1.jpg",
-    "raita-di-cetriolo": "File:Kheere Ka Raita.JPG",
-    "palak-paneer": "File:Palak Paneer (Cottage cheese in spinach gravy).jpg",
-    "gaeng-khiao-wan": "File:Thai green chicken curry and roti.jpg",
-    "goi-cuon": "File:Gỏi cuốn.jpg",
-    "guacamole": "File:El tango guacamole.jpg",
-    "jollof-rice": "File:Jollof (Jollof- Rice).jpg",
-    "pancakes": "File:Blueberry Pancake - Nowhere Man 2025-07-10.jpg",
-    "quinoa-con-verdure": "File:Summer Quinoa Salad (Vegan) (7475479352).jpg",
-    "spaghetti-aglio-olio": "File:Spaghetti aglio e olio KB.jpg",
-    "minestrone-di-verdure": "File:Homemade minestrone.jpg",
-    "parmigiana-di-melanzane": "File:Parmigiana di melanzane.jpg",
-    "pesto-di-basilico": "File:Pesto alla genovese.jpg",
-    "pollo-alla-cacciatora": "File:Flickr preppybyday 4618397089--Chicken cacciatore.jpg",
-    "panna-cotta-ai-frutti": "File:Panacota Il Buco Sabadell.JPG",
-    "gazpacho-andaluz": "File:Gazpacho - La Ola.JPG",
-    "gambas-al-ajillo": "File:2014-07-11 23-57-48 - Benidorm - 50711441746.jpg",
-    "ratatouille": "File:Ratatouille mit Hüttenkäse.jpg",
-    "crepes-dolci": "File:Crepe au beurre.JPG",
-    "insalata-greca": "File:Horiatiki salad.jpg",
-    "tzatziki": "File:Tzatziki01.jpg",
-    "tabbule": "File:Flickr - cyclonebill - Tabbouleh.jpg",
-    "falafel": "File:Falafel - Spain.JPG",
-    "mujaddara": "File:Mujaddara.jpg",
-    "mercimek-corbasi": "File:Mercimek in çanak.jpg",
-    "menemen": "File:Menemen in a sahan.jpg",
-    "couscous-alle-verdure": "File:Liat Portal for Foodie Disorder - Algerian Couscous with Vegetables.jpg",
-    "te-alla-menta": "File:Mint tea, Marrakesh.jpg",
-    "dal-tadka": "File:CLIMG 20150614 222039.jpg",
-    "chana-masala": "File:Chana masala.jpg",
-    "chapati": "File:Chappathi - ചപ്പാത്തി.JPG",
-    "fanqie-chao-jidan": "File:Hunan cuisine, stir-fried tomato with eggs.jpg",
-    "pai-huanggua": "File:Кинеска салата со краставица и лук.jpg",
-    "oyakodon": "File:Oyakodon 003.jpg",
-    "bibimbap": "File:Bibimbap 3.jpg",
-    "pico-de-gallo": "File:Mmm... Pico de Gallo (5923456035).jpg",
-    "scones": "File:Baking (9677274995).jpg",
-    "pao-de-queijo": "File:Cheesebread.jpg"
-  }
+  "cerca": {
+    "cacio-e-pepe": [
+      "Cacio e pepe"
+    ],
+    "pasta-al-pomodoro": [
+      "Pasta al pomodoro",
+      "Penne al pomodoro"
+    ],
+    "ribollita": [
+      "Ribollita"
+    ],
+    "caponata": [
+      "Caponata"
+    ],
+    "frittata-di-zucchine": [
+      "Frittata di zucchine",
+      "zucchini frittata"
+    ],
+    "polpette-al-sugo": [
+      "Polpette al sugo",
+      "meatballs tomato sauce"
+    ],
+    "bruschetta-al-pomodoro": [
+      "Bruschetta pomodoro",
+      "tomato bruschetta"
+    ],
+    "salade-nicoise": [
+      "Salade niçoise"
+    ],
+    "clafoutis-aux-cerises": [
+      "Clafoutis cerises",
+      "cherry clafoutis"
+    ],
+    "patatas-bravas": [
+      "Patatas bravas"
+    ],
+    "fasolada": [
+      "Fasolada",
+      "Fasolatha"
+    ],
+    "spanakopita": [
+      "Spanakopita"
+    ],
+    "imam-bayildi": [
+      "Imam bayildi",
+      "İmambayıldı"
+    ],
+    "mutabbal": [
+      "Baba ghanoush",
+      "Mutabbal"
+    ],
+    "fattoush": [
+      "Fattoush"
+    ],
+    "zaalouk": [
+      "Zaalouk"
+    ],
+    "harira": [
+      "Harira"
+    ],
+    "aloo-gobi": [
+      "Aloo gobi"
+    ],
+    "masala-chai": [
+      "Masala chai"
+    ],
+    "jeera-rice": [
+      "Jeera rice"
+    ],
+    "suan-rong-xilanhua": [
+      "broccoli garlic stir fry",
+      "蒜蓉西兰花"
+    ],
+    "horenso-no-goma-ae": [
+      "Gomaae spinach",
+      "ほうれん草 胡麻和え"
+    ],
+    "pajeon": [
+      "Pajeon"
+    ],
+    "nuoc-cham": [
+      "Nước chấm",
+      "Nuoc cham"
+    ],
+    "phat-kaphrao-gai": [
+      "Phat kaphrao",
+      "ผัดกะเพรา"
+    ],
+    "sopa-de-frijoles-negros": [
+      "Black bean soup",
+      "Sopa de frijoles negros"
+    ],
+    "brigadeiro": [
+      "Brigadeiro"
+    ],
+    "maafe": [
+      "Maafe",
+      "Mafé"
+    ],
+    "gomen": [
+      "Gomen Ethiopian collard greens",
+      "Ethiopian gomen"
+    ],
+    "lecso": [
+      "Lecsó"
+    ],
+    "leek-and-potato-soup": [
+      "Leek potato soup",
+      "potato leek soup"
+    ],
+    "porridge": [
+      "Porridge oats blueberries",
+      "oatmeal porridge bowl"
+    ],
+    "shortbread": [
+      "Shortbread"
+    ],
+    "mac-and-cheese": [
+      "Macaroni and cheese baked",
+      "Macaroni and cheese"
+    ],
+    "banana-bread": [
+      "Banana bread"
+    ],
+    "coleslaw": [
+      "Coleslaw"
+    ],
+    "svensk-artsoppa": [
+      "Ärtsoppa",
+      "Swedish pea soup"
+    ],
+    "pressgurka": [
+      "Pressgurka",
+      "cucumber salad"
+    ],
+    "chokladbollar": [
+      "Chokladboll",
+      "Chokladbollar"
+    ],
+    "rice-and-peas": [
+      "Rice and peas Jamaican",
+      "Rice and peas"
+    ],
+    "maduros": [
+      "Plátanos maduros fritos",
+      "fried sweet plantains"
+    ],
+    "nasi-goreng": [
+      "Nasi goreng"
+    ],
+    "gado-gado": [
+      "Gado-gado"
+    ],
+    "pisang-goreng": [
+      "Pisang goreng"
+    ],
+    "kuku-sabzi": [
+      "Kuku sabzi"
+    ],
+    "mirza-ghasemi": [
+      "Mirza ghasemi"
+    ],
+    "adas-polo": [
+      "Adas polo",
+      "عدس پلو"
+    ]
+  },
+  "scarica": {}
 }

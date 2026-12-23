@@ -1,0 +1,286 @@
+{
+  "id": "polpette-al-sugo",
+  "nome": "Polpette al sugo",
+  "nomeOriginale": null,
+  "nomiAlternativi": [],
+  "descrizione": "Polpette morbide, cotte piano nel pomodoro.",
+  "portate": [
+    "secondo"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 20,
+    "cottura": 33,
+    "attesa": 0,
+    "totale": 53
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "stufatura",
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Italia"
+    }
+  ],
+  "cucine": [
+    "italia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "manzo",
+          "forma": "manzo-macinato",
+          "testoOriginale": "400 g di manzo macinato, crudo",
+          "quantita": 400,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pane",
+          "forma": "pane-casereccio",
+          "testoOriginale": "80 g di pane casereccio, solo mollica",
+          "quantita": 80,
+          "unita": "g",
+          "preparazione": "solo mollica",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 80,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "latte",
+          "forma": "latte-intero",
+          "testoOriginale": "80 ml di latte intero",
+          "quantita": 80,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 80,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "1 uovo",
+          "quantita": 1,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "parmigiano",
+          "forma": "parmigiano-grattugiato",
+          "testoOriginale": "50 g di Parmigiano Reggiano, grattugiato",
+          "quantita": 50,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 50,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "prezzemolo",
+          "forma": "prezzemolo-fresco",
+          "testoOriginale": "8 g di prezzemolo fresco, tritato",
+          "quantita": 8,
+          "unita": "g",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 8,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "6 g di sale fino",
+          "quantita": 6,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 6,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "passata",
+          "forma": "passata-di-pomodoro",
+          "testoOriginale": "700 g di passata di pomodoro",
+          "quantita": 700,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 700,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "100 g di cipolla, sbucciata, tritata",
+          "quantita": 100,
+          "unita": "g",
+          "preparazione": "tritata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "40 ml di olio extravergine di oliva",
+          "quantita": 40,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "ammolla-il-pane",
+      "titolo": "Ammolla il pane",
+      "fase": "preparazione",
+      "testo": "Bagna {{pane}} di mollica con {{latte}} di latte, poi strizzala.",
+      "ingredienti": [
+        "pane",
+        "latte"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "La mollica è morbida ma non gocciola."
+    },
+    {
+      "id": "forma-le-polpette",
+      "titolo": "Forma le polpette",
+      "fase": "preparazione",
+      "testo": "Mescola {{manzo}} di macinato, il pane, {{uova}}, {{parmigiano}} di parmigiano, {{prezzemolo}} di prezzemolo e {{sale|0.6}} di sale. Forma palline grandi come una noce.",
+      "ingredienti": [
+        "manzo",
+        "uova",
+        "parmigiano",
+        "prezzemolo",
+        "sale",
+        "pane"
+      ],
+      "durata": {
+        "minuti": 15,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Ciotola"
+      ],
+      "risultato": "Le palline tengono la forma."
+    },
+    {
+      "id": "avvia-il-sugo",
+      "titolo": "Avvia il sugo",
+      "fase": "cottura",
+      "testo": "Cuoci {{cipolla}} di cipolla in {{olio}} di olio, poi aggiungi {{passata}} di passata e {{sale|0.4}} di sale.",
+      "ingredienti": [
+        "cipolla",
+        "olio",
+        "passata",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella larga con coperchio"
+      ],
+      "risultato": "Il sugo sobbolle."
+    },
+    {
+      "id": "cuoci-le-polpette",
+      "titolo": "Cuoci le polpette",
+      "fase": "cottura",
+      "testo": "Metti le polpette nel sugo in un solo strato. Copri e gira a metà.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 25,
+        "attesa": false
+      },
+      "tecnica": "stufatura",
+      "temperatura": {
+        "gradi": 71,
+        "dove": "cuore"
+      },
+      "attrezzatura": [],
+      "risultato": "Il centro non è più rosa."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Le polpette devono stare in un solo strato: per il doppio usa due padelle.",
+  "note": [],
+  "sicurezza": [
+    "La carne macinata va cotta fino a 71 °C al centro.",
+    "Lava le mani e il piano dopo aver toccato la carne cruda."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "ciotola:#d8c8b0:#c43d20|salsa#cf4524|palline#8a4a2a/#a9643c*8@2.1|foglie#2f8a3b*10|scaglie#fff4d6*8"
+}

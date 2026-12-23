@@ -1,0 +1,322 @@
+{
+  "id": "kuku-sabzi",
+  "nome": "Frittata alle erbe persiana",
+  "nomeOriginale": {
+    "lingua": "fa",
+    "testo": "کوکو سبزی",
+    "traslitterazione": "kuku sabzi"
+  },
+  "nomiAlternativi": [
+    "Kuku sabzi"
+  ],
+  "descrizione": "Più erbe che uova: verde, profumata, con noci e uvetta.",
+  "portate": [
+    "secondo",
+    "antipasto"
+  ],
+  "sottocategorie": [],
+  "porzioni": 6,
+  "tempi": {
+    "preparazione": 25,
+    "cottura": 22,
+    "attesa": 0,
+    "totale": 47
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Iran"
+    }
+  ],
+  "cucine": [
+    "iran"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "prezzemolo",
+          "forma": "prezzemolo-fresco",
+          "testoOriginale": "100 g di prezzemolo fresco, tritato",
+          "quantita": 100,
+          "unita": "g",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "coriandolo",
+          "forma": "coriandolo-fresco",
+          "testoOriginale": "100 g di coriandolo fresco, tritato",
+          "quantita": 100,
+          "unita": "g",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aneto",
+          "forma": "aneto-fresco",
+          "testoOriginale": "50 g di aneto fresco, tritato",
+          "quantita": 50,
+          "unita": "g",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 50,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipollotto",
+          "forma": "cipollotto-fresco",
+          "testoOriginale": "100 g di cipollotti, tritato",
+          "quantita": 100,
+          "unita": "g",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "5 uova",
+          "quantita": 5,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "farina",
+          "forma": "farina-00",
+          "testoOriginale": "15 g di farina di frumento tipo 00",
+          "quantita": 15,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "lievito",
+          "forma": "lievito-per-dolci",
+          "testoOriginale": "1 cucchiaino di lievito per dolci",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Pesalo con precisione: in eccesso lascia un retrogusto."
+        },
+        {
+          "id": "curcuma",
+          "forma": "curcuma-macinata",
+          "testoOriginale": "½ cucchiaino di curcuma in polvere",
+          "quantita": 0.5,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "6 g di sale fino",
+          "quantita": 6,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 6,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "noci",
+          "forma": "noci",
+          "testoOriginale": "50 g di gherigli di noce, tritate",
+          "quantita": 50,
+          "unita": "g",
+          "preparazione": "tritate",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 50,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "uvetta",
+          "forma": "uvetta",
+          "testoOriginale": "30 g di uvetta",
+          "quantita": 30,
+          "unita": "g",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-di-girasole",
+          "testoOriginale": "50 ml di olio di girasole",
+          "quantita": 50,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 50,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "trita-le-erbe",
+      "titolo": "Trita le erbe",
+      "fase": "preparazione",
+      "testo": "Lava, asciuga bene e trita {{prezzemolo}} di prezzemolo, {{coriandolo}} di coriandolo, {{aneto}} di aneto e {{cipollotto}} di cipollotto.",
+      "ingredienti": [
+        "prezzemolo",
+        "coriandolo",
+        "aneto",
+        "cipollotto"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Le erbe sono asciutte."
+    },
+    {
+      "id": "mescola",
+      "titolo": "Mescola",
+      "fase": "preparazione",
+      "testo": "Sbatti {{uova}} con {{farina}} di farina, {{lievito}} di lievito, {{curcuma}} di curcuma e {{sale}} di sale. Unisci le erbe, {{noci}} di noci e {{uvetta}} di uvetta.",
+      "ingredienti": [
+        "uova",
+        "farina",
+        "lievito",
+        "curcuma",
+        "sale",
+        "noci",
+        "uvetta",
+        "prezzemolo",
+        "coriandolo",
+        "aneto",
+        "cipollotto"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Ciotola"
+      ],
+      "risultato": "È denso e verde."
+    },
+    {
+      "id": "cuoci-il-primo",
+      "titolo": "Cuoci il primo lato",
+      "fase": "cottura",
+      "testo": "Scalda {{olio}} di olio, versa il composto e livella. Copri e cuoci a fuoco basso.",
+      "ingredienti": [
+        "olio"
+      ],
+      "durata": {
+        "minuti": 14,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella antiaderente da 24 cm"
+      ],
+      "risultato": "Il sotto è scuro e la superficie è quasi soda."
+    },
+    {
+      "id": "cuoci-il-secondo",
+      "titolo": "Cuoci il secondo lato",
+      "fase": "cottura",
+      "testo": "Taglia in quattro, gira ogni pezzo e finisci la cottura.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 71,
+        "dove": "cuore"
+      },
+      "attrezzatura": [],
+      "risultato": "Il centro è rappreso."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Con 5 uova usa una padella da 24 cm; per il doppio usane due.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma entro 2 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "padella:#2f3437:#3f6b2f|cerchio#4a7a35/#345a26@.88|foglie#6ca04a*30|punti#c98f4a*16|palline#5a2a2a*7@.5"
+}

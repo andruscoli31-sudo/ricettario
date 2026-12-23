@@ -55,6 +55,7 @@ function DettagliForma({ f }: { f: Forma }) {
       <h3>{f.nome}</h3>
       {misure.length > 0 && <p>{misure.join('; ')}.</p>}
       {f.allergeni.contiene.length > 0 && <p>Allergeni: {elenco(f.allergeni.contiene.map((a) => ALLERGENE[a]))}.</p>}
+      {f.collegamento && <p><a href={url('confronto', { tipo: 'ingredienti', a: f.id })}>Valori per 100 g</a></p>}
       {!f.allergeni.verificati && <p>Allergeni non verificati: controlla l’etichetta.</p>}
     </li>
   )

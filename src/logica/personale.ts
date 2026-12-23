@@ -1,5 +1,6 @@
 /** Ricette personali: dalla scheda del modulo alla ricetta completa e ritorno. */
 import type { FormaCompleta, Portata, Ricetta, RigaIngrediente, SchedaRicetta, Unita, VoceIndice } from '../modello/schema.ts'
+import { valoriPerFiltri } from './nutrienti.ts'
 import { righeRicetta } from './testo.ts'
 import { inGrammi, normalizza } from './unita.ts'
 
@@ -193,6 +194,6 @@ export function voceDa(s: SchedaRicetta): VoceIndice {
     id: r.id, nome: r.nome, nomeOriginale: r.nomeOriginale, nomiAlternativi: r.nomiAlternativi, descrizione: r.descrizione, portate: r.portate, cucine: r.cucine,
     paesi: [], tempi: r.tempi, difficolta: r.difficolta, tecniche: r.tecniche, porzioni: r.porzioni, stato: r.stato, immagine: r.immagine,
     ...(r.disegno ? { disegno: r.disegno } : {}), ingredienti: forme.map((f) => s.forme[f]!.nome), numeroIngredienti: forme.length, forme,
-    facoltative: forme.filter((f) => righe.every((x) => x.forma !== f || x.ruolo === 'facoltativo')), versione: '',
+    facoltative: forme.filter((f) => righe.every((x) => x.forma !== f || x.ruolo === 'facoltativo')), versione: '', ...valoriPerFiltri(r, s.forme),
   }
 }

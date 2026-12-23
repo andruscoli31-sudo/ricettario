@@ -1,0 +1,249 @@
+{
+  "id": "gomen",
+  "nome": "Cavolo stufato etiope",
+  "nomeOriginale": {
+    "lingua": "am",
+    "testo": "ጎመን",
+    "traslitterazione": "gomän"
+  },
+  "nomiAlternativi": [
+    "Gomen"
+  ],
+  "descrizione": "Cavolo nero cotto piano con cipolla, aglio e zenzero.",
+  "portate": [
+    "contorno"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 0,
+    "cottura": 39,
+    "attesa": 0,
+    "totale": 39
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "stufatura"
+  ],
+  "origini": [
+    {
+      "continente": "Africa",
+      "paese": "Etiopia"
+    }
+  ],
+  "cucine": [
+    "etiopia"
+  ],
+  "notaOrigine": "In Etiopia si usa un cavolo a foglia larga: il cavolo nero gli somiglia.",
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "cavolo",
+          "forma": "cavolo-nero-crudo",
+          "testoOriginale": "600 g di cavolo nero, senza costa, a strisce",
+          "quantita": 600,
+          "unita": "g",
+          "preparazione": "senza costa, a strisce",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 600,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "200 g di cipolla, sbucciata, tritata",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "tritata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-di-girasole",
+          "testoOriginale": "40 ml di olio di girasole",
+          "quantita": 40,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "4 spicchi di aglio, tritati",
+          "quantita": 4,
+          "unita": "spicchio",
+          "preparazione": "tritati",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "zenzero",
+          "forma": "zenzero-fresco",
+          "testoOriginale": "15 g di zenzero fresco, grattugiato",
+          "quantita": 15,
+          "unita": "g",
+          "preparazione": "grattugiato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "peperoncino",
+          "forma": "peperoncino-verde-fresco",
+          "testoOriginale": "1 peperoncino verde, a fettine",
+          "quantita": 1,
+          "unita": "pezzo",
+          "preparazione": "a fettine",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "cardamomo",
+          "forma": "cardamomo-macinato",
+          "testoOriginale": "¼ cucchiaino di cardamomo macinato",
+          "quantita": 0.25,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "200 ml di acqua",
+          "quantita": 200,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "6 g di sale fino",
+          "quantita": 6,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 6,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "cuoci-la-cipolla",
+      "titolo": "Cuoci la cipolla",
+      "fase": "cottura",
+      "testo": "Cuoci {{cipolla}} di cipolla in {{olio}} di olio. Aggiungi {{aglio}} di aglio e {{zenzero}} di zenzero.",
+      "ingredienti": [
+        "cipolla",
+        "olio",
+        "aglio",
+        "zenzero"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Pentola con coperchio"
+      ],
+      "risultato": "La cipolla è morbida ma chiara."
+    },
+    {
+      "id": "stufa-il-cavolo",
+      "titolo": "Stufa il cavolo",
+      "fase": "cottura",
+      "testo": "Unisci {{cavolo}} di cavolo, {{acqua}} di acqua e {{sale}} di sale. Copri.",
+      "ingredienti": [
+        "cavolo",
+        "acqua",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 25,
+        "attesa": false
+      },
+      "tecnica": "stufatura",
+      "attrezzatura": [],
+      "risultato": "Le foglie sono molto tenere."
+    },
+    {
+      "id": "completa",
+      "titolo": "Completa",
+      "fase": "cottura",
+      "testo": "Togli il coperchio e aggiungi {{peperoncino}} e {{cardamomo}} di cardamomo.",
+      "ingredienti": [
+        "peperoncino",
+        "cardamomo"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il liquido è quasi asciutto."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Per il doppio aggiungi il cavolo in più volte: cala molto.",
+  "note": [],
+  "sicurezza": [],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "ciotola:#7a5230:#4a6b38|foglie#2f5a34/#4c7a45*38@1.5|cubi#f3e6c2*9@.5|dischi#7ab84f*7@.5"
+}

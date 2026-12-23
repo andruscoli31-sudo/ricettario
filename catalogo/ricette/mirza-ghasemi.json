@@ -1,0 +1,253 @@
+{
+  "id": "mirza-ghasemi",
+  "nome": "Melanzane e uova alla persiana",
+  "nomeOriginale": {
+    "lingua": "fa",
+    "testo": "میرزا قاسمی",
+    "traslitterazione": "mirzā qāsemi"
+  },
+  "nomiAlternativi": [
+    "Mirza ghasemi"
+  ],
+  "descrizione": "Melanzane arrostite con pomodoro, molto aglio e uova.",
+  "portate": [
+    "antipasto",
+    "secondo"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 0,
+    "cottura": 63,
+    "attesa": 0,
+    "totale": 63
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "forno",
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Iran",
+      "regione": "Gilan"
+    }
+  ],
+  "cucine": [
+    "iran"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "melanzane",
+          "forma": "melanzane-crude",
+          "testoOriginale": "900 g di melanzane",
+          "quantita": 900,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 900,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-di-girasole",
+          "testoOriginale": "50 ml di olio di girasole",
+          "quantita": 50,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 50,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "6 spicchi di aglio, tritati",
+          "quantita": 6,
+          "unita": "spicchio",
+          "preparazione": "tritati",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "curcuma",
+          "forma": "curcuma-macinata",
+          "testoOriginale": "½ cucchiaino di curcuma in polvere",
+          "quantita": 0.5,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "pomodori",
+          "forma": "pomodori-freschi",
+          "testoOriginale": "350 g di pomodori maturi, grattugiati",
+          "quantita": 350,
+          "unita": "g",
+          "preparazione": "grattugiati",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 350,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "6 g di sale fino",
+          "quantita": 6,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 6,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "3 uova",
+          "quantita": 3,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "pepe",
+          "forma": "pepe-nero",
+          "testoOriginale": "½ cucchiaino di pepe nero",
+          "quantita": 0.5,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "arrostisci-le-melanzane",
+      "titolo": "Arrostisci le melanzane",
+      "fase": "cottura",
+      "testo": "Accendi il grill del forno. Buca {{melanzane}} di melanzane e cuocile girandole. Poi sbucciale e trita la polpa.",
+      "ingredienti": [
+        "melanzane"
+      ],
+      "durata": {
+        "minuti": 40,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 230,
+        "dove": "forno"
+      },
+      "tecnica": "forno",
+      "attrezzatura": [
+        "Teglia"
+      ],
+      "risultato": "La buccia è bruciacchiata e l’interno è molle."
+    },
+    {
+      "id": "cuoci-laglio",
+      "titolo": "Cuoci l’aglio",
+      "fase": "cottura",
+      "testo": "Scalda {{olio}} di olio con {{aglio}} di aglio e {{curcuma}} di curcuma.",
+      "ingredienti": [
+        "olio",
+        "aglio",
+        "curcuma"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella larga"
+      ],
+      "risultato": "L’aglio è dorato, non scuro."
+    },
+    {
+      "id": "unisci-le-verdure",
+      "titolo": "Unisci le verdure",
+      "fase": "cottura",
+      "testo": "Aggiungi la polpa, {{pomodori}} di pomodori, {{sale}} di sale e {{pepe}} di pepe.",
+      "ingredienti": [
+        "pomodori",
+        "sale",
+        "pepe",
+        "melanzane"
+      ],
+      "durata": {
+        "minuti": 15,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il liquido è quasi asciutto."
+    },
+    {
+      "id": "aggiungi-le-uova",
+      "titolo": "Aggiungi le uova",
+      "fase": "cottura",
+      "testo": "Fai spazio al centro, rompi {{uova}}, aspetta un minuto e mescola.",
+      "ingredienti": [
+        "uova"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Le uova sono del tutto rapprese."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Raddoppiando, asciuga bene le verdure prima di mettere le uova.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma entro 2 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "padella:#2f3437:#b8622c|salsa#b5652e|pezzi#8a5a3c/#c98a50*14|scaglie#f7cf50*14|punti#fff*10|foglie#3c8a3a*6"
+}

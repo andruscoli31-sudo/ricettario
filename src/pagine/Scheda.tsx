@@ -54,7 +54,7 @@ export function Scheda({ id, porzioni: richieste, fissa }: { id: string; porzion
             </li>
           ))}</ol>
         </section>
-        <section className="blocco"><h2>Valori per porzione</h2><Nutrizione scheda={scheda} /></section>
+        <section className="blocco"><h2>Valori nutrizionali</h2><Nutrizione scheda={scheda} /></section>
         <section className="blocco"><h2>Allergeni</h2><Allergeni scheda={scheda} /></section>
         {r.sicurezza.length > 0 && <section className="blocco"><h2>Sicurezza</h2><Elenco voci={r.sicurezza} /></section>}
         <section className="blocco"><h2>Origine e note</h2><div><Origine scheda={scheda} /><Elenco voci={[...r.note, r.notaPorzioni]} /></div></section>

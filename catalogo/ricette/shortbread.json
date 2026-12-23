@@ -1,0 +1,200 @@
+{
+  "id": "shortbread",
+  "nome": "Biscotti al burro scozzesi",
+  "nomeOriginale": {
+    "lingua": "en",
+    "testo": "Shortbread"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Tre ingredienti, tanto burro: friabili e semplici.",
+  "portate": [
+    "dolce"
+  ],
+  "sottocategorie": [],
+  "porzioni": 12,
+  "tempi": {
+    "preparazione": 15,
+    "cottura": 40,
+    "attesa": 60,
+    "totale": 115
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "forno"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Regno Unito",
+      "regione": "Scozia"
+    }
+  ],
+  "cucine": [
+    "regno-unito"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "burro",
+          "forma": "burro-dolce",
+          "testoOriginale": "200 g di burro, morbido",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "morbido",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "zucchero",
+          "forma": "zucchero-semolato",
+          "testoOriginale": "100 g di zucchero semolato",
+          "quantita": 100,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "farina",
+          "forma": "farina-00",
+          "testoOriginale": "300 g di farina di frumento tipo 00",
+          "quantita": 300,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 300,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "2 g di sale fino",
+          "quantita": 2,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 2,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "lavora-il-burro",
+      "titolo": "Lavora il burro",
+      "fase": "preparazione",
+      "testo": "Mescola {{burro}} di burro con {{zucchero}} di zucchero.",
+      "ingredienti": [
+        "burro",
+        "zucchero"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Ciotola"
+      ],
+      "risultato": "È chiaro e cremoso."
+    },
+    {
+      "id": "fai-limpasto",
+      "titolo": "Fai l’impasto",
+      "fase": "preparazione",
+      "testo": "Unisci {{farina}} di farina e {{sale}} di sale, lavorando poco. Stendi nella teglia e buca con la forchetta.",
+      "ingredienti": [
+        "farina",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 7,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Teglia da 20 cm"
+      ],
+      "risultato": "L’impasto sta insieme quando lo premi."
+    },
+    {
+      "id": "raffredda",
+      "titolo": "Raffredda",
+      "fase": "preparazione",
+      "testo": "Metti in frigorifero e accendi il forno.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 30,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "È sodo."
+    },
+    {
+      "id": "cuoci",
+      "titolo": "Cuoci",
+      "fase": "cottura",
+      "testo": "Inforna. Taglia a pezzi mentre è ancora caldo.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 40,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 160,
+        "dove": "forno"
+      },
+      "tecnica": "forno",
+      "attrezzatura": [],
+      "risultato": "È appena dorato, non scuro."
+    },
+    {
+      "id": "fai-raffreddare",
+      "titolo": "Fai raffreddare",
+      "fase": "assemblaggio",
+      "testo": "Lascia nella teglia.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 30,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "I pezzi si staccano senza rompersi."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Per il doppio usa due teglie: lo spessore deve restare di circa 1,5 cm.",
+  "note": [],
+  "sicurezza": [],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "tagliere:#8a5a34:#b07a4a|pezzi#f0d29a/#e0b670*12@2|punti#c0924c*50"
+}

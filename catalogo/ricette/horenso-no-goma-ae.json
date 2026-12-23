@@ -1,0 +1,187 @@
+{
+  "id": "horenso-no-goma-ae",
+  "nome": "Spinaci al sesamo",
+  "nomeOriginale": {
+    "lingua": "ja",
+    "testo": "ほうれん草の胡麻和え",
+    "traslitterazione": "hōrensō no goma-ae"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Spinaci scottati, conditi con sesamo tostato e pestato.",
+  "portate": [
+    "contorno"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 5,
+    "cottura": 6,
+    "attesa": 0,
+    "totale": 11
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "bollitura",
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Giappone"
+    }
+  ],
+  "cucine": [
+    "giappone"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "spinaci",
+          "forma": "spinaci-freschi",
+          "testoOriginale": "400 g di spinaci freschi",
+          "quantita": 400,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sesamo",
+          "forma": "sesamo-semi",
+          "testoOriginale": "30 g di semi di sesamo",
+          "quantita": 30,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "salsa",
+          "forma": "salsa-di-soia-chiara",
+          "testoOriginale": "20 ml di salsa di soia chiara",
+          "quantita": 20,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "zucchero",
+          "forma": "zucchero-semolato",
+          "testoOriginale": "10 g di zucchero semolato",
+          "quantita": 10,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "scotta-gli-spinaci",
+      "titolo": "Scotta gli spinaci",
+      "fase": "cottura",
+      "testo": "Tuffa {{spinaci}} di spinaci in acqua bollente, poi raffreddali in acqua fredda.",
+      "ingredienti": [
+        "spinaci"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Pentola"
+      ],
+      "risultato": "Sono verdi e appena teneri."
+    },
+    {
+      "id": "strizza-e-taglia",
+      "titolo": "Strizza e taglia",
+      "fase": "preparazione",
+      "testo": "Strizza bene gli spinaci e tagliali a pezzi di 4 cm.",
+      "ingredienti": [
+        "spinaci"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Non esce più acqua."
+    },
+    {
+      "id": "tosta-il-sesamo",
+      "titolo": "Tosta il sesamo",
+      "fase": "cottura",
+      "testo": "Tosta {{sesamo}} di sesamo a fuoco basso, poi pestalo.",
+      "ingredienti": [
+        "sesamo"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella",
+        "Mortaio"
+      ],
+      "risultato": "È dorato e profuma di noce."
+    },
+    {
+      "id": "condisci",
+      "titolo": "Condisci",
+      "fase": "assemblaggio",
+      "testo": "Mescola il sesamo con {{salsa}} di salsa di soia e {{zucchero}} di zucchero, poi unisci gli spinaci.",
+      "ingredienti": [
+        "salsa",
+        "zucchero",
+        "spinaci"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il condimento copre tutto."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Condisci all’ultimo: gli spinaci rilasciano acqua.",
+  "note": [],
+  "sicurezza": [],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "ciotola:#26324a:#3f6b3a|foglie#2f6b35/#4f8f45*34@1.4|punti#f0dca8*40"
+}

@@ -1,0 +1,198 @@
+{
+  "id": "bruschetta-al-pomodoro",
+  "nome": "Bruschetta al pomodoro",
+  "nomeOriginale": null,
+  "nomiAlternativi": [],
+  "descrizione": "Pane tostato, aglio strofinato e pomodori maturi.",
+  "portate": [
+    "antipasto",
+    "snack"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 11,
+    "cottura": 4,
+    "attesa": 0,
+    "totale": 15
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "griglia",
+    "a_crudo"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Italia"
+    }
+  ],
+  "cucine": [
+    "italia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "pane",
+          "forma": "pane-casereccio",
+          "testoOriginale": "240 g di pane casereccio, in 8 fette",
+          "quantita": 240,
+          "unita": "g",
+          "preparazione": "in 8 fette",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 240,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pomodori",
+          "forma": "pomodori-freschi",
+          "testoOriginale": "400 g di pomodori maturi, a cubetti",
+          "quantita": 400,
+          "unita": "g",
+          "preparazione": "a cubetti",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "1 spicchio di aglio",
+          "quantita": 1,
+          "unita": "spicchio",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "40 ml di olio extravergine di oliva",
+          "quantita": 40,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "basilico",
+          "forma": "basilico-fresco",
+          "testoOriginale": "8 g di basilico fresco",
+          "quantita": 8,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 8,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "3 g di sale fino",
+          "quantita": 3,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 3,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "condisci-i-pomodori",
+      "titolo": "Condisci i pomodori",
+      "fase": "preparazione",
+      "testo": "Mescola {{pomodori}} di pomodori, {{olio}} di olio, {{basilico}} di basilico e {{sale}} di sale.",
+      "ingredienti": [
+        "pomodori",
+        "olio",
+        "basilico",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "I pomodori sono lucidi."
+    },
+    {
+      "id": "tosta-il-pane",
+      "titolo": "Tosta il pane",
+      "fase": "cottura",
+      "testo": "Tosta {{pane}} di pane sulla griglia o in padella, da entrambi i lati.",
+      "ingredienti": [
+        "pane"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "tecnica": "griglia",
+      "attrezzatura": [
+        "Griglia o padella"
+      ],
+      "risultato": "È croccante fuori e morbido dentro."
+    },
+    {
+      "id": "componi",
+      "titolo": "Componi",
+      "fase": "assemblaggio",
+      "testo": "Strofina {{aglio}} di aglio sul pane caldo e copri con i pomodori.",
+      "ingredienti": [
+        "aglio",
+        "pomodori"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il pane è ancora croccante quando lo servi."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Per tante persone condisci i pomodori prima e tosta il pane all’ultimo.",
+  "note": [],
+  "sicurezza": [],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "tagliere:#a8703f:#c48b56|fette#e2b070/#f6dcae*5@2.4|cubi#e0382a*22@.7|foglie#2f8a3b*9"
+}
