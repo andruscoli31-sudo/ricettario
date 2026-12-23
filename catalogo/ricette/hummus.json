@@ -359,6 +359,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/hummus.webp",
+    "larghezza": 1200,
+    "altezza": 1161,
+    "alt": "Hummus in un piatto bianco con ceci interi, paprica, prezzemolo e olio",
+    "autore": "israel zeller ישראל זלר",
+    "licenza": "CC BY 2.5",
+    "urlLicenza": "https://creativecommons.org/licenses/by/2.5/",
+    "link": "https://commons.wikimedia.org/wiki/File:95873_jaffa_dish_of_hummus_PikiWiki_Israel.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; l’app può mostrarne un ritaglio."
+  },
   "resa": null
 }

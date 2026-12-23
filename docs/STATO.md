@@ -14,7 +14,7 @@ Aggiornato il 23/12/2026. **Fase 0 completata, in attesa della scelta del design
 
 ## Manca o è limitato
 
-- **Foto:** nessuna. Wikimedia ha rifiutato i download automatici senza un contatto nella richiesta (regole: <https://w.wiki/4wJS>). `Foto.tsx` e lo schema sono pronti. Serve l'accordo della persona proprietaria su quale contatto usare.
+- **Foto:** 5, da Wikimedia Commons, usate solo nella proposta B. Mostrano il piatto, non la nostra ricetta cucinata.
 - **Resa** ignota per tutte le ricette: niente valori per 100 g né etichette nutrizionali.
 - Timer e schermo attivo provati solo in un browser automatico, non su un telefono vero.
 - Barra in basso con Home, Ricette e Altro. "In casa", "Spesa" e "Aggiungi alla spesa" arrivano con la fase 2, per non mostrare pulsanti vuoti.
@@ -22,6 +22,7 @@ Aggiornato il 23/12/2026. **Fase 0 completata, in attesa della scelta del design
 
 ## Scelte
 
+- Le foto si cercano e scaricano con il workflow "Foto" (modificare `catalogo/foto-richieste.json` su un ramo `claude/`): da qui Wikimedia blocca le richieste. Contatto dichiarato: il link del repository, scelta approvata.
 - Navigazione con `#` nell'indirizzo: funziona su GitHub Pages e senza rete.
 - L'app si aggiorna solo quando si tocca "Aggiorna", mai durante la cottura.
 - I timer si propongono fino a 3 ore: oltre, un browser non è affidabile.
