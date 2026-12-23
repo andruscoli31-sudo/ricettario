@@ -257,6 +257,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/rice-and-peas.webp",
+    "larghezza": 882,
+    "altezza": 929,
+    "alt": "Foto del piatto: Riso e fagioli al cocco",
+    "autore": "Xaymacan",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Jamaican_rice_and_peas_1.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "ciotola:#1a7f86:#ead9c4|riso#efe0cc/#d9b8a0*130|fagioli#7a2430*20|foglie#3c8a3a*9"
 }

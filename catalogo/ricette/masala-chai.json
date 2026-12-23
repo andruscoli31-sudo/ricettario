@@ -217,6 +217,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/masala-chai.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Tè speziato al latte",
+    "autore": "Miansari66",
+    "licenza": "Pubblico dominio",
+    "urlLicenza": "https://commons.wikimedia.org/wiki/File:Masala_Chai.JPG",
+    "link": "https://commons.wikimedia.org/wiki/File:Masala_Chai.JPG",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "bicchiere:#e9dccb:#b9783f|ricciolo#d9a56c@.6|punti#6b3f1e*14"
 }

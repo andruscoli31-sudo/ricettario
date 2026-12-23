@@ -228,6 +228,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/lecso.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Peperoni stufati all’ungherese",
+    "autore": "Top Budapest",
+    "licenza": "CC BY 2.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Hungarian_Lecs%C3%B3_(7837303170).jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "padella:#2f3437:#cf4a24|salsa#d25428|strisce#8cb840/#c8dc7a*18@1.4|spicchi#e2382c*7|anelli#f6dca0*8|scaglie#f7d060*8"
 }

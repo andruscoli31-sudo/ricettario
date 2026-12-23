@@ -195,6 +195,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/shortbread.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Biscotti al burro scozzesi",
+    "autore": "Thorsten Alge",
+    "licenza": "Pubblico dominio",
+    "urlLicenza": "https://commons.wikimedia.org/wiki/File:Scottisch_Shortbread.jpg",
+    "link": "https://commons.wikimedia.org/wiki/File:Scottisch_Shortbread.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "tagliere:#8a5a34:#b07a4a|pezzi#f0d29a/#e0b670*12@2|punti#c0924c*50"
 }

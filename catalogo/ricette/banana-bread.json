@@ -255,6 +255,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/banana-bread.webp",
+    "larghezza": 1200,
+    "altezza": 800,
+    "alt": "Foto del piatto: Pane dolce alla banana",
+    "autore": "Tina",
+    "licenza": "CC BY 2.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Banana_bread_partially_covered,_January_2010.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "tagliere:#8a5a34:#b07a4a|rotolo#a8662c/#e2b26a|punti#5a3214*40|dischi#f7e3a0*5@.9"
 }

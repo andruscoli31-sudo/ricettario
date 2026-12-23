@@ -308,6 +308,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/salade-nicoise.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Insalata nizzarda",
+    "autore": "Arnaud 25",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Salade_ni%C3%A7oise_001.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "piatto:#b7c9d3:#ffffff|foglie#7ab84f/#c7e59a*26@1.6|spicchi#e2382c*6|uova#ffffff/#f7b733*4@.8|strisce#4c9a3c*10|dischi#2b2430*7@.5|pezzi#d9a58a*5"
 }

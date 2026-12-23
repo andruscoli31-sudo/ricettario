@@ -9,7 +9,7 @@ Aggiornato il 23/12/2026. **Fasi 1, 2 e 3 completate.** Le fasi 4–6 partono so
 - Cucine del mondo per continente e Paese. Catalogo ingredienti dalla A alla Z e per categoria, con pagina di ogni ingrediente.
 - Scheda, porzioni nelle due direzioni (anche partendo dalla quantità di un ingrediente), modalità cucina con timer, preferiti.
 - Uso senza rete: all'avvio si salvano app e indice; le schede quando si aprono; "Uso senza rete" le scarica tutte dopo aver mostrato il peso.
-- 48 foto da Wikimedia Commons, guardate una per una. Le altre 8 ricette hanno l'illustrazione.
+- 74 foto da Wikimedia Commons, guardate una per una. Le altre 29 ricette hanno l’illustrazione.
 
 - Spesa da più ricette: somma solo la stessa forma con unità compatibili, voci libere, spunte, quantità già in casa, note.
 - In casa: inserimento rapido, ricette possibili, che cosa manca, dispensa di base modificabile.

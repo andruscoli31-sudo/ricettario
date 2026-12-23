@@ -230,6 +230,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/leek-and-potato-soup.webp",
+    "larghezza": 1200,
+    "altezza": 800,
+    "alt": "Foto del piatto: Zuppa di porri e patate",
+    "autore": "www.Pixel.la Free Stock Photos",
+    "licenza": "CC0",
+    "urlLicenza": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "link": "https://commons.wikimedia.org/wiki/File:Food-healthy-soup-leek_(24243815251).jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "ciotola:#dfe6e2:#e6e6b4|salsa#e4e6b0|ricciolo#f8f7df|punti#4f8f3a*30|anelli#b8d07a*6"
 }

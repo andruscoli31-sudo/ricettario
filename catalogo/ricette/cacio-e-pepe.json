@@ -211,6 +211,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/cacio-e-pepe.webp",
+    "larghezza": 1200,
+    "altezza": 798,
+    "alt": "Foto del piatto: Spaghetti cacio e pepe",
+    "autore": "Der Zahir",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Spaghetti_cacio_e_pepe_(creamy_as_it_should_be).jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "piatto:#d8d2c4:#ffffff|pasta#f3dc9a*30|punti#33291f*40|scaglie#fff4cf*10"
 }

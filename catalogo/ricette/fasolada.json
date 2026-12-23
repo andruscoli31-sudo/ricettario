@@ -303,6 +303,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/fasolada.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Zuppa di fagioli greca",
+    "autore": "Gordon Joly",
+    "licenza": "CC BY-SA 2.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Fasolada,_2006.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "ciotola:#d5dfe6:#d9843f|salsa#d98a42|fagioli#fff4dc*24|dischi#f08a24*10@.7|dischi#a9cf6e*8@.5|foglie#3c7d3a*7"
 }

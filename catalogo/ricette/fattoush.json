@@ -322,6 +322,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/fattoush.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Fattoush",
+    "autore": "Miansari66",
+    "licenza": "CC0",
+    "urlLicenza": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "link": "https://commons.wikimedia.org/wiki/File:Fattoush_1.JPG",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "ciotola:#c8b48c:#e9f0d6|foglie#6cb04a/#c7e59a*30@1.5|spicchi#e2382c*7|dischi#eaf5d6/#8cc152*9|dischi#fff/#d8345f*7@.7|triangoli#e0b060*9"
 }

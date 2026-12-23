@@ -274,6 +274,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/zaalouk.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Zaalouk",
+    "autore": "Arnaud 25",
+    "licenza": "CC0",
+    "urlLicenza": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "link": "https://commons.wikimedia.org/wiki/File:Zaalouk_01.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "ciotola:#1f6f78:#b5482a|salsa#b84a28|pezzi#6b3a4a/#a86a50*14|cubi#d9402a*9@.7|foglie#3c8a3a*11"
 }

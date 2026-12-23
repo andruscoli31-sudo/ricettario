@@ -242,6 +242,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/clafoutis-aux-cerises.webp",
+    "larghezza": 818,
+    "altezza": 612,
+    "alt": "Foto del piatto: Clafoutis alle ciliegie",
+    "autore": "Larry & Teddy (nee Schlueter) Page",
+    "licenza": "CC BY 2.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Clafouti,_August_2008.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "teglia:#8c5a3a:#f3d489|salsa#f2cf80|palline#8a1a30/#b02a44*22@1.1|punti#fff*20"
 }

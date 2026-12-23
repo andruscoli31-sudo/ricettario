@@ -42,7 +42,7 @@ function Tabella({ voci }: { voci: Voce[] }) {
         return (
           <tr key={nome + unita} className={rientro ? 'rientro' : undefined}><th scope="row">{nome}</th>{valori.map((t, j) => (
             <td key={voci[j]!.url}>{t ? mostra(t, unita, decimali) : 'dato assente'}
-              {t?.valore !== null && t !== null && massimo > 0 && <span className="barra" aria-hidden="true"><i style={{ width: `${(t.valore / massimo) * 100}%` }} /></span>}
+              {voci.length > 1 && t !== null && t.valore !== null && massimo > 0 && <span className="barra" aria-hidden="true"><i style={{ width: `${(t.valore / massimo) * 100}%` }} /></span>}
               {t && t.valore !== null && t.copertura < 0.995 && <small>dati per il {Math.floor(t.copertura * 100)}% del peso</small>}</td>
           ))}</tr>
         )

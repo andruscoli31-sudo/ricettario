@@ -281,6 +281,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/polpette-al-sugo.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Polpette al sugo",
+    "autore": "Juan Emilio Prades Bel",
+    "licenza": "CC BY 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Meatballs_with_tomato_sauce_(Spain).jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "ciotola:#d8c8b0:#c43d20|salsa#cf4524|palline#8a4a2a/#a9643c*8@2.1|foglie#2f8a3b*10|scaglie#fff4d6*8"
 }
