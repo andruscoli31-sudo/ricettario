@@ -219,5 +219,49 @@
     ],
     "descrizione": "Colazioni abbondanti, forno e influenze da tutto il mondo.",
     "provenienza": "dagli Stati Uniti"
+  },
+  {
+    "id": "scandinavia",
+    "nome": "Scandinavia",
+    "continente": "Europa",
+    "paesi": [
+      "Danimarca",
+      "Norvegia",
+      "Svezia"
+    ],
+    "descrizione": "Zuppe calde, marinature agrodolci, avena e dolci da accompagnare al caffè.",
+    "provenienza": "dalla Scandinavia"
+  },
+  {
+    "id": "caraibi",
+    "nome": "Caraibi",
+    "continente": "America",
+    "paesi": [
+      "Cuba",
+      "Giamaica",
+      "Repubblica Dominicana"
+    ],
+    "descrizione": "Cocco, platano, fagioli e pimento, tra Africa, Europa e America.",
+    "provenienza": "dai Caraibi"
+  },
+  {
+    "id": "indonesia",
+    "nome": "Indonesia",
+    "continente": "Asia",
+    "paesi": [
+      "Indonesia"
+    ],
+    "descrizione": "Salsa di soia dolce, arachidi, peperoncino e riso a ogni ora.",
+    "provenienza": "dall’Indonesia"
+  },
+  {
+    "id": "iran",
+    "nome": "Iran",
+    "continente": "Asia",
+    "paesi": [
+      "Iran"
+    ],
+    "descrizione": "Riso profumato allo zafferano, erbe a mazzi e accostamenti dolci e salati.",
+    "provenienza": "dall’Iran"
   }
 ]

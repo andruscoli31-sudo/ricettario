@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto'
 import { existsSync, mkdirSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { caricaCatalogo, RADICE } from './catalogo.ts'
+import { valoriPerFiltri } from '../src/logica/nutrienti.ts'
 import { righeRicetta } from '../src/logica/testo.ts'
 import type { ElencoFile, Indice, SchedaRicetta, VoceIndice } from '../src/modello/schema.ts'
 
@@ -43,7 +44,7 @@ const ricette = pubblicate.map((r): VoceIndice => {
       const b = base.get(c.forme[x.forma]!.base)!
       return [c.forme[x.forma]!.nome, b.nome, ...b.sinonimi]
     }))],
-    numeroIngredienti: forme.length, forme, versione,
+    numeroIngredienti: forme.length, forme, versione, ...valoriPerFiltri(r, scheda.forme),
     facoltative: forme.filter((f) => righe.every((x) => x.forma !== f || x.ruolo === 'facoltativo')),
   }
 })

@@ -1,0 +1,160 @@
+{
+  "id": "maduros",
+  "nome": "Platano maturo in padella",
+  "nomeOriginale": {
+    "lingua": "es",
+    "testo": "Plátanos maduros fritos"
+  },
+  "nomiAlternativi": [
+    "Maduros"
+  ],
+  "descrizione": "Fette di platano molto maturo, morbide e caramellate.",
+  "portate": [
+    "contorno",
+    "snack"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 5,
+    "cottura": 8,
+    "attesa": 0,
+    "totale": 13
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "America",
+      "paese": "Cuba"
+    },
+    {
+      "continente": "America",
+      "paese": "Repubblica Dominicana"
+    }
+  ],
+  "cucine": [
+    "caraibi"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "platano",
+          "forma": "platano-maturo",
+          "testoOriginale": "2 platani, a fette oblique",
+          "quantita": 2,
+          "unita": "pezzo",
+          "preparazione": "a fette oblique",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "olio",
+          "forma": "olio-di-girasole",
+          "testoOriginale": "40 ml di olio di girasole",
+          "quantita": 40,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "1 g di sale fino",
+          "quantita": 1,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 1,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "taglia-il-platano",
+      "titolo": "Taglia il platano",
+      "fase": "preparazione",
+      "testo": "Sbuccia {{platano}} e taglia fette spesse 1 cm.",
+      "ingredienti": [
+        "platano"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Le fette sono uguali."
+    },
+    {
+      "id": "rosola",
+      "titolo": "Rosola",
+      "fase": "cottura",
+      "testo": "Scalda {{olio}} di olio e cuoci le fette da entrambi i lati, a fuoco medio.",
+      "ingredienti": [
+        "olio",
+        "platano"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella larga",
+        "Carta da cucina"
+      ],
+      "risultato": "Sono scure ai bordi e morbide al centro."
+    },
+    {
+      "id": "sala",
+      "titolo": "Sala",
+      "fase": "assemblaggio",
+      "testo": "Asciuga su carta da cucina e aggiungi {{sale}} di sale.",
+      "ingredienti": [
+        "sale"
+      ],
+      "durata": {
+        "minuti": 1,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Sono lucide, non unte."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Cuoci in un solo strato: per il doppio fai due volte.",
+  "note": [
+    "La buccia deve essere quasi nera: se è gialla il platano è ancora poco dolce."
+  ],
+  "sicurezza": [],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "piatto:#8fc4bf:#ffffff|dischi#e09a2c/#8a4a14*15@1.7|gocce#6b3410*12"
+}

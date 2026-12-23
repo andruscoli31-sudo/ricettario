@@ -1,0 +1,184 @@
+{
+  "id": "porridge",
+  "nome": "Porridge d’avena",
+  "nomeOriginale": {
+    "lingua": "en",
+    "testo": "Porridge"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Fiocchi d’avena cotti piano, cremosi, da completare con la frutta.",
+  "portate": [
+    "snack",
+    "dolce"
+  ],
+  "sottocategorie": [],
+  "porzioni": 2,
+  "tempi": {
+    "preparazione": 2,
+    "cottura": 8,
+    "attesa": 0,
+    "totale": 10
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "bollitura"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Regno Unito",
+      "regione": "Scozia"
+    }
+  ],
+  "cucine": [
+    "regno-unito"
+  ],
+  "notaOrigine": "In Scozia la versione più semplice usa solo avena, acqua e sale.",
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "fiocchi",
+          "forma": "fiocchi-di-avena",
+          "testoOriginale": "100 g di fiocchi di avena",
+          "quantita": 100,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "300 ml di acqua",
+          "quantita": 300,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 300,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "latte",
+          "forma": "latte-intero",
+          "testoOriginale": "250 ml di latte intero",
+          "quantita": 250,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "1 g di sale fino",
+          "quantita": 1,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 1,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "mirtilli",
+          "forma": "mirtilli-freschi",
+          "testoOriginale": "100 g di mirtilli",
+          "quantita": 100,
+          "unita": "g",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "miele",
+          "forma": "miele",
+          "testoOriginale": "1 cucchiaio di miele",
+          "quantita": 1,
+          "unita": "cucchiaio",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "cuoci-lavena",
+      "titolo": "Cuoci l’avena",
+      "fase": "cottura",
+      "testo": "Mescola {{fiocchi}} di fiocchi, {{acqua}} di acqua, {{latte}} di latte e {{sale}} di sale. Porta a bollore e abbassa.",
+      "ingredienti": [
+        "fiocchi",
+        "acqua",
+        "latte",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Pentolino"
+      ],
+      "risultato": "È denso e cremoso."
+    },
+    {
+      "id": "completa",
+      "titolo": "Completa",
+      "fase": "assemblaggio",
+      "testo": "Versa nelle ciotole con {{mirtilli}} di mirtilli e {{miele}} di miele.",
+      "ingredienti": [
+        "mirtilli",
+        "miele"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "È morbido e lucido."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Per più persone usa una pentola larga e mescola spesso.",
+  "note": [],
+  "sicurezza": [],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "ciotola:#5b7a99:#f0e2c6|salsa#efe0c2|punti#d2b888*40|palline#3b3f7a*16@.8|gocce#d9962c*7"
+}

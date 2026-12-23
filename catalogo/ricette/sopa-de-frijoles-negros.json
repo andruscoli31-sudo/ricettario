@@ -1,0 +1,304 @@
+{
+  "id": "sopa-de-frijoles-negros",
+  "nome": "Zuppa di fagioli neri",
+  "nomeOriginale": {
+    "lingua": "es",
+    "testo": "Sopa de frijoles negros"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Crema di fagioli neri con cumino e lime, da completare con avocado.",
+  "portate": [
+    "primo",
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 7,
+    "cottura": 28,
+    "attesa": 0,
+    "totale": 35
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "stufatura"
+  ],
+  "origini": [
+    {
+      "continente": "America",
+      "paese": "Messico"
+    }
+  ],
+  "cucine": [
+    "messico"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "fagioli",
+          "forma": "fagioli-neri-in-scatola",
+          "testoOriginale": "720 g di fagioli neri in scatola, scolati",
+          "quantita": 720,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 720,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "150 g di cipolla, sbucciata, tritata",
+          "quantita": 150,
+          "unita": "g",
+          "preparazione": "tritata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "3 spicchi di aglio, tritati",
+          "quantita": 3,
+          "unita": "spicchio",
+          "preparazione": "tritati",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "jalapeno",
+          "forma": "jalapeno-fresco",
+          "testoOriginale": "1 jalapeño, tritato",
+          "quantita": 1,
+          "unita": "pezzo",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "olio",
+          "forma": "olio-di-girasole",
+          "testoOriginale": "30 ml di olio di girasole",
+          "quantita": 30,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cumino",
+          "forma": "cumino-macinato",
+          "testoOriginale": "1½ cucchiaini di cumino macinato",
+          "quantita": 1.5,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "origano",
+          "forma": "origano-secco",
+          "testoOriginale": "1 cucchiaino di origano secco",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "brodo",
+          "forma": "brodo-vegetale",
+          "testoOriginale": "600 ml di brodo vegetale",
+          "quantita": 600,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 600,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "4 g di sale fino",
+          "quantita": 4,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 4,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "lime",
+          "forma": "lime-succo",
+          "testoOriginale": "25 ml di succo di lime",
+          "quantita": 25,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 25,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "avocado",
+          "forma": "avocado-fresco",
+          "testoOriginale": "1 avocado, a cubetti",
+          "quantita": 1,
+          "unita": "pezzo",
+          "preparazione": "a cubetti",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "coriandolo",
+          "forma": "coriandolo-fresco",
+          "testoOriginale": "10 g di coriandolo fresco",
+          "quantita": 10,
+          "unita": "g",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "fai-la-base",
+      "titolo": "Fai la base",
+      "fase": "cottura",
+      "testo": "Cuoci {{cipolla}} di cipolla, {{aglio}} di aglio e {{jalapeno}} in {{olio}} di olio. Unisci {{cumino}} di cumino e {{origano}} di origano.",
+      "ingredienti": [
+        "cipolla",
+        "aglio",
+        "jalapeno",
+        "olio",
+        "cumino",
+        "origano"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Pentola"
+      ],
+      "risultato": "La cipolla è morbida."
+    },
+    {
+      "id": "cuoci-i-fagioli",
+      "titolo": "Cuoci i fagioli",
+      "fase": "cottura",
+      "testo": "Aggiungi {{fagioli}} di fagioli, {{brodo}} di brodo e {{sale}} di sale.",
+      "ingredienti": [
+        "fagioli",
+        "brodo",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": false
+      },
+      "tecnica": "stufatura",
+      "attrezzatura": [],
+      "risultato": "I fagioli si sfaldano."
+    },
+    {
+      "id": "frulla",
+      "titolo": "Frulla",
+      "fase": "preparazione",
+      "testo": "Frulla metà della zuppa e rimescola tutto.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Frullatore a immersione"
+      ],
+      "risultato": "È cremosa, con fagioli interi."
+    },
+    {
+      "id": "completa",
+      "titolo": "Completa",
+      "fase": "assemblaggio",
+      "testo": "Unisci {{lime}} di succo di lime. Servi con {{avocado}} e {{coriandolo}} di coriandolo.",
+      "ingredienti": [
+        "lime",
+        "avocado",
+        "coriandolo"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "È densa e lucida."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Per il doppio aggiungi il brodo poco alla volta, fino alla densità che ti piace.",
+  "note": [],
+  "sicurezza": [
+    "Conserva la zuppa in frigorifero entro 2 ore, senza avocado, e consumala entro 3 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "ciotola:#c8452f:#3b2530|salsa#40283a|fagioli#1f1620*18|cubi#b8d86a/#7fae3a*9|foglie#3c8a3a*8|gocce#fff*5"
+}

@@ -246,3 +246,26 @@ test('condivide la lista come testo e come file, e una ricetta come link', async
   await expect(voce(p2, 'ceci secchi')).toBeVisible()
   await altro.close()
 })
+
+test('la bozza conserva l’ultima modifica se la pagina si chiude subito su un telefono lento', async ({ page, context }) => {
+  await page.goto('./#/modifica/nuova')
+  const nome = page.getByLabel('Nome')
+  await nome.fill('Torta')
+  // Con il processore rallentato la scrittura su IndexedDB non finisce prima della ricarica.
+  const cdp = await context.newCDPSession(page)
+  for (const testo of ['Torta di mele', 'Torta di pere', 'Torta di noci', 'Torta di riso', 'Torta di zucca']) {
+    await cdp.send('Emulation.setCPUThrottlingRate', { rate: 12 })
+    await nome.fill(testo)
+    await page.reload()
+    await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 })
+    await expect(nome).toHaveValue(testo)
+  }
+  // Lo stesso vale per una bozza buttata via: non deve tornare.
+  await cdp.send('Emulation.setCPUThrottlingRate', { rate: 12 })
+  await page.getByRole('button', { name: 'Ricomincia da capo' }).click()
+  await expect(nome).toHaveValue('')
+  await page.reload()
+  await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 })
+  await expect(nome).toHaveValue('')
+  await expect(page.getByText('Hai ripreso la bozza')).toHaveCount(0)
+})

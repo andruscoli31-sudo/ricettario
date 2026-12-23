@@ -1,14 +1,15 @@
 /** Le parti della scheda e della modalità cucina. */
 import { useState } from 'react'
 import { allergeniRicetta } from '../logica/allergeni.ts'
+import { etichette, REGOLAMENTO } from '../logica/etichette-nutrizionali.ts'
 import { calcolaNutrienti, saleDaSodio, type Totale } from '../logica/nutrienti.ts'
 import { cambioGrande, fattorePorzioni, porzioniDaIngrediente, scala } from '../logica/porzioni.ts'
 import { componiPassaggio, righeRicetta } from '../logica/testo.ts'
 import { formattaMinuti, formattaQuantita, numero, simbolo } from '../logica/unita.ts'
-import type { Forma, Immagine, Passaggio, RigaIngrediente, SchedaRicetta, VoceIndice } from '../modello/schema.ts'
+import type { Forma, Immagine, Nutriente, Passaggio, RigaIngrediente, SchedaRicetta, VoceIndice } from '../modello/schema.ts'
 import { ALLERGENE, DOVE, NUTRIENTE, elenco } from './etichette.ts'
 import { IconaAvviso, IconaChiudi, IconaMeno, IconaOrologio, IconaPausa, IconaPiu, IconaTermometro, IconaVia } from './icone.tsx'
-import { sostituisci, urlRicetta } from './rotta.ts'
+import { sostituisci, url, urlRicetta } from './rotta.ts'
 import { orologio, restante, useTimer } from './timer.tsx'
 
 type ConNome = Pick<VoceIndice, 'nomeOriginale'>
@@ -17,7 +18,7 @@ export function NomeOriginale({ ricetta }: { ricetta: ConNome }) {
   if (!n) return null
   return (
     <p className="nome-originale">
-      <span lang={n.lingua} dir={n.lingua === 'ar' ? 'rtl' : undefined}>{n.testo}</span>
+      <span lang={n.lingua} dir={n.lingua === 'ar' || n.lingua === 'fa' ? 'rtl' : undefined}>{n.testo}</span>
       {n.traslitterazione && <> <span className="traslitterazione">{n.traslitterazione}</span></>}
     </p>
   )
@@ -172,52 +173,77 @@ export function DettagliPassaggio({ passaggio: p }: { passaggio: Passaggio }) {
 
 /* ---------- Valori nutrizionali ---------- */
 
-const AFFIDABILITA = { buona: 'Affidabilità buona', stimata: 'Valori stimati', incompleta: 'Valori incompleti' } as const
+export const AFFIDABILITA = { buona: 'Affidabilità buona', stimata: 'Valori stimati', incompleta: 'Valori incompleti' } as const
 
-function mostra(t: Totale, unita: string, decimali = 1): string {
+export function mostra(t: Totale, unita: string, decimali = 1): string {
   if (t.valore === null) return 'dato assente'
   if (t.valore === 0 && t.tracce) return 'tracce'
+  const minimo = 10 ** -decimali
+  if (t.valore > 0 && t.valore < minimo / 2) return `meno di ${numero(minimo)} ${unita}`
   return `${numero(t.valore, t.valore >= 10 ? 0 : decimali)} ${unita}`
 }
 
-export function Nutrizione({ scheda }: { scheda: SchedaRicetta }) {
-  const r = calcolaNutrienti(scheda.ricetta, scheda.forme)
-  const p = r.porzione
-  if (p.energia_kcal.valore === null) {
-    return <p className="nota">Valori nutrizionali non disponibili: gli ingredienti non sono ancora collegati a una fonte.</p>
-  }
-  const sale: Totale = { ...p.sodio, valore: p.sodio.valore === null ? null : saleDaSodio(p.sodio.valore) }
-  const copertura = (t: Totale) => (t.copertura < 0.995 ? `dati per il ${Math.floor(t.copertura * 100)}% del peso` : '')
-  const righe: [string, Totale, string, boolean][] = [
+export type RigaNutriente = { nome: string; totale: Totale; unita: string; decimali: number; rientro: boolean }
+export function righeNutrienti(v: Record<Nutriente, Totale>): RigaNutriente[] {
+  return [
+    { nome: 'Energia', totale: v.energia_kcal, unita: 'kcal', decimali: 0, rientro: false },
+    { nome: 'Energia in kJ', totale: v.energia_kj, unita: 'kJ', decimali: 0, rientro: true },
     ...(['grassi', 'saturi', 'monoinsaturi', 'polinsaturi', 'carboidrati', 'zuccheri', 'fibre', 'proteine'] as const)
-      .map((n): [string, Totale, string, boolean] => [NUTRIENTE[n]!.nome, p[n], NUTRIENTE[n]!.unita, !!NUTRIENTE[n]!.rientro]),
-    ['Sale', sale, 'g', false],
+      .map((n) => ({ nome: NUTRIENTE[n]!.nome, totale: v[n], unita: NUTRIENTE[n]!.unita, decimali: 1, rientro: !!NUTRIENTE[n]!.rientro })),
+    { nome: 'Sale', totale: { ...v.sodio, valore: v.sodio.valore === null ? null : saleDaSodio(v.sodio.valore) }, unita: 'g', decimali: 1, rientro: false },
   ]
+}
+
+const QUANTITA = { porzione: 'Porzione', ricetta: 'Ricetta intera', per100g: '100 g' } as const
+
+export function Nutrizione({ scheda }: { scheda: SchedaRicetta }) {
+  const [quantita, setQuantita] = useState<keyof typeof QUANTITA>('porzione')
+  const r = calcolaNutrienti(scheda.ricetta, scheda.forme)
+  const p = r[quantita] ?? r.porzione
+  if (p.energia_kcal.valore === null) {
+    return <p className="nota">Valori nutrizionali non disponibili: gli ingredienti non sono collegati a una fonte.</p>
+  }
+  const copertura = (t: Totale) => (t.copertura < 0.995 ? `dati per il ${Math.floor(t.copertura * 100)}% del peso` : '')
+  const nomi = etichette(r, scheda.ricetta.portate.includes('bevanda'))
+  const { resa } = scheda.ricetta
   return (
     <div className={`nutrizione ${r.affidabilita}`}>
+      <div className="scelta" role="group" aria-label="Quantità">
+        {(Object.keys(QUANTITA) as (keyof typeof QUANTITA)[]).filter((q) => r[q]).map((q) => <button key={q} type="button" aria-pressed={quantita === q} onClick={() => setQuantita(q)}>{QUANTITA[q]}</button>)}
+      </div>
+      {quantita === 'ricetta' && <p className="nota">Per {numero(scheda.ricetta.porzioni)} porzioni, come nella ricetta originale.</p>}
       <dl className="sintesi">
         <div className="energia"><dt>Energia</dt><dd>{mostra(p.energia_kcal, 'kcal', 0)}</dd></div>
         <div><dt>Proteine</dt><dd>{mostra(p.proteine, 'g')}</dd></div>
         <div><dt>Carboidrati</dt><dd>{mostra(p.carboidrati, 'g')}</dd></div>
         <div><dt>Grassi</dt><dd>{mostra(p.grassi, 'g')}</dd></div>
       </dl>
+      {nomi.length > 0 && (
+        <details>
+          <summary>{elenco(nomi.map((e, i) => (i ? e.nome.toLowerCase() : e.nome)))}</summary>
+          <ul>{nomi.map((e) => <li key={e.nome}><strong>{e.nome}.</strong> {e.regola}</li>)}</ul>
+          <p className="nota">Regola: <a href={REGOLAMENTO} target="_blank" rel="noreferrer">Regolamento (CE) 1924/2006, allegato</a>. Descrive la composizione, non gli effetti sulla salute.</p>
+        </details>
+      )}
       <details>
         <summary><span className={`affidabilita ${r.affidabilita}`}>{AFFIDABILITA[r.affidabilita]}</span> Perché?</summary>
         <ul>{r.motivi.map((m) => <li key={m}>{m}.</li>)}</ul>
       </details>
       <details>
-        <summary>Tutti i valori per porzione</summary>
+        <summary>Tutti i valori</summary>
         <table>
           <thead className="solo-lettori"><tr><th>Nutriente</th><th>Quantità</th><th>Copertura</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Energia</th><td>{mostra(p.energia_kcal, 'kcal', 0)}<br />{mostra(p.energia_kj, 'kJ', 0)}</td><td>{copertura(p.energia_kcal)}</td></tr>
-            {righe.map(([nome, t, u, rientro]) => (
-              <tr key={nome} className={rientro ? 'rientro' : undefined}><th scope="row">{nome}</th><td>{mostra(t, u)}</td><td>{copertura(t)}</td></tr>
+            {righeNutrienti(p).map((x) => (
+              <tr key={x.nome} className={x.rientro ? 'rientro' : undefined}><th scope="row">{x.nome}</th><td>{mostra(x.totale, x.unita, x.decimali)}</td><td>{copertura(x.totale)}</td></tr>
             ))}
           </tbody>
         </table>
-        <p className="nota">Calcolati dagli ingredienti con i dati USDA FoodData Central. {r.per100g === null && 'I valori per 100 g mancano perché nessuno ha ancora pesato il piatto finito.'}</p>
+        <p className="nota">Calcolati dagli ingredienti con i dati USDA FoodData Central. {resa === null
+          ? 'I valori per 100 g mancano perché nessuno ha ancora pesato il piatto finito.'
+          : resa.origine === 'somma_ingredienti' ? 'I 100 g usano la somma degli ingredienti: il piatto non si cuoce e quasi non perde peso.' : 'I 100 g usano il peso misurato del piatto finito.'}</p>
       </details>
+      <p><a href={url('confronto', { a: scheda.ricetta.id })}>Confronta con un’altra ricetta</a></p>
     </div>
   )
 }

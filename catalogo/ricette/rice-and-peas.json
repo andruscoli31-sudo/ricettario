@@ -1,0 +1,272 @@
+{
+  "id": "rice-and-peas",
+  "nome": "Riso e fagioli al cocco",
+  "nomeOriginale": {
+    "lingua": "en",
+    "testo": "Rice and peas"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Riso cotto nel latte di cocco con fagioli rossi, timo e pimento.",
+  "portate": [
+    "contorno",
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 6,
+  "tempi": {
+    "preparazione": 0,
+    "cottura": 24,
+    "attesa": 8,
+    "totale": 32
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "bollitura"
+  ],
+  "origini": [
+    {
+      "continente": "America",
+      "paese": "Giamaica"
+    }
+  ],
+  "cucine": [
+    "caraibi"
+  ],
+  "notaOrigine": "In Giamaica \"peas\" indica anche i fagioli.",
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "riso",
+          "forma": "riso-basmati",
+          "testoOriginale": "400 g di riso basmati, crudo, sciacquato",
+          "quantita": 400,
+          "unita": "g",
+          "preparazione": "sciacquato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "fagioli",
+          "forma": "fagioli-rossi-in-scatola",
+          "testoOriginale": "480 g di fagioli rossi in scatola, scolati",
+          "quantita": 480,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 480,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "latte",
+          "forma": "latte-di-cocco",
+          "testoOriginale": "400 ml di latte di cocco in scatola",
+          "quantita": 400,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "400 ml di acqua",
+          "quantita": 400,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipollotto",
+          "forma": "cipollotto-fresco",
+          "testoOriginale": "60 g di cipollotti, a rondelle",
+          "quantita": 60,
+          "unita": "g",
+          "preparazione": "a rondelle",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "2 spicchi di aglio, schiacciati",
+          "quantita": 2,
+          "unita": "spicchio",
+          "preparazione": "schiacciati",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "timo",
+          "forma": "timo-secco",
+          "testoOriginale": "1 cucchiaino di timo secco",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "pimento",
+          "forma": "pimento-macinato",
+          "testoOriginale": "1,5 g di pimento macinato",
+          "quantita": 1.5,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 1.5,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "peperoncino",
+          "forma": "peperoncino-fresco",
+          "testoOriginale": "1 peperoncino, intero",
+          "quantita": 1,
+          "unita": "pezzo",
+          "preparazione": "intero",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "8 g di sale fino",
+          "quantita": 8,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 8,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "scalda-il-liquido",
+      "titolo": "Scalda il liquido",
+      "fase": "cottura",
+      "testo": "Porta a bollore {{latte}} di latte di cocco e {{acqua}} di acqua con {{fagioli}} di fagioli, {{cipollotto}} di cipollotto, {{aglio}} di aglio, {{timo}} di timo, {{pimento}} di pimento, {{peperoncino}} e {{sale}} di sale.",
+      "ingredienti": [
+        "latte",
+        "acqua",
+        "fagioli",
+        "cipollotto",
+        "aglio",
+        "timo",
+        "pimento",
+        "peperoncino",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 6,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Pentola con coperchio"
+      ],
+      "risultato": "Bolle piano ed è profumato."
+    },
+    {
+      "id": "cuoci-il-riso",
+      "titolo": "Cuoci il riso",
+      "fase": "cottura",
+      "testo": "Unisci {{riso}} di riso, copri e abbassa al minimo.",
+      "ingredienti": [
+        "riso"
+      ],
+      "durata": {
+        "minuti": 18,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il liquido è tutto assorbito."
+    },
+    {
+      "id": "fai-riposare",
+      "titolo": "Fai riposare",
+      "fase": "assemblaggio",
+      "testo": "Spegni e lascia coperto. Togli il peperoncino e sgrana.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 8,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "I chicchi sono separati."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Raddoppiando riduci un poco l’acqua: ne evapora meno.",
+  "note": [],
+  "sicurezza": [
+    "Metti il riso avanzato in frigorifero entro un’ora e consumalo entro un giorno."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/rice-and-peas.webp",
+    "larghezza": 882,
+    "altezza": 929,
+    "alt": "Foto del piatto: Riso e fagioli al cocco",
+    "autore": "Xaymacan",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Jamaican_rice_and_peas_1.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "ciotola:#1a7f86:#ead9c4|riso#efe0cc/#d9b8a0*130|fagioli#7a2430*20|foglie#3c8a3a*9"
+}

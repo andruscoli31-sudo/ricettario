@@ -1,0 +1,221 @@
+{
+  "id": "pressgurka",
+  "nome": "Cetrioli marinati svedesi",
+  "nomeOriginale": {
+    "lingua": "sv",
+    "testo": "Pressgurka"
+  },
+  "nomiAlternativi": [
+    "Pressgurka"
+  ],
+  "descrizione": "Cetrioli sottilissimi in aceto e zucchero. Non è una conserva.",
+  "portate": [
+    "contorno"
+  ],
+  "sottocategorie": [],
+  "porzioni": 6,
+  "tempi": {
+    "preparazione": 4,
+    "cottura": 0,
+    "attesa": 85,
+    "totale": 89
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "marinatura"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Svezia"
+    }
+  ],
+  "cucine": [
+    "scandinavia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "cetrioli",
+          "forma": "cetrioli-crudi",
+          "testoOriginale": "500 g di cetrioli, a fettine sottili",
+          "quantita": 500,
+          "unita": "g",
+          "preparazione": "a fettine sottili",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 500,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "6 g di sale fino",
+          "quantita": 6,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 6,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "aceto",
+          "forma": "aceto-di-vino-bianco",
+          "testoOriginale": "50 ml di aceto di vino bianco",
+          "quantita": 50,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 50,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "zucchero",
+          "forma": "zucchero-semolato",
+          "testoOriginale": "35 g di zucchero semolato",
+          "quantita": 35,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 35,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "80 ml di acqua",
+          "quantita": 80,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 80,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pepe",
+          "forma": "pepe-bianco",
+          "testoOriginale": "¼ cucchiaino di pepe bianco",
+          "quantita": 0.25,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "prezzemolo",
+          "forma": "prezzemolo-fresco",
+          "testoOriginale": "10 g di prezzemolo fresco, tritato",
+          "quantita": 10,
+          "unita": "g",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "sala-i-cetrioli",
+      "titolo": "Sala i cetrioli",
+      "fase": "preparazione",
+      "testo": "Mescola {{cetrioli}} di cetrioli e {{sale}} di sale. Metti un peso sopra, poi strizzali.",
+      "ingredienti": [
+        "cetrioli",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 25,
+        "attesa": true
+      },
+      "attrezzatura": [
+        "Ciotola",
+        "Piatto e peso"
+      ],
+      "risultato": "Hanno perso molta acqua."
+    },
+    {
+      "id": "fai-la-marinata",
+      "titolo": "Fai la marinata",
+      "fase": "preparazione",
+      "testo": "Sciogli {{zucchero}} di zucchero in {{aceto}} di aceto e {{acqua}} di acqua con {{pepe}} di pepe.",
+      "ingredienti": [
+        "zucchero",
+        "aceto",
+        "acqua",
+        "pepe"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Lo zucchero è sciolto."
+    },
+    {
+      "id": "lascia-marinare",
+      "titolo": "Lascia marinare",
+      "fase": "assemblaggio",
+      "testo": "Unisci i cetrioli e {{prezzemolo}} di prezzemolo. Tieni in frigorifero.",
+      "ingredienti": [
+        "prezzemolo",
+        "cetrioli"
+      ],
+      "durata": {
+        "minuti": 60,
+        "attesa": true
+      },
+      "tecnica": "marinatura",
+      "attrezzatura": [],
+      "risultato": "Sono croccanti e agrodolci."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Per il doppio usa una ciotola larga, così il peso schiaccia bene.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma entro 3 giorni: non si conserva a temperatura ambiente."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "ciotola:#ffffff:#eef4d2|dischi#e6f2c4/#7fb04a*26@1.2|foglie#3c8a3a*12|punti#6b6454*10"
+}

@@ -1,0 +1,245 @@
+{
+  "id": "leek-and-potato-soup",
+  "nome": "Zuppa di porri e patate",
+  "nomeOriginale": {
+    "lingua": "en",
+    "testo": "Leek and potato soup"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Vellutata semplice, dolce e delicata.",
+  "portate": [
+    "primo"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 15,
+    "cottura": 32,
+    "attesa": 0,
+    "totale": 47
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "stufatura"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Regno Unito"
+    }
+  ],
+  "cucine": [
+    "regno-unito"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "porri",
+          "forma": "porri-crudi",
+          "testoOriginale": "500 g di porri, a rondelle",
+          "quantita": 500,
+          "unita": "g",
+          "preparazione": "a rondelle",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 500,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "patate",
+          "forma": "patate-crude",
+          "testoOriginale": "400 g di patate, sbucciate, a cubetti",
+          "quantita": 400,
+          "unita": "g",
+          "preparazione": "a cubetti",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "burro",
+          "forma": "burro-dolce",
+          "testoOriginale": "40 g di burro",
+          "quantita": 40,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "brodo",
+          "forma": "brodo-vegetale",
+          "testoOriginale": "900 ml di brodo vegetale",
+          "quantita": 900,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 900,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "panna",
+          "forma": "panna-fresca",
+          "testoOriginale": "80 ml di panna fresca",
+          "quantita": 80,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 80,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "4 g di sale fino",
+          "quantita": 4,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 4,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "erba",
+          "forma": "erba-cipollina",
+          "testoOriginale": "2 cucchiai di erba cipollina, tritata",
+          "quantita": 2,
+          "unita": "cucchiaio",
+          "preparazione": "tritata",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "pulisci-i-porri",
+      "titolo": "Pulisci i porri",
+      "fase": "preparazione",
+      "testo": "Affetta {{porri}} di porri e lavali bene. Taglia {{patate}} di patate.",
+      "ingredienti": [
+        "porri",
+        "patate"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Non resta terra tra gli strati."
+    },
+    {
+      "id": "fai-appassire",
+      "titolo": "Fai appassire",
+      "fase": "cottura",
+      "testo": "Cuoci i porri in {{burro}} di burro, coperti, a fuoco basso.",
+      "ingredienti": [
+        "burro",
+        "porri"
+      ],
+      "durata": {
+        "minuti": 12,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Pentola con coperchio"
+      ],
+      "risultato": "Sono morbidi ma non scuri."
+    },
+    {
+      "id": "cuoci",
+      "titolo": "Cuoci",
+      "fase": "cottura",
+      "testo": "Unisci le patate, {{brodo}} di brodo e {{sale}} di sale.",
+      "ingredienti": [
+        "brodo",
+        "sale",
+        "patate"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": false
+      },
+      "tecnica": "stufatura",
+      "attrezzatura": [],
+      "risultato": "Le patate si schiacciano."
+    },
+    {
+      "id": "frulla",
+      "titolo": "Frulla",
+      "fase": "assemblaggio",
+      "testo": "Frulla, aggiungi {{panna}} di panna ed {{erba}} di erba cipollina.",
+      "ingredienti": [
+        "panna",
+        "erba"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Frullatore a immersione"
+      ],
+      "risultato": "È liscia e vela il cucchiaio."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Raddoppiando tieni da parte un po’ di brodo e aggiungilo alla fine se serve.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero entro 2 ore, consuma entro 3 giorni e riscalda finché bolle."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/leek-and-potato-soup.webp",
+    "larghezza": 1200,
+    "altezza": 800,
+    "alt": "Foto del piatto: Zuppa di porri e patate",
+    "autore": "www.Pixel.la Free Stock Photos",
+    "licenza": "CC0",
+    "urlLicenza": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "link": "https://commons.wikimedia.org/wiki/File:Food-healthy-soup-leek_(24243815251).jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "ciotola:#dfe6e2:#e6e6b4|salsa#e4e6b0|ricciolo#f8f7df|punti#4f8f3a*30|anelli#b8d07a*6"
+}

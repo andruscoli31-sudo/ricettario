@@ -112,6 +112,15 @@ export function calcolaNutrienti(
   }
 }
 
+/** I cinque valori per porzione usati dai filtri, nell'ordine di `FILTRABILI`; niente se il calcolo è incompleto. */
+export const FILTRABILI = ['energia_kcal', 'proteine', 'carboidrati', 'grassi', 'fibre'] as const
+export function valoriPerFiltri(ricetta: RicettaCalcolabile, forme: Record<string, FormaCompleta>): { valori?: [number, number, number, number, number] } {
+  const r = calcolaNutrienti(ricetta, forme)
+  const v = FILTRABILI.map((n) => r.porzione[n].valore)
+  if (r.affidabilita === 'incompleta' || v.some((x) => x === null)) return {}
+  return { valori: v.map((x) => Math.round(x! * 10) / 10) as [number, number, number, number, number] }
+}
+
 /** Sale = sodio × 2,5 (Regolamento UE 1169/2011, allegato I). Da mg di sodio a g di sale. */
 export function saleDaSodio(mgSodio: number): number {
   return (mgSodio * 2.5) / 1000

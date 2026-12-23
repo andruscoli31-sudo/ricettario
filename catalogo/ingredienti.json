@@ -1361,14 +1361,12 @@
     "id": "uva",
     "nome": "Uva",
     "nomi": {
-      "inglese": "grape",
+      "inglese": "grapes",
       "regionali": []
     },
-    "sinonimi": [
-      "uvetta"
-    ],
+    "sinonimi": [],
     "categoria": "frutta",
-    "descrizione": "Frutto dolce, fresco o essiccato.",
+    "descrizione": "Acini dolci, bianchi o neri, da tavola o da vino.",
     "conservazione": "In frigorifero, nel cassetto delle verdure.",
     "stagionalita": [
       8,
@@ -2969,5 +2967,419 @@
     "descrizione": "Salsa inglese acida e speziata.",
     "conservazione": "Chiuso in dispensa; dopo l’apertura in frigorifero.",
     "stagionalita": null
+  },
+  {
+    "id": "kiwi",
+    "nome": "Kiwi",
+    "nomi": {
+      "inglese": "kiwifruit",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "frutta",
+    "descrizione": "Frutto verde e acidulo, ricco di piccoli semi neri.",
+    "conservazione": "A temperatura ambiente finché matura, poi in frigorifero.",
+    "stagionalita": [
+      1,
+      2,
+      3,
+      4,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "lamponi",
+    "nome": "Lamponi",
+    "nomi": {
+      "inglese": "raspberries",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "frutta",
+    "descrizione": "Piccoli frutti rossi, delicati e aciduli.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "anguria",
+    "nome": "Anguria",
+    "nomi": {
+      "inglese": "watermelon",
+      "regionali": []
+    },
+    "sinonimi": [
+      "cocomero"
+    ],
+    "categoria": "frutta",
+    "descrizione": "Grande frutto estivo dalla polpa rossa e acquosa.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "melone",
+    "nome": "Melone",
+    "nomi": {
+      "inglese": "cantaloupe",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "frutta",
+    "descrizione": "Frutto estivo profumato dalla polpa arancione.",
+    "conservazione": "A temperatura ambiente finché matura, poi in frigorifero.",
+    "stagionalita": [
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "prugne",
+    "nome": "Prugne",
+    "nomi": {
+      "inglese": "plums",
+      "regionali": []
+    },
+    "sinonimi": [
+      "susine"
+    ],
+    "categoria": "frutta",
+    "descrizione": "Frutti dolci dalla buccia un po’ acidula, freschi o secchi.",
+    "conservazione": "A temperatura ambiente finché matura, poi in frigorifero.",
+    "stagionalita": [
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "mandarino",
+    "nome": "Mandarino",
+    "nomi": {
+      "inglese": "tangerine",
+      "regionali": []
+    },
+    "sinonimi": [
+      "mandarini"
+    ],
+    "categoria": "frutta",
+    "descrizione": "Agrume piccolo e dolce, facile da sbucciare.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      1,
+      2,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "cavoletti",
+    "nome": "Cavoletti di Bruxelles",
+    "nomi": {
+      "inglese": "Brussels sprouts",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "verdure",
+    "descrizione": "Piccoli cavoli tondi, dal gusto amarognolo.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      1,
+      2,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "radicchio",
+    "nome": "Radicchio",
+    "nomi": {
+      "inglese": "radicchio",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "verdure",
+    "descrizione": "Cicoria rossa e amara, cruda o alla griglia.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      1,
+      2,
+      3,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "cime-di-rapa",
+    "nome": "Cime di rapa",
+    "nomi": {
+      "inglese": "broccoli raab",
+      "regionali": []
+    },
+    "sinonimi": [
+      "friarielli"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Foglie e boccioli amari, tipici del Sud Italia.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      1,
+      2,
+      3,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "girasole-semi",
+    "nome": "Semi di girasole",
+    "nomi": {
+      "inglese": "sunflower seeds",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "frutta-secca-semi",
+    "descrizione": "Semi teneri e oleosi, buoni tostati.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "lino-semi",
+    "nome": "Semi di lino",
+    "nomi": {
+      "inglese": "flaxseed",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "frutta-secca-semi",
+    "descrizione": "Piccoli semi bruni che con l’acqua formano un gel.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "chia",
+    "nome": "Semi di chia",
+    "nomi": {
+      "inglese": "chia seeds",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "frutta-secca-semi",
+    "descrizione": "Semi minuscoli che assorbono molta acqua e addensano.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "noce-pecan",
+    "nome": "Noci pecan",
+    "nomi": {
+      "inglese": "pecans",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "frutta-secca-semi",
+    "descrizione": "Noci allungate e burrose, originarie del Nord America.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "tacchino",
+    "nome": "Tacchino",
+    "nomi": {
+      "inglese": "turkey",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "carne",
+    "descrizione": "Carne bianca e magra, soprattutto nel petto.",
+    "conservazione": "In frigorifero, nella parte più fredda, uno o due giorni; oppure in freezer.",
+    "stagionalita": null
+  },
+  {
+    "id": "calamari",
+    "nome": "Calamari",
+    "nomi": {
+      "inglese": "squid",
+      "regionali": []
+    },
+    "sinonimi": [
+      "totani"
+    ],
+    "categoria": "pesce",
+    "descrizione": "Molluschi teneri: si cuociono pochissimo oppure a lungo.",
+    "conservazione": "In frigorifero, nella parte più fredda, al massimo un giorno; oppure in freezer.",
+    "stagionalita": null
+  },
+  {
+    "id": "sardine",
+    "nome": "Sardine",
+    "nomi": {
+      "inglese": "sardines",
+      "regionali": []
+    },
+    "sinonimi": [
+      "sarde"
+    ],
+    "categoria": "pesce",
+    "descrizione": "Pesce azzurro piccolo e saporito.",
+    "conservazione": "Chiuso in dispensa; dopo l’apertura in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "spigola",
+    "nome": "Spigola",
+    "nomi": {
+      "inglese": "sea bass",
+      "regionali": []
+    },
+    "sinonimi": [
+      "branzino"
+    ],
+    "categoria": "pesce",
+    "descrizione": "Pesce di mare dalla carne bianca e soda.",
+    "conservazione": "In frigorifero, nella parte più fredda, al massimo un giorno; oppure in freezer.",
+    "stagionalita": null
+  },
+  {
+    "id": "provolone",
+    "nome": "Provolone",
+    "nomi": {
+      "inglese": "provolone",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "latticini",
+    "descrizione": "Formaggio italiano a pasta filata, dolce o piccante.",
+    "conservazione": "In frigorifero, ben chiuso; rispetta la data sulla confezione.",
+    "stagionalita": null
+  },
+  {
+    "id": "acero-sciroppo",
+    "nome": "Sciroppo d’acero",
+    "nomi": {
+      "inglese": "maple syrup",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "dolcificanti",
+    "descrizione": "Linfa d’acero concentrata, dal gusto di caramello.",
+    "conservazione": "Chiuso in dispensa; dopo l’apertura in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "ketchup",
+    "nome": "Ketchup",
+    "nomi": {
+      "inglese": "ketchup",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "condimenti",
+    "descrizione": "Salsa di pomodoro dolce e acidula.",
+    "conservazione": "Chiuso in dispensa; dopo l’apertura in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "maionese",
+    "nome": "Maionese",
+    "nomi": {
+      "inglese": "mayonnaise",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "condimenti",
+    "descrizione": "Emulsione di olio, uova e un acido.",
+    "conservazione": "In frigorifero, ben chiuso; rispetta la data sulla confezione.",
+    "stagionalita": null
+  },
+  {
+    "id": "pimento",
+    "nome": "Pimento",
+    "nomi": {
+      "inglese": "allspice",
+      "regionali": []
+    },
+    "sinonimi": [
+      "pepe della Giamaica"
+    ],
+    "categoria": "spezie",
+    "descrizione": "Bacca che ricorda insieme cannella, chiodi di garofano e noce moscata.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "segale",
+    "nome": "Segale",
+    "nomi": {
+      "inglese": "rye",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "cereali",
+    "descrizione": "Cereale scuro del Nord Europa, usato soprattutto per il pane.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "soia-dolce",
+    "nome": "Salsa di soia dolce",
+    "nomi": {
+      "inglese": "sweet soy sauce",
+      "originale": "kecap manis",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "condimenti",
+    "descrizione": "Salsa di soia densa e zuccherata, base di molti piatti indonesiani.",
+    "conservazione": "Chiuso in dispensa; dopo l’apertura in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "mirtillo-rosso",
+    "nome": "Mirtilli rossi",
+    "nomi": {
+      "inglese": "cranberries",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "frutta",
+    "descrizione": "Bacche rosse e molto aspre, di solito vendute essiccate e zuccherate.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "rapa",
+    "nome": "Rapa",
+    "nomi": {
+      "inglese": "turnip",
+      "regionali": []
+    },
+    "sinonimi": [
+      "rape bianche"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Radice bianca e croccante, un po’ piccante.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      1,
+      2,
+      3,
+      10,
+      11,
+      12
+    ]
   }
 ]

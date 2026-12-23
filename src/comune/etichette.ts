@@ -35,5 +35,13 @@ export const TEMPI = [
   { valore: 60, nome: 'fino a 1 ora' },
   { valore: 120, nome: 'fino a 2 ore' },
 ]
+/** Filtri per porzione: chiave nell'indirizzo, nome, scelte. */
+export const LIMITI = [
+  ['energia', 'Energia', [['max200', 'fino a 200 kcal'], ['max400', 'fino a 400 kcal'], ['max600', 'fino a 600 kcal'], ['min400', 'almeno 400 kcal']]],
+  ['proteine', 'Proteine', [['min10', 'almeno 10 g'], ['min20', 'almeno 20 g'], ['min30', 'almeno 30 g']]],
+  ['carboidrati', 'Carboidrati', [['max10', 'fino a 10 g'], ['max30', 'fino a 30 g'], ['min40', 'almeno 40 g']]],
+  ['grassi', 'Grassi', [['max5', 'fino a 5 g'], ['max10', 'fino a 10 g'], ['max20', 'fino a 20 g']]],
+  ['fibre', 'Fibre', [['min5', 'almeno 5 g'], ['min10', 'almeno 10 g']]],
+] as const
 export const NUMERO_INGREDIENTI = [5, 8, 12]
 export const elenco = (voci: string[]) => new Intl.ListFormat('it', { type: 'conjunction' }).format(voci)

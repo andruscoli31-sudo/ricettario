@@ -11,12 +11,14 @@ export type Filtri = {
   difficolta: string | null
   /** Numero massimo di ingredienti, acqua esclusa. */
   ingredienti: number | null
+  /** Limiti per porzione, per esempio "min20" o "max500", nell'ordine di `VoceIndice.valori`. */
+  valori: (string | null)[]
   /** Solo gli ID indicati, per esempio i preferiti. */
   solo: ReadonlySet<string> | null
 }
 
 export const NESSUN_FILTRO: Filtri = {
-  testo: '', portata: null, cucina: null, paese: null, tecnica: null, tempo: null, difficolta: null, ingredienti: null, solo: null,
+  testo: '', portata: null, cucina: null, paese: null, tecnica: null, tempo: null, difficolta: null, ingredienti: null, valori: [], solo: null,
 }
 
 export function semplifica(s: string): string {
@@ -91,6 +93,15 @@ function gruppiRicetta(r: VoceIndice): string[][] {
   return g
 }
 
+function nelLimite(r: VoceIndice, limiti: (string | null)[]): boolean {
+  return limiti.every((l, i) => {
+    const m = /^(min|max)(\d+)$/.exec(l ?? '')
+    if (!m) return true
+    const v = r.valori?.[i]
+    return v !== undefined && (m[1] === 'min' ? v >= Number(m[2]) : v <= Number(m[2]))
+  })
+}
+
 export function filtra(ricette: VoceIndice[], f: Filtri): VoceIndice[] {
   const cercate = paroleCercate(f.testo)
   const passano = ricette.filter((r) =>
@@ -101,6 +112,7 @@ export function filtra(ricette: VoceIndice[], f: Filtri): VoceIndice[] {
     (!f.tempo || r.tempi.totale <= f.tempo) &&
     (!f.difficolta || r.difficolta === f.difficolta) &&
     (!f.ingredienti || r.numeroIngredienti <= f.ingredienti) &&
+    nelLimite(r, f.valori) &&
     (!f.solo || f.solo.has(r.id)))
   if (!cercate.length) return passano
   return passano.map((r) => ({ r, p: punteggio(cercate, gruppiRicetta(r)) })).filter((x) => x.p > 0)

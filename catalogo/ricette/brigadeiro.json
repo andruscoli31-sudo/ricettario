@@ -1,0 +1,180 @@
+{
+  "id": "brigadeiro",
+  "nome": "Brigadeiro",
+  "nomeOriginale": {
+    "lingua": "pt",
+    "testo": "Brigadeiro"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Palline di cacao e latte condensato, immancabili alle feste.",
+  "portate": [
+    "dolce"
+  ],
+  "sottocategorie": [],
+  "porzioni": 10,
+  "tempi": {
+    "preparazione": 15,
+    "cottura": 12,
+    "attesa": 60,
+    "totale": 87
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "America",
+      "paese": "Brasile"
+    }
+  ],
+  "cucine": [
+    "brasile"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "latte",
+          "forma": "latte-condensato",
+          "testoOriginale": "395 g di latte condensato zuccherato",
+          "quantita": 395,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 395,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cacao",
+          "forma": "cacao-amaro",
+          "testoOriginale": "25 g di cacao amaro in polvere",
+          "quantita": 25,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 25,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "burro",
+          "forma": "burro-dolce",
+          "testoOriginale": "25 g di burro",
+          "quantita": 25,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 25,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cioccolato",
+          "forma": "cioccolato-fondente",
+          "testoOriginale": "60 g di cioccolato fondente 70%, a scaglie",
+          "quantita": 60,
+          "unita": "g",
+          "preparazione": "a scaglie",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "cuoci-il-composto",
+      "titolo": "Cuoci il composto",
+      "fase": "cottura",
+      "testo": "Mescola {{latte}} di latte condensato, {{cacao}} di cacao e {{burro|0.8}} di burro a fuoco basso, senza fermarti.",
+      "ingredienti": [
+        "latte",
+        "cacao",
+        "burro"
+      ],
+      "durata": {
+        "minuti": 12,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Pentola dal fondo spesso",
+        "Spatola"
+      ],
+      "risultato": "Si stacca dal fondo quando inclini la pentola."
+    },
+    {
+      "id": "fai-raffreddare",
+      "titolo": "Fai raffreddare",
+      "fase": "preparazione",
+      "testo": "Versa in un piatto unto con {{burro|0.2}} di burro.",
+      "ingredienti": [
+        "burro"
+      ],
+      "durata": {
+        "minuti": 60,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "È freddo e sodo."
+    },
+    {
+      "id": "forma-le-palline",
+      "titolo": "Forma le palline",
+      "fase": "assemblaggio",
+      "testo": "Con le mani unte forma circa 20 palline e passale in {{cioccolato}} di cioccolato.",
+      "ingredienti": [
+        "cioccolato"
+      ],
+      "durata": {
+        "minuti": 15,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Tengono la forma."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Non più del doppio in una pentola: il composto si attacca e brucia.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma entro 5 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/brigadeiro.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Brigadeiro",
+    "autore": "User Mayra (Maych) on Flickr",
+    "licenza": "CC BY-SA 2.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Brigadeiro.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "piatto:#e6c9b8:#fff8ee|palline#4a2412/#6b3a20*14@2|punti#2a130a*50"
+}

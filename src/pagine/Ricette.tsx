@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { DIFFICOLTA, NUMERO_INGREDIENTI, PORTATA, TECNICA, TEMPI } from '../comune/etichette.ts'
+import { DIFFICOLTA, LIMITI, NUMERO_INGREDIENTI, PORTATA, TECNICA, TEMPI } from '../comune/etichette.ts'
 import { useFiltri } from '../comune/ganci.ts'
 import { Geometria } from '../comune/geometrie.tsx'
 import { Cerca, Manifesti } from '../comune/navigazione.tsx'
@@ -18,6 +18,7 @@ export function Ricette({ parametri }: { parametri: URLSearchParams }) {
   const cucina = indice.cucine.find((c) => c.id === v.cucina)
   const tecniche = (Object.keys(TECNICA) as Tecnica[]).filter((t) => indice.ricette.some((r) => r.tecniche.includes(t)))
   const paesi = [...new Set(indice.ricette.flatMap((r) => r.paesi))].sort((a, b) => a.localeCompare(b, 'it'))
+  const limiti = LIMITI.filter(([k]) => v[k]).length
   const altri = [v.tecnica, v.paese, v.tempo, v.difficolta, v.ingredienti].filter(Boolean).length
   return (
     <div className="contenitore elenco" data-cucina={v.cucina ?? undefined}>
@@ -38,6 +39,13 @@ export function Ricette({ parametri }: { parametri: URLSearchParams }) {
           <Scelta nome="Ingredienti" valore={v.ingredienti} cambia={(ingredienti) => cambia({ ingredienti })}>{NUMERO_INGREDIENTI.map((n) => <option key={n} value={n}>al massimo {n}</option>)}</Scelta>
           <Scelta nome="Paese" valore={v.paese} cambia={(paese) => cambia({ paese })}>{paesi.map((p) => <option key={p}>{p}</option>)}</Scelta>
         </div>
+      </details>
+      <details className="piega altri-filtri" open={limiti > 0 || undefined}>
+        <summary>Valori per porzione{limiti > 0 && ` (${limiti} attivi)`}</summary>
+        <div className="filtri">{LIMITI.map(([k, nome, scelte]) => (
+          <Scelta key={k} nome={nome} valore={v[k]} cambia={(x) => cambia({ [k]: x })}>{scelte.map(([s, t]) => <option key={s} value={s}>{t}</option>)}</Scelta>
+        ))}</div>
+        <p className="nota">Con questi filtri vedi solo le ricette con valori completi: {indice.ricette.filter((r) => r.valori).length} su {indice.ricette.length}.</p>
       </details>
       <p className="conteggio">
         <span role="status">{ricette.length} {ricette.length === 1 ? 'ricetta' : 'ricette'}</span>

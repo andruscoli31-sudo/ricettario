@@ -1,0 +1,222 @@
+{
+  "id": "coleslaw",
+  "nome": "Insalata di cavolo cremosa",
+  "nomeOriginale": {
+    "lingua": "en",
+    "testo": "Coleslaw"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Cavolo e carote a strisce sottili, con maionese e aceto.",
+  "portate": [
+    "insalata",
+    "contorno"
+  ],
+  "sottocategorie": [],
+  "porzioni": 6,
+  "tempi": {
+    "preparazione": 15,
+    "cottura": 0,
+    "attesa": 30,
+    "totale": 45
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "a_crudo"
+  ],
+  "origini": [
+    {
+      "continente": "America",
+      "paese": "Stati Uniti"
+    }
+  ],
+  "cucine": [
+    "stati-uniti"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "cavolo",
+          "forma": "cavolo-cappuccio",
+          "testoOriginale": "500 g di cavolo cappuccio, a strisce sottili",
+          "quantita": 500,
+          "unita": "g",
+          "preparazione": "a strisce sottili",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 500,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "carote",
+          "forma": "carote-crude",
+          "testoOriginale": "150 g di carote, grattugiate",
+          "quantita": 150,
+          "unita": "g",
+          "preparazione": "grattugiate",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "maionese",
+          "forma": "maionese-pronta",
+          "testoOriginale": "100 g di maionese confezionata",
+          "quantita": 100,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aceto",
+          "forma": "aceto-di-mele",
+          "testoOriginale": "25 ml di aceto di mele",
+          "quantita": 25,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 25,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "zucchero",
+          "forma": "zucchero-semolato",
+          "testoOriginale": "10 g di zucchero semolato",
+          "quantita": 10,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "4 g di sale fino",
+          "quantita": 4,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 4,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "pepe",
+          "forma": "pepe-nero",
+          "testoOriginale": "½ cucchiaino di pepe nero",
+          "quantita": 0.5,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "taglia-le-verdure",
+      "titolo": "Taglia le verdure",
+      "fase": "preparazione",
+      "testo": "Affetta {{cavolo}} di cavolo e grattugia {{carote}} di carote.",
+      "ingredienti": [
+        "cavolo",
+        "carote"
+      ],
+      "durata": {
+        "minuti": 12,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Mandolina o coltello"
+      ],
+      "risultato": "Strisce sottili come fiammiferi."
+    },
+    {
+      "id": "fai-la-salsa",
+      "titolo": "Fai la salsa",
+      "fase": "preparazione",
+      "testo": "Mescola {{maionese}} di maionese, {{aceto}} di aceto, {{zucchero}} di zucchero, {{sale}} di sale e {{pepe}} di pepe.",
+      "ingredienti": [
+        "maionese",
+        "aceto",
+        "zucchero",
+        "sale",
+        "pepe"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "È liscia."
+    },
+    {
+      "id": "fai-riposare",
+      "titolo": "Fai riposare",
+      "fase": "assemblaggio",
+      "testo": "Unisci le verdure alla salsa e metti in frigorifero.",
+      "ingredienti": [
+        "cavolo",
+        "carote"
+      ],
+      "durata": {
+        "minuti": 30,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "Il cavolo è un po’ più morbido."
+    }
+  ],
+  "resa": {
+    "grammi": 790,
+    "origine": "somma_ingredienti"
+  },
+  "notaPorzioni": "Condisci poco alla volta: il cavolo cala e rilascia acqua.",
+  "note": [],
+  "sicurezza": [
+    "Tienila in frigorifero e consumala entro 2 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "ciotola:#c9d6dc:#f4f3df|strisce#dfe9b4/#b9d07a*34|strisce#f0912c*18|punti#4a4038*14"
+}

@@ -1,0 +1,378 @@
+{
+  "id": "gado-gado",
+  "nome": "Verdure con salsa di arachidi",
+  "nomeOriginale": {
+    "lingua": "id",
+    "testo": "Gado-gado"
+  },
+  "nomiAlternativi": [
+    "Gado-gado"
+  ],
+  "descrizione": "Verdure appena cotte, tofu e uova, con una salsa densa di arachidi.",
+  "portate": [
+    "piatto_unico",
+    "insalata"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 10,
+    "cottura": 36,
+    "attesa": 0,
+    "totale": 46
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "bollitura",
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Indonesia",
+      "regione": "Giava"
+    }
+  ],
+  "cucine": [
+    "indonesia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "patate",
+          "forma": "patate-crude",
+          "testoOriginale": "400 g di patate, sbucciate, a pezzi",
+          "quantita": 400,
+          "unita": "g",
+          "preparazione": "a pezzi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "fagiolini",
+          "forma": "fagiolini-crudi",
+          "testoOriginale": "200 g di fagiolini",
+          "quantita": 200,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cavolo",
+          "forma": "cavolo-cappuccio",
+          "testoOriginale": "200 g di cavolo cappuccio, a strisce",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "a strisce",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "germogli",
+          "forma": "germogli-di-mung",
+          "testoOriginale": "150 g di germogli di fagioli mung",
+          "quantita": 150,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "4 uova",
+          "quantita": 4,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "tofu",
+          "forma": "tofu-compatto",
+          "testoOriginale": "250 g di tofu compatto, a cubi",
+          "quantita": 250,
+          "unita": "g",
+          "preparazione": "a cubi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-di-girasole",
+          "testoOriginale": "30 ml di olio di girasole",
+          "quantita": 30,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "burro",
+          "forma": "burro-di-arachidi",
+          "testoOriginale": "120 g di burro di arachidi",
+          "quantita": 120,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 120,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "kecap",
+          "forma": "kecap-manis",
+          "testoOriginale": "20 g di salsa di soia dolce, kecap manis",
+          "quantita": 20,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "lime",
+          "forma": "lime-succo",
+          "testoOriginale": "25 ml di succo di lime",
+          "quantita": 25,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 25,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "1 spicchio di aglio, schiacciato",
+          "quantita": 1,
+          "unita": "spicchio",
+          "preparazione": "schiacciato",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "piccante",
+          "forma": "peperoncino-macinato",
+          "testoOriginale": "½ cucchiaino di peperoncino macinato",
+          "quantita": 0.5,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "120 ml di acqua, calda",
+          "quantita": 120,
+          "unita": "ml",
+          "preparazione": "calda",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 120,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "4 g di sale fino",
+          "quantita": 4,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 4,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "lessa-patate-e",
+      "titolo": "Lessa patate e uova",
+      "fase": "cottura",
+      "testo": "Cuoci {{patate}} di patate in acqua bollente. Negli ultimi 10 minuti aggiungi {{uova}}.",
+      "ingredienti": [
+        "patate",
+        "uova"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Pentola"
+      ],
+      "risultato": "Le patate sono tenere."
+    },
+    {
+      "id": "scotta-le-verdure",
+      "titolo": "Scotta le verdure",
+      "fase": "cottura",
+      "testo": "Nella stessa acqua cuoci {{fagiolini}} di fagiolini per 6 minuti. Unisci {{cavolo}} di cavolo e {{germogli}} di germogli per gli ultimi 2.",
+      "ingredienti": [
+        "fagiolini",
+        "cavolo",
+        "germogli"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Sono teneri ma croccanti e i germogli fumano."
+    },
+    {
+      "id": "dora-il-tofu",
+      "titolo": "Dora il tofu",
+      "fase": "cottura",
+      "testo": "Scalda {{olio}} di olio e rosola {{tofu}} di tofu.",
+      "ingredienti": [
+        "olio",
+        "tofu"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella"
+      ],
+      "risultato": "È dorato da più lati."
+    },
+    {
+      "id": "fai-la-salsa",
+      "titolo": "Fai la salsa",
+      "fase": "preparazione",
+      "testo": "Mescola {{burro}} di burro di arachidi, {{kecap}} di salsa di soia dolce, {{lime}} di succo di lime, {{aglio}} di aglio, {{piccante}} di peperoncino, {{sale}} di sale e {{acqua}} di acqua calda.",
+      "ingredienti": [
+        "burro",
+        "kecap",
+        "lime",
+        "aglio",
+        "piccante",
+        "sale",
+        "acqua"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Ciotola"
+      ],
+      "risultato": "È densa ma scorre dal cucchiaio."
+    },
+    {
+      "id": "componi",
+      "titolo": "Componi",
+      "fase": "assemblaggio",
+      "testo": "Disponi verdure, tofu e uova a metà e copri con la salsa.",
+      "ingredienti": [
+        "patate",
+        "uova",
+        "tofu",
+        "fagiolini"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "La salsa è ancora tiepida."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "La salsa si addensa quando si raffredda: tieni da parte un po’ di acqua calda.",
+  "note": [],
+  "sicurezza": [
+    "Cuoci sempre i germogli: crudi possono portare batteri.",
+    "Le arachidi sono un allergene comune: avvisa chi è a tavola."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/gado-gado.webp",
+    "larghezza": 1200,
+    "altezza": 904,
+    "alt": "Foto del piatto: Verdure con salsa di arachidi",
+    "autore": "Andy Li",
+    "licenza": "CC0",
+    "urlLicenza": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "link": "https://commons.wikimedia.org/wiki/File:Gado-gado_-_Bali_2025-09-25.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "piatto:#a4511e:#fff6e6|strisce#5aa03c*12|cubi#f0dca0*9|foglie#dcebb2*12@1.2|uova#ffffff/#f7b733*4@.8|cubi#e0a850*7|salsa#b5702e@.42|punti#f3d9a0*14"
+}

@@ -1,0 +1,323 @@
+{
+  "id": "salade-nicoise",
+  "nome": "Insalata nizzarda",
+  "nomeOriginale": {
+    "lingua": "fr",
+    "testo": "Salade niçoise"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Tonno, uova, fagiolini e olive: un’insalata che vale un pasto.",
+  "portate": [
+    "insalata",
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 10,
+    "cottura": 30,
+    "attesa": 0,
+    "totale": 40
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "bollitura"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Francia",
+      "regione": "Provenza-Alpi-Costa Azzurra",
+      "localita": "Nizza"
+    }
+  ],
+  "cucine": [
+    "francia"
+  ],
+  "notaOrigine": "A Nizza molti la vogliono senza verdure cotte. Questa è la versione più diffusa fuori città.",
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "4 uova",
+          "quantita": 4,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "fagiolini",
+          "forma": "fagiolini-crudi",
+          "testoOriginale": "250 g di fagiolini",
+          "quantita": 250,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "patate",
+          "forma": "patate-crude",
+          "testoOriginale": "400 g di patate, sbucciate, piccole",
+          "quantita": 400,
+          "unita": "g",
+          "preparazione": "piccole",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "lattuga",
+          "forma": "lattuga-cruda",
+          "testoOriginale": "150 g di lattuga",
+          "quantita": 150,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pomodori",
+          "forma": "pomodori-freschi",
+          "testoOriginale": "300 g di pomodori maturi, a spicchi",
+          "quantita": 300,
+          "unita": "g",
+          "preparazione": "a spicchi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 300,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "tonno",
+          "forma": "tonno-in-scatola",
+          "testoOriginale": "200 g di tonno sott’olio, sgocciolato, sgocciolato",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "sgocciolato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acciughe",
+          "forma": "acciughe-sott-olio",
+          "testoOriginale": "4 filetti di acciuga",
+          "quantita": 4,
+          "unita": "pezzo",
+          "ruolo": "facoltativo",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "olive",
+          "forma": "olive-nere",
+          "testoOriginale": "60 g di olive nere, denocciolate",
+          "quantita": 60,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-rossa",
+          "testoOriginale": "50 g di cipolla rossa, sbucciata, affettata",
+          "quantita": 50,
+          "unita": "g",
+          "preparazione": "affettata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 50,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "50 ml di olio extravergine di oliva",
+          "quantita": 50,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 50,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aceto",
+          "forma": "aceto-di-vino-rosso",
+          "testoOriginale": "20 ml di aceto di vino rosso",
+          "quantita": 20,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "3 g di sale fino",
+          "quantita": 3,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 3,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "lessa-le-patate",
+      "titolo": "Lessa le patate",
+      "fase": "cottura",
+      "testo": "Cuoci {{patate}} di patate in acqua bollente, scola e taglia a pezzi.",
+      "ingredienti": [
+        "patate"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Pentola"
+      ],
+      "risultato": "Il coltello entra senza sforzo."
+    },
+    {
+      "id": "lessa-uova-e",
+      "titolo": "Lessa uova e fagiolini",
+      "fase": "cottura",
+      "testo": "In acqua bollente cuoci {{uova}} per 10 minuti e {{fagiolini}} di fagiolini per 6. Raffredda tutto in acqua fredda.",
+      "ingredienti": [
+        "uova",
+        "fagiolini"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "I fagiolini sono verdi e teneri."
+    },
+    {
+      "id": "fai-il-condimento",
+      "titolo": "Fai il condimento",
+      "fase": "preparazione",
+      "testo": "Sbatti {{olio}} di olio, {{aceto}} di aceto e {{sale}} di sale.",
+      "ingredienti": [
+        "olio",
+        "aceto",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "È cremoso e uniforme."
+    },
+    {
+      "id": "componi",
+      "titolo": "Componi",
+      "fase": "assemblaggio",
+      "testo": "Disponi {{lattuga}} di lattuga, le patate, i fagiolini, {{pomodori}} di pomodori, {{tonno}} di tonno, {{cipolla}} di cipolla, {{olive}} di olive e {{acciughe}}. Aggiungi le uova a spicchi e condisci.",
+      "ingredienti": [
+        "lattuga",
+        "pomodori",
+        "tonno",
+        "cipolla",
+        "olive",
+        "acciughe",
+        "patate",
+        "fagiolini",
+        "uova"
+      ],
+      "durata": {
+        "minuti": 7,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Ogni ingrediente si riconosce."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Uova e verdure si possono lessare in anticipo; condisci solo al momento.",
+  "note": [],
+  "sicurezza": [],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/salade-nicoise.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Insalata nizzarda",
+    "autore": "Arnaud 25",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Salade_ni%C3%A7oise_001.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "piatto:#b7c9d3:#ffffff|foglie#7ab84f/#c7e59a*26@1.6|spicchi#e2382c*6|uova#ffffff/#f7b733*4@.8|strisce#4c9a3c*10|dischi#2b2430*7@.5|pezzi#d9a58a*5"
+}

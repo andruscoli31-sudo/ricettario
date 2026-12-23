@@ -13,7 +13,7 @@ const VOCI: { pagine: Pagina[]; nome: string; url: string; Icona: typeof IconaCa
   { pagine: ['ricette', 'ricetta'], nome: 'Ricette', url: '#/ricette', Icona: IconaRicette },
   { pagine: ['casa'], nome: 'In casa', url: '#/casa', Icona: IconaDispensa },
   { pagine: ['spesa'], nome: 'Spesa', url: '#/spesa', Icona: IconaSpesa },
-  { pagine: ['altro', 'mie', 'modifica', 'backup', 'importa', 'cucine', 'ingredienti', 'ingrediente', 'offline', 'crediti'], nome: 'Altro', url: '#/altro', Icona: IconaAltro },
+  { pagine: ['altro', 'mie', 'modifica', 'backup', 'importa', 'confronto', 'cucine', 'ingredienti', 'ingrediente', 'offline', 'crediti'], nome: 'Altro', url: '#/altro', Icona: IconaAltro },
 ]
 export function Nav({ pagina }: { pagina: Pagina }) {
   return (

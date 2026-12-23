@@ -20,6 +20,7 @@ const Modifica = lazy(async () => ({ default: (await import('./pagine/Modifica.t
 const Mie = lazy(async () => ({ default: (await import('./pagine/Mie.tsx')).Mie }))
 const Backup = lazy(async () => ({ default: (await import('./pagine/Mie.tsx')).Backup }))
 const Importa = lazy(async () => ({ default: (await import('./pagine/Mie.tsx')).Importa }))
+const Confronto = lazy(async () => ({ default: (await import('./pagine/Confronto.tsx')).Confronto }))
 const Crediti = lazy(async () => ({ default: (await import('./pagine/Altro.tsx')).Crediti }))
 
 function Contenuto({ r }: { r: Rotta }): ReactNode {
@@ -39,6 +40,7 @@ function Contenuto({ r }: { r: Rotta }): ReactNode {
     case 'modifica': return <Modifica key={r.id} id={r.id} />
     case 'backup': return <Backup />
     case 'importa': return <Importa />
+    case 'confronto': return <Confronto parametri={r.parametri} />
     case 'crediti': return <Crediti />
   }
 }
@@ -76,7 +78,7 @@ function Aggiornamento() {
 }
 
 const TITOLI: Partial<Record<Rotta['pagina'], string>> = {
-  ricette: 'Ricette', cucine: 'Cucine del mondo', ingredienti: 'Ingredienti', ingrediente: 'Ingrediente', altro: 'Altro', casa: 'In casa', spesa: 'Spesa', mie: 'Le mie ricette', modifica: 'Modifica', backup: 'Copia dei dati', importa: 'Apri un file', offline: 'Uso senza rete', crediti: 'Crediti',
+  ricette: 'Ricette', cucine: 'Cucine del mondo', ingredienti: 'Ingredienti', ingrediente: 'Ingrediente', altro: 'Altro', casa: 'In casa', spesa: 'Spesa', mie: 'Le mie ricette', modifica: 'Modifica', backup: 'Copia dei dati', importa: 'Apri un file', confronto: 'Valori a confronto', offline: 'Uso senza rete', crediti: 'Crediti',
 }
 
 export function App() {

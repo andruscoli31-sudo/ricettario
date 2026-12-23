@@ -14,6 +14,7 @@ PWA in italiano, pensata prima per il telefono: ricette, porzioni, valori nutriz
 | `npm run controlla` | Tutto, in ordine |
 | `node script/elenca-fonti.ts` | Riscrive `docs/CORRISPONDENZE.md` dal catalogo |
 | `python3 -I script/sistema-foto.py foto.zip` | Prepara le foto scaricate dal workflow "Foto" |
+| `node script/stampa-nutrienti.ts > app.json && python3 -I script/verifica-nutrienti.py app.json` | Rifà `docs/VERIFICA_NUTRIENTI.md` |
 | `node script/estrai-usda.ts` | Rigenera l'estratto USDA (istruzioni nel file) |
 
 ## Struttura

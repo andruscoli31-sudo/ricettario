@@ -1,0 +1,226 @@
+{
+  "id": "cacio-e-pepe",
+  "nome": "Spaghetti cacio e pepe",
+  "nomeOriginale": null,
+  "nomiAlternativi": [],
+  "descrizione": "Pecorino, pepe e acqua di cottura: tre cose che diventano una crema.",
+  "portate": [
+    "primo"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 8,
+    "cottura": 13,
+    "attesa": 0,
+    "totale": 21
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "bollitura",
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Italia",
+      "regione": "Lazio",
+      "localita": "Roma"
+    }
+  ],
+  "cucine": [
+    "italia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "spaghetti",
+          "forma": "spaghetti-secchi",
+          "testoOriginale": "360 g di spaghetti secchi",
+          "quantita": 360,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 360,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pecorino",
+          "forma": "pecorino-romano",
+          "testoOriginale": "200 g di Pecorino romano, grattugiato, grattugiato fine",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "grattugiato fine",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pepe",
+          "forma": "pepe-nero",
+          "testoOriginale": "2 cucchiaini di pepe nero, pestato",
+          "quantita": 2,
+          "unita": "cucchiaino",
+          "preparazione": "pestato",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "3 l di acqua, per la pasta",
+          "quantita": 3,
+          "unita": "l",
+          "preparazione": "per la pasta",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "quotaConsumata": {
+            "valore": 0.0,
+            "nota": "Si scola dopo la cottura"
+          },
+          "normalizzata": {
+            "valore": 3000,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-grosso",
+          "testoOriginale": "20 g di sale grosso, per l’acqua",
+          "quantita": 20,
+          "unita": "g",
+          "preparazione": "per l’acqua",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "quotaConsumata": {
+            "valore": 0.14,
+            "nota": "Stima: la pasta trattiene circa un settimo dell’acqua salata"
+          },
+          "normalizzata": {
+            "valore": 20,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Regola il sale sulla quantità di acqua: circa 10 g per litro."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "prepara-il-pecorino",
+      "titolo": "Prepara il pecorino",
+      "fase": "preparazione",
+      "testo": "Metti {{pecorino}} di pecorino in una ciotola larga.",
+      "ingredienti": [
+        "pecorino"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Ciotola larga",
+        "Grattugia fine"
+      ],
+      "risultato": "Il formaggio è fine come farina."
+    },
+    {
+      "id": "lessa-la-pasta",
+      "titolo": "Lessa la pasta",
+      "fase": "cottura",
+      "testo": "Porta a bollore {{acqua}} di acqua con {{sale}} di sale e cuoci {{spaghetti}} di spaghetti, due minuti meno del tempo sulla confezione. Tieni da parte un bicchiere di acqua di cottura.",
+      "ingredienti": [
+        "acqua",
+        "sale",
+        "spaghetti"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Pentola capiente"
+      ],
+      "risultato": "La pasta è ancora un po’ dura al centro."
+    },
+    {
+      "id": "tosta-il-pepe",
+      "titolo": "Tosta il pepe",
+      "fase": "cottura",
+      "testo": "Scalda {{pepe}} di pepe in padella, poi aggiungi un mestolo di acqua di cottura e la pasta. Mescola finché l’acqua si riduce.",
+      "ingredienti": [
+        "pepe",
+        "spaghetti"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella larga"
+      ],
+      "risultato": "L’acqua è diventata lattiginosa."
+    },
+    {
+      "id": "fai-la-crema",
+      "titolo": "Fai la crema",
+      "fase": "assemblaggio",
+      "testo": "Aspetta un minuto. Mescola il pecorino con poca acqua di cottura tiepida, fino a una pasta liscia. Spegni il fuoco, unisci la crema alla pasta e mescola in fretta.",
+      "ingredienti": [
+        "pecorino"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "La crema avvolge gli spaghetti e non fa grumi."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Per più di 4 persone lavora in due padelle: la crema fa grumi se si raffredda.",
+  "note": [
+    "Se la crema si straccia, l’acqua era troppo calda: aggiungine poca, tiepida, e mescola."
+  ],
+  "sicurezza": [],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/cacio-e-pepe.webp",
+    "larghezza": 1200,
+    "altezza": 798,
+    "alt": "Foto del piatto: Spaghetti cacio e pepe",
+    "autore": "Der Zahir",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Spaghetti_cacio_e_pepe_(creamy_as_it_should_be).jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "piatto:#d8d2c4:#ffffff|pasta#f3dc9a*30|punti#33291f*40|scaglie#fff4cf*10"
+}

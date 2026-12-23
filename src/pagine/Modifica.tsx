@@ -49,6 +49,24 @@ function Passo({ p, n, nomi, cambia, togli }: { p: PassoBozza; n: number; nomi: 
   )
 }
 
+/**
+ * Copia immediata dell'ultima modifica: IndexedDB scrive un attimo dopo e, se la pagina si chiude
+ * in quell'attimo, l'ultimo carattere andrebbe perso. Si toglie appena la bozza è al sicuro.
+ * `null` segna una bozza buttata via; `undefined` vuol dire che non c'è niente in sospeso.
+ */
+const urgente = {
+  chiave: (id: string) => `bozza:${id}`,
+  leggi(id: string): Bozza | null | undefined { try { const t = localStorage.getItem(this.chiave(id)); return t === null ? undefined : JSON.parse(t) as Bozza | null } catch { return undefined } },
+  scrivi(id: string, b: Bozza | null): string { const t = JSON.stringify(b); try { localStorage.setItem(this.chiave(id), t) } catch { /* spazio finito: resta IndexedDB */ } return t },
+  togli(id: string, seUguale?: string) { try { if (seUguale === undefined || localStorage.getItem(this.chiave(id)) === seUguale) localStorage.removeItem(this.chiave(id)) } catch { /* memoria non disponibile */ } },
+}
+
+/** Registra la bozza, o la cancella con `null`, senza mai perdere l'ultima scelta. */
+function registra(id: string, b: Bozza | null) {
+  const t = urgente.scrivi(id, b)
+  void (b ? archivio.bozze.put({ id, bozza: b }) : archivio.bozze.delete(id)).then(() => urgente.togli(id, t))
+}
+
 /** `id`: "nuova", una ricetta personale da modificare, oppure una ricetta del catalogo da copiare. */
 export function Modifica({ id }: { id: string }) {
   const { cucine, ricette } = useIndice()
@@ -62,14 +80,17 @@ export function Modifica({ id }: { id: string }) {
   useEffect(() => {
     let vivo = true
     void archivio.bozze.get(id).then(async (x) => {
-      const nuova = x?.bozza ?? await parti()
-      if (vivo) { setB(nuova); setRipresa(!!x) }
+      const sospesa = urgente.leggi(id)
+      if (sospesa !== undefined) registra(id, sospesa)
+      const salvata = sospesa === undefined ? x?.bozza : sospesa
+      const nuova = salvata ?? await parti()
+      if (vivo) { setB(nuova); setRipresa(!!salvata) }
     }).catch(() => { if (vivo) setErrore('Non riesco ad aprire questa ricetta. Senza rete si possono copiare solo quelle già aperte.') })
     return () => { vivo = false }
   }, [id])
   if (!b) return <div className="contenitore modulo"><h1>Modifica</h1><p role="status">{errore || 'Un attimo…'}</p></div>
 
-  const salvaBozza = (x: Bozza) => { setB(x); setErrore(''); void archivio.bozze.put({ id, bozza: x }) }
+  const salvaBozza = (x: Bozza) => { setB(x); setErrore(''); registra(id, x) }
   const cambia = (x: Partial<Bozza>) => salvaBozza({ ...b, ...x })
   const cambiaRiga = (i: number, x: Partial<RigaBozza>) => {
     const vecchio = b.righe[i]!.nome.trim(), nuovo = x.nome?.trim()
@@ -94,6 +115,7 @@ export function Modifica({ id }: { id: string }) {
         await archivio.personali.put({ id: b.id, aggiornata: Date.now(), scheda })
         await archivio.bozze.delete(id)
       })
+      urgente.togli(id)
       dimenticaScheda(b.id)
       location.replace(urlRicetta(b.id))
     } catch { setErrore('Non sono riuscito a salvare. La bozza resta qui: riprova quando hai rete.') }
@@ -101,7 +123,7 @@ export function Modifica({ id }: { id: string }) {
   return (
     <div className="contenitore modulo">
       <h1>{id === 'nuova' ? 'Nuova ricetta' : ePersonale(id) ? 'Modifica ricetta' : 'Copia e modifica'}</h1>
-      {ripresa && <p className="nota">Hai ripreso la bozza dell’ultima volta. <button type="button" className="testuale" onClick={() => void parti().then((x) => { void archivio.bozze.delete(id); setB(x); setRipresa(false); vai(0) })}>Ricomincia da capo</button></p>}
+      {ripresa && <p className="nota">Hai ripreso la bozza dell’ultima volta. <button type="button" className="testuale" onClick={() => void parti().then((x) => { registra(id, null); setB(x); setRipresa(false); vai(0) })}>Ricomincia da capo</button></p>}
       <ol className="tappe">{PASSI.map((t, i) => <li key={t}><button type="button" aria-current={i === passo ? 'step' : undefined} onClick={() => vai(i)}><span>{i + 1}. </span>{t}</button></li>)}</ol>
 
       {passo === 0 && <div className="campi">

@@ -1,0 +1,273 @@
+{
+  "id": "pasta-al-pomodoro",
+  "nome": "Pasta al pomodoro e basilico",
+  "nomeOriginale": null,
+  "nomiAlternativi": [],
+  "descrizione": "Il sugo più semplice, cotto poco perché resti fresco.",
+  "portate": [
+    "primo"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 2,
+    "cottura": 32,
+    "attesa": 0,
+    "totale": 34
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "bollitura",
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Italia"
+    }
+  ],
+  "cucine": [
+    "italia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "pasta",
+          "forma": "pasta-corta-secca",
+          "testoOriginale": "360 g di pasta corta secca",
+          "quantita": 360,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 360,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pomodori",
+          "forma": "pomodori-pelati",
+          "testoOriginale": "600 g di pomodori pelati in scatola, schiacciati",
+          "quantita": 600,
+          "unita": "g",
+          "preparazione": "schiacciati",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 600,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "40 ml di olio extravergine di oliva",
+          "quantita": 40,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "2 spicchi di aglio, interi",
+          "quantita": 2,
+          "unita": "spicchio",
+          "preparazione": "interi",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "basilico",
+          "forma": "basilico-fresco",
+          "testoOriginale": "10 g di basilico fresco",
+          "quantita": 10,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "4 g di sale fino",
+          "quantita": 4,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 4,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "parmigiano",
+          "forma": "parmigiano-grattugiato",
+          "testoOriginale": "40 g di Parmigiano Reggiano, grattugiato",
+          "quantita": 40,
+          "unita": "g",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "3 l di acqua, per la pasta",
+          "quantita": 3,
+          "unita": "l",
+          "preparazione": "per la pasta",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "quotaConsumata": {
+            "valore": 0.0,
+            "nota": "Si scola dopo la cottura"
+          },
+          "normalizzata": {
+            "valore": 3000,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale-acqua",
+          "forma": "sale-grosso",
+          "testoOriginale": "25 g di sale grosso, per l’acqua",
+          "quantita": 25,
+          "unita": "g",
+          "preparazione": "per l’acqua",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "quotaConsumata": {
+            "valore": 0.14,
+            "nota": "Stima: la pasta trattiene circa un settimo dell’acqua salata"
+          },
+          "normalizzata": {
+            "valore": 25,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Regola il sale sulla quantità di acqua: circa 10 g per litro."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "scalda-laglio",
+      "titolo": "Scalda l’aglio",
+      "fase": "cottura",
+      "testo": "Scalda {{olio}} di olio con {{aglio}} di aglio, a fuoco basso.",
+      "ingredienti": [
+        "olio",
+        "aglio"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella larga"
+      ],
+      "risultato": "L’aglio è appena dorato."
+    },
+    {
+      "id": "cuoci-il-sugo",
+      "titolo": "Cuoci il sugo",
+      "fase": "cottura",
+      "testo": "Aggiungi {{pomodori}} di pelati e {{sale}} di sale. Fai sobbollire, poi togli l’aglio.",
+      "ingredienti": [
+        "pomodori",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 18,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "L’olio affiora ai bordi del sugo."
+    },
+    {
+      "id": "lessa-la-pasta",
+      "titolo": "Lessa la pasta",
+      "fase": "cottura",
+      "testo": "Porta a bollore {{acqua}} di acqua con {{sale-acqua}} di sale e cuoci {{pasta}} di pasta. Scolala un minuto prima.",
+      "ingredienti": [
+        "acqua",
+        "sale-acqua",
+        "pasta"
+      ],
+      "durata": {
+        "minuti": 11,
+        "attesa": false
+      },
+      "tecnica": "bollitura",
+      "attrezzatura": [
+        "Pentola capiente"
+      ],
+      "risultato": "La pasta è al dente."
+    },
+    {
+      "id": "manteca",
+      "titolo": "Manteca",
+      "fase": "assemblaggio",
+      "testo": "Salta la pasta nel sugo con {{basilico}} di basilico spezzato. Servi con {{parmigiano}} di parmigiano.",
+      "ingredienti": [
+        "basilico",
+        "parmigiano",
+        "pasta"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il sugo resta attaccato alla pasta."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Per tante persone usa due padelle: nel sugo troppo alto il pomodoro lessa invece di restringersi.",
+  "note": [],
+  "sicurezza": [],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "piatto:#d8d2c4:#ffffff|salsa#d6452a@.8|strisce#f1cf7a*26|gocce#c8361f*10|foglie#2f8a3b*8"
+}

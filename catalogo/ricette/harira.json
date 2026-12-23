@@ -1,0 +1,360 @@
+{
+  "id": "harira",
+  "nome": "Harira",
+  "nomeOriginale": {
+    "lingua": "ar",
+    "testo": "حريرة",
+    "traslitterazione": "ḥarīra"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Zuppa densa di lenticchie, ceci e pomodoro, comune durante il Ramadan.",
+  "portate": [
+    "primo",
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 6,
+  "tempi": {
+    "preparazione": 2,
+    "cottura": 55,
+    "attesa": 0,
+    "totale": 57
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "stufatura"
+  ],
+  "origini": [
+    {
+      "continente": "Africa",
+      "paese": "Marocco"
+    }
+  ],
+  "cucine": [
+    "maghreb"
+  ],
+  "notaOrigine": "Ogni famiglia ha la sua versione, spesso con carne. Questa è di soli legumi.",
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "lenticchie",
+          "forma": "lenticchie-secche",
+          "testoOriginale": "150 g di lenticchie secche",
+          "quantita": 150,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "ceci",
+          "forma": "ceci-in-scatola",
+          "testoOriginale": "240 g di ceci in scatola, scolati",
+          "quantita": 240,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 240,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "200 g di cipolla, sbucciata, tritata",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "tritata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sedano",
+          "forma": "sedano-crudo",
+          "testoOriginale": "120 g di sedano, con le foglie",
+          "quantita": 120,
+          "unita": "g",
+          "preparazione": "con le foglie",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 120,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pomodori",
+          "forma": "pomodori-pelati",
+          "testoOriginale": "500 g di pomodori pelati in scatola, schiacciati",
+          "quantita": 500,
+          "unita": "g",
+          "preparazione": "schiacciati",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 500,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "concentrato",
+          "forma": "concentrato-di-pomodoro",
+          "testoOriginale": "30 g di concentrato di pomodoro",
+          "quantita": 30,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "40 ml di olio extravergine di oliva",
+          "quantita": 40,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "zenzero",
+          "forma": "zenzero-macinato",
+          "testoOriginale": "1 cucchiaino di zenzero in polvere",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "cannella",
+          "forma": "cannella-macinata",
+          "testoOriginale": "½ cucchiaino di cannella in polvere",
+          "quantita": 0.5,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "curcuma",
+          "forma": "curcuma-macinata",
+          "testoOriginale": "1 cucchiaino di curcuma in polvere",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "farina",
+          "forma": "farina-00",
+          "testoOriginale": "30 g di farina di frumento tipo 00",
+          "quantita": 30,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "1,6 l di acqua",
+          "quantita": 1.6,
+          "unita": "l",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 1600,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "11 g di sale fino",
+          "quantita": 11,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 11,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "coriandolo",
+          "forma": "coriandolo-fresco",
+          "testoOriginale": "20 g di coriandolo fresco, tritato",
+          "quantita": 20,
+          "unita": "g",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "limone",
+          "forma": "limone-succo",
+          "testoOriginale": "30 ml di succo di limone",
+          "quantita": 30,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "fai-la-base",
+      "titolo": "Fai la base",
+      "fase": "cottura",
+      "testo": "Cuoci {{cipolla}} di cipolla e {{sedano}} di sedano in {{olio}} di olio. Unisci {{zenzero}} di zenzero, {{cannella}} di cannella e {{curcuma}} di curcuma.",
+      "ingredienti": [
+        "cipolla",
+        "sedano",
+        "olio",
+        "zenzero",
+        "cannella",
+        "curcuma"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Pentola capiente"
+      ],
+      "risultato": "La cipolla è morbida e gialla."
+    },
+    {
+      "id": "cuoci-le-lenticchie",
+      "titolo": "Cuoci le lenticchie",
+      "fase": "cottura",
+      "testo": "Aggiungi {{lenticchie}} di lenticchie, {{pomodori}} di pelati, {{concentrato}} di concentrato, {{acqua|0.9}} di acqua e {{sale}} di sale. Copri.",
+      "ingredienti": [
+        "lenticchie",
+        "pomodori",
+        "concentrato",
+        "acqua",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 35,
+        "attesa": false
+      },
+      "tecnica": "stufatura",
+      "attrezzatura": [],
+      "risultato": "Le lenticchie sono tenere."
+    },
+    {
+      "id": "addensa",
+      "titolo": "Addensa",
+      "fase": "cottura",
+      "testo": "Sciogli {{farina}} di farina in {{acqua|0.1}} di acqua fredda e versala mescolando. Unisci {{ceci}} di ceci.",
+      "ingredienti": [
+        "farina",
+        "acqua",
+        "ceci"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "La zuppa vela il cucchiaio."
+    },
+    {
+      "id": "completa",
+      "titolo": "Completa",
+      "fase": "assemblaggio",
+      "testo": "Aggiungi {{coriandolo}} di coriandolo e {{limone}} di succo di limone.",
+      "ingredienti": [
+        "coriandolo",
+        "limone"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "È densa e profumata."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Raddoppiando, mescola spesso dopo aver messo la farina: il fondo si attacca.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero entro 2 ore, consuma entro 3 giorni e riscalda finché bolle."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "ciotola:#a8552c:#cf5f2c|salsa#cf6a30|fagioli#6b4a2a*22@.6|palline#ecca85*10@.8|foglie#3c8a3a*12"
+}

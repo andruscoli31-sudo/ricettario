@@ -1,0 +1,293 @@
+{
+  "id": "nasi-goreng",
+  "nome": "Riso fritto indonesiano",
+  "nomeOriginale": {
+    "lingua": "id",
+    "testo": "Nasi goreng"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Riso avanzato, saltato con salsa di soia dolce e servito con un uovo.",
+  "portate": [
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 2,
+  "tempi": {
+    "preparazione": 2,
+    "cottura": 13,
+    "attesa": 0,
+    "totale": 15
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "saltatura",
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Indonesia"
+    }
+  ],
+  "cucine": [
+    "indonesia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "riso",
+          "forma": "riso-cotto",
+          "testoOriginale": "400 g di riso bianco cotto e freddo, freddo",
+          "quantita": 400,
+          "unita": "g",
+          "preparazione": "freddo",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "scalogno",
+          "forma": "scalogno-crudo",
+          "testoOriginale": "60 g di scalogno, tritato",
+          "quantita": 60,
+          "unita": "g",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "2 spicchi di aglio, tritati",
+          "quantita": 2,
+          "unita": "spicchio",
+          "preparazione": "tritati",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "peperoncino",
+          "forma": "peperoncino-fresco",
+          "testoOriginale": "1 peperoncino, tritato",
+          "quantita": 1,
+          "unita": "pezzo",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "olio",
+          "forma": "olio-di-girasole",
+          "testoOriginale": "35 ml di olio di girasole",
+          "quantita": 35,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 35,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "kecap",
+          "forma": "kecap-manis",
+          "testoOriginale": "30 g di salsa di soia dolce, kecap manis",
+          "quantita": 30,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "salsa",
+          "forma": "salsa-di-pesce",
+          "testoOriginale": "5 ml di salsa di pesce",
+          "quantita": 5,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 5,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "2 uova",
+          "quantita": 2,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "cetrioli",
+          "forma": "cetrioli-crudi",
+          "testoOriginale": "100 g di cetrioli, a fette",
+          "quantita": 100,
+          "unita": "g",
+          "preparazione": "a fette",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipollotto",
+          "forma": "cipollotto-fresco",
+          "testoOriginale": "20 g di cipollotti, a rondelle",
+          "quantita": 20,
+          "unita": "g",
+          "preparazione": "a rondelle",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "fai-la-base",
+      "titolo": "Fai la base",
+      "fase": "cottura",
+      "testo": "Scalda {{olio|0.6}} di olio e cuoci {{scalogno}} di scalogno, {{aglio}} di aglio e {{peperoncino}}.",
+      "ingredienti": [
+        "olio",
+        "scalogno",
+        "aglio",
+        "peperoncino"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Wok o padella larga"
+      ],
+      "risultato": "Lo scalogno è dorato."
+    },
+    {
+      "id": "salta-il-riso",
+      "titolo": "Salta il riso",
+      "fase": "cottura",
+      "testo": "Aggiungi {{riso}} di riso sgranato, {{kecap}} di salsa di soia dolce e {{salsa}} di salsa di pesce, a fuoco alto.",
+      "ingredienti": [
+        "riso",
+        "kecap",
+        "salsa"
+      ],
+      "durata": {
+        "minuti": 6,
+        "attesa": false
+      },
+      "tecnica": "saltatura",
+      "attrezzatura": [],
+      "risultato": "Il riso è scuro, asciutto e fumante."
+    },
+    {
+      "id": "cuoci-le-uova",
+      "titolo": "Cuoci le uova",
+      "fase": "cottura",
+      "testo": "In un’altra padella scalda {{olio|0.4}} di olio e friggi {{uova}}.",
+      "ingredienti": [
+        "olio",
+        "uova"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella"
+      ],
+      "risultato": "L’albume è sodo e i bordi sono croccanti."
+    },
+    {
+      "id": "servi",
+      "titolo": "Servi",
+      "fase": "assemblaggio",
+      "testo": "Completa con le uova, {{cetrioli}} di cetrioli e {{cipollotto}} di cipollotto.",
+      "ingredienti": [
+        "cetrioli",
+        "cipollotto",
+        "uova"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il riso è ancora caldo."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Non più di due porzioni per volta: il wok pieno rende il riso molle.",
+  "note": [],
+  "sicurezza": [
+    "Usa riso raffreddato in fretta, tenuto in frigorifero non più di un giorno, e scaldalo finché fuma.",
+    "Per persone fragili cuoci anche il tuorlo finché è sodo."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/nasi-goreng.webp",
+    "larghezza": 1200,
+    "altezza": 798,
+    "alt": "Foto del piatto: Riso fritto indonesiano",
+    "autore": "pelican from Tokyo, Japan",
+    "licenza": "CC BY-SA 2.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Nasi_goreng_(336231863).jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "piatto:#d2a65a:#fffaf0|riso#b5712c/#8a4e1c*140@.95|uova#ffffff/#ffb81f*1@1.9|dischi#e6f2c4/#7fb04a*6|punti#d8281c*12|foglie#3c8a3a*7"
+}

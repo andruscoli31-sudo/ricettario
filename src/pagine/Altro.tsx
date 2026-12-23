@@ -11,6 +11,7 @@ const VOCI = [
   ['#/mie', 'Le mie ricette', 'Scrivi le tue o modifica quelle del catalogo'],
   ['#/ingredienti', 'Ingredienti', 'Dalla A alla Z o per categoria'],
   ['#/cucine', 'Cucine del mondo', 'Per continente e Paese'],
+  ['#/confronto', 'Valori nutrizionali a confronto', 'Due ricette o due ingredienti'],
   ['#/offline', 'Uso senza rete', 'Installa l’app e scarica le ricette'],
   ['#/backup', 'Copia dei dati', 'Salva o ripristina tutto'],
   ['#/importa', 'Apri un file ricevuto', 'Ricetta, lista della spesa o copia'],

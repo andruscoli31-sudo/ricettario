@@ -74,7 +74,12 @@ test('cerca con un refuso e combina i filtri', async ({ page }) => {
   await expect(titolo(page)).toHaveText('India')
   await page.getByText('Altri filtri').click()
   await page.getByLabel('Tempo totale').selectOption({ label: 'fino a 20 minuti' })
-  await expect(page.locator('.manifesto')).toHaveCount(2)
+  const attese = await page.evaluate(async () => {
+    const { ricette } = await (await fetch('dati/indice.json')).json() as { ricette: { cucine: string[]; tempi: { totale: number } }[] }
+    return ricette.filter((r) => r.cucine.includes('india') && r.tempi.totale <= 20).length
+  })
+  expect(attese).toBeGreaterThan(0)
+  await expect(page.locator('.manifesto')).toHaveCount(attese)
   await senzaScorrimentoLaterale(page)
 })
 

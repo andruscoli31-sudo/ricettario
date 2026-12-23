@@ -1,0 +1,251 @@
+{
+  "id": "svensk-artsoppa",
+  "nome": "Zuppa svedese di piselli",
+  "nomeOriginale": {
+    "lingua": "sv",
+    "testo": "Ärtsoppa"
+  },
+  "nomiAlternativi": [
+    "Ärtsoppa"
+  ],
+  "descrizione": "Piselli spezzati, pancetta e senape: in Svezia si mangia di giovedì.",
+  "portate": [
+    "primo",
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 6,
+  "tempi": {
+    "preparazione": 3,
+    "cottura": 74,
+    "attesa": 0,
+    "totale": 77
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "stufatura",
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Svezia"
+    }
+  ],
+  "cucine": [
+    "scandinavia"
+  ],
+  "notaOrigine": "In Svezia si usano piselli gialli interi. Con quelli spezzati la cottura è più corta.",
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "piselli",
+          "forma": "piselli-spezzati-secchi",
+          "testoOriginale": "450 g di piselli secchi spezzati",
+          "quantita": 450,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 450,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pancetta",
+          "forma": "pancetta-tesa",
+          "testoOriginale": "200 g di pancetta tesa, a cubetti",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "a cubetti",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "200 g di cipolla, sbucciata, tritata",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "tritata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "carote",
+          "forma": "carote-crude",
+          "testoOriginale": "150 g di carote, a dadini",
+          "quantita": 150,
+          "unita": "g",
+          "preparazione": "a dadini",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "timo",
+          "forma": "timo-secco",
+          "testoOriginale": "1½ cucchiaini di timo secco",
+          "quantita": 1.5,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "1,8 l di acqua",
+          "quantita": 1.8,
+          "unita": "l",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 1800,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "6 g di sale fino",
+          "quantita": 6,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 6,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "senape",
+          "forma": "senape-di-digione",
+          "testoOriginale": "6 cucchiaini di senape di Digione",
+          "quantita": 6,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "rosola-la-pancetta",
+      "titolo": "Rosola la pancetta",
+      "fase": "cottura",
+      "testo": "Cuoci {{pancetta}} di pancetta senza altri grassi.",
+      "ingredienti": [
+        "pancetta"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Pentola capiente"
+      ],
+      "risultato": "È dorata e ha rilasciato il grasso."
+    },
+    {
+      "id": "fai-la-base",
+      "titolo": "Fai la base",
+      "fase": "cottura",
+      "testo": "Aggiungi {{cipolla}} di cipolla e {{carote}} di carote.",
+      "ingredienti": [
+        "cipolla",
+        "carote"
+      ],
+      "durata": {
+        "minuti": 6,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "La cipolla è morbida."
+    },
+    {
+      "id": "cuoci-i-piselli",
+      "titolo": "Cuoci i piselli",
+      "fase": "cottura",
+      "testo": "Unisci {{piselli}} di piselli sciacquati, {{timo}} di timo e {{acqua}} di acqua. Copri a metà e mescola ogni tanto.",
+      "ingredienti": [
+        "piselli",
+        "timo",
+        "acqua"
+      ],
+      "durata": {
+        "minuti": 60,
+        "attesa": false
+      },
+      "tecnica": "stufatura",
+      "attrezzatura": [],
+      "risultato": "I piselli si sono sfatti."
+    },
+    {
+      "id": "regola-e-servi",
+      "titolo": "Regola e servi",
+      "fase": "assemblaggio",
+      "testo": "Aggiungi {{sale}} di sale e servi con {{senape}} di senape a parte.",
+      "ingredienti": [
+        "sale",
+        "senape"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "È densa e cremosa."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Raddoppiando mescola più spesso: i piselli si attaccano al fondo.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero entro 2 ore, consuma entro 3 giorni e riscalda finché bolle."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "ciotola:#24506e:#e3bf4a|salsa#e0bb48|cubi#c9604a/#e8a890*12@.8|cubi#f0912c*8@.5|foglie#4c7a35*5"
+}

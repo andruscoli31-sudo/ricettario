@@ -1,0 +1,347 @@
+{
+  "id": "maafe",
+  "nome": "Stufato di arachidi",
+  "nomeOriginale": {
+    "lingua": "wo",
+    "testo": "Mafé"
+  },
+  "nomiAlternativi": [
+    "Mafé",
+    "Zuppa di arachidi"
+  ],
+  "descrizione": "Pollo e verdure in una salsa densa di arachidi e pomodoro.",
+  "portate": [
+    "secondo",
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 6,
+  "tempi": {
+    "preparazione": 0,
+    "cottura": 63,
+    "attesa": 0,
+    "totale": 63
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "stufatura",
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Africa",
+      "paese": "Senegal"
+    },
+    {
+      "continente": "Africa",
+      "paese": "Mali"
+    }
+  ],
+  "cucine": [
+    "africa-occidentale"
+  ],
+  "notaOrigine": "Il piatto nasce tra i popoli mandinka del Mali ed è diffuso in tutta la regione.",
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "cosce",
+          "forma": "cosce-di-pollo-disossate",
+          "testoOriginale": "700 g di sovracosce di pollo disossate, senza pelle, crude, a pezzi",
+          "quantita": 700,
+          "unita": "g",
+          "preparazione": "a pezzi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 700,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-di-arachidi",
+          "testoOriginale": "30 ml di olio di arachidi",
+          "quantita": 30,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "200 g di cipolla, sbucciata, tritata",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "tritata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "4 spicchi di aglio, tritati",
+          "quantita": 4,
+          "unita": "spicchio",
+          "preparazione": "tritati",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "zenzero",
+          "forma": "zenzero-fresco",
+          "testoOriginale": "15 g di zenzero fresco, grattugiato",
+          "quantita": 15,
+          "unita": "g",
+          "preparazione": "grattugiato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "concentrato",
+          "forma": "concentrato-di-pomodoro",
+          "testoOriginale": "50 g di concentrato di pomodoro",
+          "quantita": 50,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 50,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pomodori",
+          "forma": "pomodori-pelati",
+          "testoOriginale": "300 g di pomodori pelati in scatola, schiacciati",
+          "quantita": 300,
+          "unita": "g",
+          "preparazione": "schiacciati",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 300,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "burro",
+          "forma": "burro-di-arachidi",
+          "testoOriginale": "180 g di burro di arachidi",
+          "quantita": 180,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 180,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "brodo",
+          "forma": "brodo-di-pollo",
+          "testoOriginale": "800 ml di brodo di pollo",
+          "quantita": 800,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 800,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "carote",
+          "forma": "carote-crude",
+          "testoOriginale": "250 g di carote, a pezzi",
+          "quantita": 250,
+          "unita": "g",
+          "preparazione": "a pezzi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "batata",
+          "forma": "batata-cruda",
+          "testoOriginale": "350 g di patata dolce, sbucciata, a cubi",
+          "quantita": 350,
+          "unita": "g",
+          "preparazione": "a cubi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 350,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "peperoncino",
+          "forma": "peperoncino-fresco",
+          "testoOriginale": "1 peperoncino, intero",
+          "quantita": 1,
+          "unita": "pezzo",
+          "preparazione": "intero",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "8 g di sale fino",
+          "quantita": 8,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 8,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "rosola-il-pollo",
+      "titolo": "Rosola il pollo",
+      "fase": "cottura",
+      "testo": "Scalda {{olio}} di olio e rosola {{cosce}} di pollo, poi mettilo da parte.",
+      "ingredienti": [
+        "olio",
+        "cosce"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Pentola capiente"
+      ],
+      "risultato": "È dorato fuori."
+    },
+    {
+      "id": "fai-la-base",
+      "titolo": "Fai la base",
+      "fase": "cottura",
+      "testo": "Nella stessa pentola cuoci {{cipolla}} di cipolla, {{aglio}} di aglio e {{zenzero}} di zenzero. Aggiungi {{concentrato}} di concentrato.",
+      "ingredienti": [
+        "cipolla",
+        "aglio",
+        "zenzero",
+        "concentrato"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il concentrato è scuro."
+    },
+    {
+      "id": "aggiungi-le-arachidi",
+      "titolo": "Aggiungi le arachidi",
+      "fase": "cottura",
+      "testo": "Unisci {{pomodori}} di pelati e {{brodo}} di brodo. Sciogli dentro {{burro}} di burro di arachidi.",
+      "ingredienti": [
+        "pomodori",
+        "brodo",
+        "burro"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "La salsa è liscia."
+    },
+    {
+      "id": "cuoci-piano",
+      "titolo": "Cuoci piano",
+      "fase": "cottura",
+      "testo": "Rimetti il pollo con {{carote}} di carote, {{batata}} di patata dolce, {{peperoncino}} e {{sale}} di sale. Copri a metà e mescola spesso.",
+      "ingredienti": [
+        "carote",
+        "batata",
+        "peperoncino",
+        "sale",
+        "cosce"
+      ],
+      "durata": {
+        "minuti": 40,
+        "attesa": false
+      },
+      "tecnica": "stufatura",
+      "temperatura": {
+        "gradi": 75,
+        "dove": "cuore"
+      },
+      "attrezzatura": [],
+      "risultato": "L’olio affiora e le verdure sono tenere."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Raddoppiando mescola più spesso: le arachidi si attaccano al fondo.",
+  "note": [],
+  "sicurezza": [
+    "Cuoci il pollo finché il centro raggiunge almeno 75 °C.",
+    "Le arachidi sono un allergene comune: avvisa chi è a tavola."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "ciotola:#5a3a1e:#b8672c|salsa#b86a30|pezzi#d9a05c/#b5753a*8@1.6|cubi#f0912c*12|dischi#f08a24*6|foglie#3c8a3a*7"
+}

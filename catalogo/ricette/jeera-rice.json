@@ -1,0 +1,228 @@
+{
+  "id": "jeera-rice",
+  "nome": "Riso al cumino",
+  "nomeOriginale": {
+    "lingua": "hi",
+    "testo": "जीरा चावल",
+    "traslitterazione": "jīrā cāval"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Riso basmati profumato, da accompagnare a dal e curry.",
+  "portate": [
+    "contorno"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 0,
+    "cottura": 15,
+    "attesa": 28,
+    "totale": 43
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "bollitura",
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "India"
+    }
+  ],
+  "cucine": [
+    "india"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "riso",
+          "forma": "riso-basmati",
+          "testoOriginale": "300 g di riso basmati, crudo",
+          "quantita": 300,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 300,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "ghi",
+          "forma": "ghi",
+          "testoOriginale": "25 g di ghi",
+          "quantita": 25,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 25,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cumino",
+          "forma": "cumino-semi",
+          "testoOriginale": "2 cucchiaini di semi di cumino",
+          "quantita": 2,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "520 ml di acqua",
+          "quantita": 520,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 520,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "5 g di sale fino",
+          "quantita": 5,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 5,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "coriandolo",
+          "forma": "coriandolo-fresco",
+          "testoOriginale": "5 g di coriandolo fresco",
+          "quantita": 5,
+          "unita": "g",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 5,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "lava-e-ammolla",
+      "titolo": "Lava e ammolla",
+      "fase": "preparazione",
+      "testo": "Sciacqua {{riso}} di riso finché l’acqua è chiara. Lascialo in acqua fredda, poi scola.",
+      "ingredienti": [
+        "riso"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": true
+      },
+      "attrezzatura": [
+        "Colino"
+      ],
+      "risultato": "I chicchi sono bianchi e opachi."
+    },
+    {
+      "id": "tosta-il-cumino",
+      "titolo": "Tosta il cumino",
+      "fase": "cottura",
+      "testo": "Scalda {{ghi}} di ghi e tosta {{cumino}} di cumino. Unisci il riso e mescola piano.",
+      "ingredienti": [
+        "ghi",
+        "cumino",
+        "riso"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Pentola con coperchio"
+      ],
+      "risultato": "Il cumino è scuro e profumato."
+    },
+    {
+      "id": "cuoci",
+      "titolo": "Cuoci",
+      "fase": "cottura",
+      "testo": "Versa {{acqua}} di acqua e {{sale}} di sale. Al bollore copri e abbassa al minimo.",
+      "ingredienti": [
+        "acqua",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 12,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "L’acqua è tutta assorbita."
+    },
+    {
+      "id": "fai-riposare",
+      "titolo": "Fai riposare",
+      "fase": "assemblaggio",
+      "testo": "Spegni e lascia coperto, poi sgrana con una forchetta e aggiungi {{coriandolo}} di coriandolo.",
+      "ingredienti": [
+        "coriandolo"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "I chicchi sono separati."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Raddoppiando il riso, riduci un poco l’acqua: ne evapora meno.",
+  "note": [],
+  "sicurezza": [
+    "Metti il riso avanzato in frigorifero entro un’ora e consumalo entro un giorno."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/jeera-rice.webp",
+    "larghezza": 1200,
+    "altezza": 798,
+    "alt": "Foto del piatto: Riso al cumino",
+    "autore": "Biswarup Ganguly",
+    "licenza": "CC BY 3.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Jeera_Rice_-_Odia_Hindu_Wedding_Ceremony_-_Kamakhyanagar_-_Dhenkanal_2018-01-24_8467.JPG",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "ciotola:#b5762f:#fffaf0|riso#fffdf6/#f1e6cc*150|punti#6b4a22*26|foglie#3c8a3a*7"
+}

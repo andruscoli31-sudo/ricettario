@@ -283,6 +283,8 @@ export type VoceIndice = Pick<Ricetta,
   paesi: string[]
   /** Ingredienti diversi, acqua esclusa. */
   numeroIngredienti: number
+  /** Per porzione: kcal, proteine, carboidrati, grassi, fibre. Assente se i valori sono incompleti: così non entrano nei filtri. */
+  valori?: [number, number, number, number, number]
   /** Forme usate, senza l'acqua. */
   forme: string[]
   /** Forme che compaiono solo come facoltative. */

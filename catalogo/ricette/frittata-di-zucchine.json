@@ -1,0 +1,234 @@
+{
+  "id": "frittata-di-zucchine",
+  "nome": "Frittata di zucchine",
+  "nomeOriginale": null,
+  "nomiAlternativi": [],
+  "descrizione": "Uova e zucchine rosolate, buona calda o a temperatura ambiente.",
+  "portate": [
+    "secondo"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 11,
+    "cottura": 22,
+    "attesa": 0,
+    "totale": 33
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Italia"
+    }
+  ],
+  "cucine": [
+    "italia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "6 uova",
+          "quantita": 6,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "zucchine",
+          "forma": "zucchine-crude",
+          "testoOriginale": "400 g di zucchine, a rondelle sottili",
+          "quantita": 400,
+          "unita": "g",
+          "preparazione": "a rondelle sottili",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "80 g di cipolla, sbucciata, affettata",
+          "quantita": 80,
+          "unita": "g",
+          "preparazione": "affettata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 80,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "parmigiano",
+          "forma": "parmigiano-grattugiato",
+          "testoOriginale": "40 g di Parmigiano Reggiano, grattugiato",
+          "quantita": 40,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "30 ml di olio extravergine di oliva",
+          "quantita": 30,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "menta",
+          "forma": "menta-fresca",
+          "testoOriginale": "5 g di menta fresca",
+          "quantita": 5,
+          "unita": "g",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 5,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "3 g di sale fino",
+          "quantita": 3,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 3,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "prepara-le-verdure",
+      "titolo": "Prepara le verdure",
+      "fase": "preparazione",
+      "testo": "Affetta {{zucchine}} di zucchine e {{cipolla}} di cipolla.",
+      "ingredienti": [
+        "zucchine",
+        "cipolla"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Rondelle di pochi millimetri."
+    },
+    {
+      "id": "rosola",
+      "titolo": "Rosola",
+      "fase": "cottura",
+      "testo": "Cuoci zucchine e cipolla in {{olio}} di olio con {{sale}} di sale.",
+      "ingredienti": [
+        "olio",
+        "sale",
+        "zucchine",
+        "cipolla"
+      ],
+      "durata": {
+        "minuti": 12,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella antiaderente da 24 cm"
+      ],
+      "risultato": "Le zucchine sono dorate e asciutte."
+    },
+    {
+      "id": "sbatti-le-uova",
+      "titolo": "Sbatti le uova",
+      "fase": "preparazione",
+      "testo": "Sbatti {{uova}} con {{parmigiano}} di parmigiano e {{menta}} di menta.",
+      "ingredienti": [
+        "uova",
+        "parmigiano",
+        "menta"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il composto è uniforme."
+    },
+    {
+      "id": "cuoci-la-frittata",
+      "titolo": "Cuoci la frittata",
+      "fase": "cottura",
+      "testo": "Versa le uova sulle zucchine e cuoci coperto a fuoco basso. Gira con un piatto e cuoci l’altro lato.",
+      "ingredienti": [
+        "uova"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 71,
+        "dove": "cuore"
+      },
+      "attrezzatura": [],
+      "risultato": "Il centro è rappreso."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Con 6 uova usa una padella da 24 cm; per il doppio usane due.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma entro 2 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "piatto:#d6e2e8:#ffffff|cerchio#f2c546/#dba52e@.8|dischi#9cc45a/#dcebb2*14@.8|foglie#3c8a3a*6"
+}

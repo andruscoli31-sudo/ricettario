@@ -1,0 +1,270 @@
+{
+  "id": "banana-bread",
+  "nome": "Pane dolce alla banana",
+  "nomeOriginale": {
+    "lingua": "en",
+    "testo": "Banana bread"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Il modo migliore per usare le banane troppo mature.",
+  "portate": [
+    "dolce"
+  ],
+  "sottocategorie": [],
+  "porzioni": 10,
+  "tempi": {
+    "preparazione": 13,
+    "cottura": 55,
+    "attesa": 30,
+    "totale": 98
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "forno"
+  ],
+  "origini": [
+    {
+      "continente": "America",
+      "paese": "Stati Uniti"
+    }
+  ],
+  "cucine": [
+    "stati-uniti"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "banane",
+          "forma": "banane-mature",
+          "testoOriginale": "3 banane, schiacciate",
+          "quantita": 3,
+          "unita": "pezzo",
+          "preparazione": "schiacciate",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "farina",
+          "forma": "farina-00",
+          "testoOriginale": "220 g di farina di frumento tipo 00",
+          "quantita": 220,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 220,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "zucchero",
+          "forma": "zucchero-di-canna",
+          "testoOriginale": "120 g di zucchero di canna",
+          "quantita": 120,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 120,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "burro",
+          "forma": "burro-dolce",
+          "testoOriginale": "80 g di burro, fuso",
+          "quantita": 80,
+          "unita": "g",
+          "preparazione": "fuso",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 80,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "2 uova",
+          "quantita": 2,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "bicarbonato",
+          "forma": "bicarbonato-di-sodio",
+          "testoOriginale": "1 cucchiaino di bicarbonato di sodio",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Pesalo con precisione: in eccesso lascia un retrogusto."
+        },
+        {
+          "id": "cannella",
+          "forma": "cannella-macinata",
+          "testoOriginale": "1 cucchiaino di cannella in polvere",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "2 g di sale fino",
+          "quantita": 2,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 2,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "noci",
+          "forma": "noci",
+          "testoOriginale": "80 g di gherigli di noce, a pezzi",
+          "quantita": 80,
+          "unita": "g",
+          "preparazione": "a pezzi",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 80,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "mescola-gli-ingredienti",
+      "titolo": "Mescola gli ingredienti umidi",
+      "fase": "preparazione",
+      "testo": "Accendi il forno. Schiaccia {{banane}} e unisci {{burro}} di burro, {{zucchero}} di zucchero e {{uova}}.",
+      "ingredienti": [
+        "banane",
+        "burro",
+        "zucchero",
+        "uova"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Ciotola"
+      ],
+      "risultato": "Resta qualche pezzetto di banana."
+    },
+    {
+      "id": "aggiungi-gli-asciutti",
+      "titolo": "Aggiungi gli asciutti",
+      "fase": "preparazione",
+      "testo": "Unisci {{farina}} di farina, {{bicarbonato}} di bicarbonato, {{cannella}} di cannella, {{sale}} di sale e {{noci}} di noci. Mescola poco.",
+      "ingredienti": [
+        "farina",
+        "bicarbonato",
+        "cannella",
+        "sale",
+        "noci"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Non si vede più farina asciutta."
+    },
+    {
+      "id": "cuoci",
+      "titolo": "Cuoci",
+      "fase": "cottura",
+      "testo": "Versa in uno stampo da plumcake e inforna.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 55,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 175,
+        "dove": "forno"
+      },
+      "tecnica": "forno",
+      "attrezzatura": [
+        "Stampo da plumcake da 1 litro"
+      ],
+      "risultato": "Uno stecchino infilato al centro esce asciutto."
+    },
+    {
+      "id": "fai-raffreddare",
+      "titolo": "Fai raffreddare",
+      "fase": "assemblaggio",
+      "testo": "Lascialo dieci minuti nello stampo, poi su una griglia.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 30,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "Si taglia senza sbriciolarsi."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Per il doppio usa due stampi: uno più grande resta crudo al centro.",
+  "note": [],
+  "sicurezza": [
+    "Conserva coperto e consuma entro 3 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/banana-bread.webp",
+    "larghezza": 1200,
+    "altezza": 800,
+    "alt": "Foto del piatto: Pane dolce alla banana",
+    "autore": "Tina",
+    "licenza": "CC BY 2.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Banana_bread_partially_covered,_January_2010.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "tagliere:#8a5a34:#b07a4a|rotolo#a8662c/#e2b26a|punti#5a3214*40|dischi#f7e3a0*5@.9"
+}

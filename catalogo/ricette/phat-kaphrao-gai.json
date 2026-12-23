@@ -1,0 +1,300 @@
+{
+  "id": "phat-kaphrao-gai",
+  "nome": "Pollo al basilico thai",
+  "nomeOriginale": {
+    "lingua": "th",
+    "testo": "ผัดกะเพราไก่",
+    "traslitterazione": "phàt kà-phrao kài"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Pollo tritato, peperoncino e basilico, pronto in pochi minuti.",
+  "portate": [
+    "secondo"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 11,
+    "cottura": 10,
+    "attesa": 0,
+    "totale": 21
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "saltatura"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Thailandia"
+    }
+  ],
+  "cucine": [
+    "thailandia"
+  ],
+  "notaOrigine": "In Thailandia si usa il basilico sacro. Il basilico thai è più facile da trovare e ha un gusto diverso.",
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "petto",
+          "forma": "petto-di-pollo",
+          "testoOriginale": "500 g di petto di pollo, crudo, tritato al coltello",
+          "quantita": 500,
+          "unita": "g",
+          "preparazione": "tritato al coltello",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 500,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-di-girasole",
+          "testoOriginale": "30 ml di olio di girasole",
+          "quantita": 30,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "5 spicchi di aglio, pestati",
+          "quantita": 5,
+          "unita": "spicchio",
+          "preparazione": "pestati",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "peperoncino",
+          "forma": "peperoncino-fresco",
+          "testoOriginale": "2 peperoncini, pestati",
+          "quantita": 2,
+          "unita": "pezzo",
+          "preparazione": "pestati",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "fagiolini",
+          "forma": "fagiolini-crudi",
+          "testoOriginale": "120 g di fagiolini, a pezzetti",
+          "quantita": 120,
+          "unita": "g",
+          "preparazione": "a pezzetti",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 120,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "salsa",
+          "forma": "salsa-di-ostriche",
+          "testoOriginale": "2 cucchiai di salsa di ostriche",
+          "quantita": 2,
+          "unita": "cucchiaio",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "pesce",
+          "forma": "salsa-di-pesce",
+          "testoOriginale": "15 ml di salsa di pesce",
+          "quantita": 15,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "soia",
+          "forma": "salsa-di-soia-chiara",
+          "testoOriginale": "15 ml di salsa di soia chiara",
+          "quantita": 15,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "zucchero",
+          "forma": "zucchero-di-canna",
+          "testoOriginale": "8 g di zucchero di canna",
+          "quantita": 8,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 8,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "basilico",
+          "forma": "basilico-thai",
+          "testoOriginale": "30 g di basilico thai",
+          "quantita": 30,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "trita-il-pollo",
+      "titolo": "Trita il pollo",
+      "fase": "preparazione",
+      "testo": "Trita {{petto}} di petto di pollo.",
+      "ingredienti": [
+        "petto"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Coltello",
+        "Tagliere"
+      ],
+      "risultato": "Pezzetti di pochi millimetri."
+    },
+    {
+      "id": "fai-profumare",
+      "titolo": "Fai profumare",
+      "fase": "cottura",
+      "testo": "Scalda {{olio}} di olio con {{aglio}} di aglio e {{peperoncino}}.",
+      "ingredienti": [
+        "olio",
+        "aglio",
+        "peperoncino"
+      ],
+      "durata": {
+        "minuti": 1,
+        "attesa": false
+      },
+      "tecnica": "saltatura",
+      "attrezzatura": [
+        "Wok o padella larga"
+      ],
+      "risultato": "L’aglio è appena dorato."
+    },
+    {
+      "id": "salta-il-pollo",
+      "titolo": "Salta il pollo",
+      "fase": "cottura",
+      "testo": "Aggiungi il pollo e {{fagiolini}} di fagiolini, a fuoco alto.",
+      "ingredienti": [
+        "fagiolini",
+        "petto"
+      ],
+      "durata": {
+        "minuti": 7,
+        "attesa": false
+      },
+      "tecnica": "saltatura",
+      "temperatura": {
+        "gradi": 75,
+        "dove": "cuore"
+      },
+      "attrezzatura": [],
+      "risultato": "Il pollo è tutto bianco e i fagiolini sono teneri."
+    },
+    {
+      "id": "condisci",
+      "titolo": "Condisci",
+      "fase": "cottura",
+      "testo": "Unisci {{salsa}} di salsa di ostriche, {{pesce}} di salsa di pesce, {{soia}} di salsa di soia e {{zucchero}} di zucchero.",
+      "ingredienti": [
+        "salsa",
+        "pesce",
+        "soia",
+        "zucchero"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il sugo è lucido e quasi asciutto."
+    },
+    {
+      "id": "aggiungi-il-basilico",
+      "titolo": "Aggiungi il basilico",
+      "fase": "assemblaggio",
+      "testo": "Spegni e mescola con {{basilico}} di basilico.",
+      "ingredienti": [
+        "basilico"
+      ],
+      "durata": {
+        "minuti": 1,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Le foglie sono appena appassite."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Per il doppio cuoci in due volte: il wok pieno fa acqua.",
+  "note": [],
+  "sicurezza": [
+    "Cuoci il pollo finché il centro raggiunge almeno 75 °C.",
+    "Pulisci bene coltello e tagliere dopo il pollo crudo."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "piatto:#c9d5cc:#ffffff|salsa#a8662f@.75|pezzi#d9a66a/#b87a3c*20|cubi#5aa03c*9@.6|punti#d8281c*16|foglie#2f6b35*14@1.2"
+}

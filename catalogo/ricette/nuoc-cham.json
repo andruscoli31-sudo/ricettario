@@ -1,0 +1,196 @@
+{
+  "id": "nuoc-cham",
+  "nome": "Salsa vietnamita agrodolce",
+  "nomeOriginale": {
+    "lingua": "vi",
+    "testo": "Nước chấm"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Lime, zucchero e salsa di pesce: per involtini, insalate e carne alla griglia.",
+  "portate": [
+    "salsa_e_condimento"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 7,
+    "cottura": 0,
+    "attesa": 0,
+    "totale": 7
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "a_crudo"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Vietnam"
+    }
+  ],
+  "cucine": [
+    "vietnam"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "zucchero",
+          "forma": "zucchero-semolato",
+          "testoOriginale": "30 g di zucchero semolato",
+          "quantita": 30,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "90 ml di acqua, tiepida",
+          "quantita": 90,
+          "unita": "ml",
+          "preparazione": "tiepida",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 90,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "lime",
+          "forma": "lime-succo",
+          "testoOriginale": "45 ml di succo di lime",
+          "quantita": 45,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 45,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "salsa",
+          "forma": "salsa-di-pesce",
+          "testoOriginale": "40 ml di salsa di pesce",
+          "quantita": 40,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "1 spicchio di aglio, tritato",
+          "quantita": 1,
+          "unita": "spicchio",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "peperoncino",
+          "forma": "peperoncino-fresco",
+          "testoOriginale": "½ peperoncino, a rondelle",
+          "quantita": 0.5,
+          "unita": "pezzo",
+          "preparazione": "a rondelle",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "sciogli-lo-zucchero",
+      "titolo": "Sciogli lo zucchero",
+      "fase": "preparazione",
+      "testo": "Mescola {{zucchero}} di zucchero con {{acqua}} di acqua tiepida.",
+      "ingredienti": [
+        "zucchero",
+        "acqua"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Ciotola"
+      ],
+      "risultato": "Non si sentono più granelli."
+    },
+    {
+      "id": "completa",
+      "titolo": "Completa",
+      "fase": "preparazione",
+      "testo": "Aggiungi {{lime}} di succo di lime, {{salsa}} di salsa di pesce, {{aglio}} di aglio e {{peperoncino}}.",
+      "ingredienti": [
+        "lime",
+        "salsa",
+        "aglio",
+        "peperoncino"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "È dolce, acida e salata insieme."
+    }
+  ],
+  "resa": {
+    "grammi": 240,
+    "origine": "somma_ingredienti"
+  },
+  "notaPorzioni": "Quando aumenti le dosi, aggiungi lime e salsa di pesce poco alla volta e assaggia.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma entro 3 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/nuoc-cham.webp",
+    "larghezza": 938,
+    "altezza": 1200,
+    "alt": "Foto del piatto: Salsa vietnamita agrodolce",
+    "autore": "Phương Huy",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Ch%C3%A9n_n%C6%B0%E1%BB%9Bc_m%E1%BA%AFm_t%E1%BB%8Fi_%E1%BB%9Bt_nh%C3%A0_c%E1%BA%ADu_C%E1%BA%A3m,_T%E1%BA%BFt_n%C4%83m_2019_(8).jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "ciotola:#f1ece0:#e6a65a|salsa#e8b06a|dischi#e2382c*9@.45|punti#fff3cf*22|spicchi#b8d86a*2"
+}

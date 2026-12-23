@@ -1,0 +1,257 @@
+{
+  "id": "clafoutis-aux-cerises",
+  "nome": "Clafoutis alle ciliegie",
+  "nomeOriginale": {
+    "lingua": "fr",
+    "testo": "Clafoutis aux cerises"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Ciliegie cotte in una pastella dolce, a metà tra un budino e una torta.",
+  "portate": [
+    "dolce"
+  ],
+  "sottocategorie": [],
+  "porzioni": 6,
+  "tempi": {
+    "preparazione": 18,
+    "cottura": 40,
+    "attesa": 20,
+    "totale": 78
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "forno"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Francia",
+      "regione": "Limosino"
+    }
+  ],
+  "cucine": [
+    "francia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "ciliegie",
+          "forma": "ciliegie-fresche",
+          "testoOriginale": "500 g di ciliegie",
+          "quantita": 500,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 500,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "3 uova",
+          "quantita": 3,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "zucchero",
+          "forma": "zucchero-semolato",
+          "testoOriginale": "90 g di zucchero semolato",
+          "quantita": 90,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 90,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "farina",
+          "forma": "farina-00",
+          "testoOriginale": "90 g di farina di frumento tipo 00",
+          "quantita": 90,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 90,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "latte",
+          "forma": "latte-intero",
+          "testoOriginale": "300 ml di latte intero",
+          "quantita": 300,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 300,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "burro",
+          "forma": "burro-dolce",
+          "testoOriginale": "15 g di burro, per la teglia",
+          "quantita": 15,
+          "unita": "g",
+          "preparazione": "per la teglia",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "estratto",
+          "forma": "estratto-di-vaniglia",
+          "testoOriginale": "1 cucchiaino di estratto di vaniglia",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "1 g di sale fino",
+          "quantita": 1,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 1,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "prepara-teglia-e",
+      "titolo": "Prepara teglia e frutta",
+      "fase": "preparazione",
+      "testo": "Accendi il forno. Ungi la teglia con {{burro}} di burro e copri il fondo con {{ciliegie}} di ciliegie.",
+      "ingredienti": [
+        "burro",
+        "ciliegie"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Teglia da 24 cm"
+      ],
+      "risultato": "Le ciliegie fanno un solo strato."
+    },
+    {
+      "id": "fai-la-pastella",
+      "titolo": "Fai la pastella",
+      "fase": "preparazione",
+      "testo": "Sbatti {{uova}} con {{zucchero}} di zucchero. Unisci {{farina}} di farina e {{sale}} di sale, poi a filo {{latte}} di latte e {{estratto}} di vaniglia.",
+      "ingredienti": [
+        "uova",
+        "zucchero",
+        "farina",
+        "sale",
+        "latte",
+        "estratto"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "La pastella è liscia, senza grumi."
+    },
+    {
+      "id": "cuoci",
+      "titolo": "Cuoci",
+      "fase": "cottura",
+      "testo": "Versa la pastella sulle ciliegie e inforna.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 40,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 180,
+        "dove": "forno"
+      },
+      "tecnica": "forno",
+      "attrezzatura": [],
+      "risultato": "I bordi sono gonfi e dorati, il centro è rappreso."
+    },
+    {
+      "id": "fai-intiepidire",
+      "titolo": "Fai intiepidire",
+      "fase": "assemblaggio",
+      "testo": "Lascia raffreddare nella teglia: il centro si abbassa, è normale.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 20,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "Si taglia senza rompersi."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Per il doppio usa due teglie, non una più alta.",
+  "note": [
+    "Se lasci il nocciolo, dillo a chi mangia."
+  ],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma entro 2 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/clafoutis-aux-cerises.webp",
+    "larghezza": 818,
+    "altezza": 612,
+    "alt": "Foto del piatto: Clafoutis alle ciliegie",
+    "autore": "Larry & Teddy (nee Schlueter) Page",
+    "licenza": "CC BY 2.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Clafouti,_August_2008.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "teglia:#8c5a3a:#f3d489|salsa#f2cf80|palline#8a1a30/#b02a44*22@1.1|punti#fff*20"
+}

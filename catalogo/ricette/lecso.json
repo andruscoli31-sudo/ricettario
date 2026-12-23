@@ -1,0 +1,243 @@
+{
+  "id": "lecso",
+  "nome": "Peperoni stufati all’ungherese",
+  "nomeOriginale": {
+    "lingua": "hu",
+    "testo": "Lecsó"
+  },
+  "nomiAlternativi": [
+    "Lecsó"
+  ],
+  "descrizione": "Peperoni, pomodori e cipolla con molta paprica.",
+  "portate": [
+    "contorno",
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 10,
+    "cottura": 36,
+    "attesa": 0,
+    "totale": 46
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "stufatura"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Ungheria"
+    }
+  ],
+  "cucine": [
+    "ungheria"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "peperone",
+          "forma": "peperone-verde",
+          "testoOriginale": "600 g di peperone verde, a strisce",
+          "quantita": 600,
+          "unita": "g",
+          "preparazione": "a strisce",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 600,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pomodori",
+          "forma": "pomodori-freschi",
+          "testoOriginale": "400 g di pomodori maturi, a spicchi",
+          "quantita": 400,
+          "unita": "g",
+          "preparazione": "a spicchi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "200 g di cipolla, sbucciata, affettata",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "affettata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-di-girasole",
+          "testoOriginale": "40 ml di olio di girasole",
+          "quantita": 40,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "paprica",
+          "forma": "paprica-dolce",
+          "testoOriginale": "1 cucchiaio di paprica dolce",
+          "quantita": 1,
+          "unita": "cucchiaio",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "6 g di sale fino",
+          "quantita": 6,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 6,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "3 uova",
+          "quantita": 3,
+          "unita": "pezzo",
+          "ruolo": "facoltativo",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "taglia-le-verdure",
+      "titolo": "Taglia le verdure",
+      "fase": "preparazione",
+      "testo": "Prepara {{peperone}} di peperoni, {{pomodori}} di pomodori e {{cipolla}} di cipolla.",
+      "ingredienti": [
+        "peperone",
+        "pomodori",
+        "cipolla"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Strisce larghe un dito."
+    },
+    {
+      "id": "cuoci-la-cipolla",
+      "titolo": "Cuoci la cipolla",
+      "fase": "cottura",
+      "testo": "Cuoci la cipolla in {{olio}} di olio. Togli dal fuoco e unisci {{paprica}} di paprica.",
+      "ingredienti": [
+        "olio",
+        "paprica",
+        "cipolla"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Padella larga con coperchio"
+      ],
+      "risultato": "La cipolla è dorata, la paprica non è bruciata."
+    },
+    {
+      "id": "stufa",
+      "titolo": "Stufa",
+      "fase": "cottura",
+      "testo": "Aggiungi peperoni, pomodori e {{sale}} di sale. Copri a metà.",
+      "ingredienti": [
+        "sale",
+        "peperone",
+        "pomodori"
+      ],
+      "durata": {
+        "minuti": 25,
+        "attesa": false
+      },
+      "tecnica": "stufatura",
+      "attrezzatura": [],
+      "risultato": "I peperoni sono teneri e il sugo è denso."
+    },
+    {
+      "id": "aggiungi-le-uova",
+      "titolo": "Aggiungi le uova",
+      "fase": "cottura",
+      "testo": "Sbatti {{uova}}, versale e mescola.",
+      "ingredienti": [
+        "uova"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Le uova sono del tutto rapprese."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Raddoppiando usa una pentola larga e cuoci 10 minuti in più.",
+  "note": [],
+  "sicurezza": [],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/lecso.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Peperoni stufati all’ungherese",
+    "autore": "Top Budapest",
+    "licenza": "CC BY 2.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Hungarian_Lecs%C3%B3_(7837303170).jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "padella:#2f3437:#cf4a24|salsa#d25428|strisce#8cb840/#c8dc7a*18@1.4|spicchi#e2382c*7|anelli#f6dca0*8|scaglie#f7d060*8"
+}

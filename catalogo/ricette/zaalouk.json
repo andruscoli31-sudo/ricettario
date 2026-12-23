@@ -1,0 +1,289 @@
+{
+  "id": "zaalouk",
+  "nome": "Zaalouk",
+  "nomeOriginale": {
+    "lingua": "ar",
+    "testo": "زعلوك",
+    "traslitterazione": "zaʿlūk"
+  },
+  "nomiAlternativi": [
+    "Insalata cotta di melanzane e pomodori"
+  ],
+  "descrizione": "Melanzane e pomodori cotti insieme fino a diventare una crema speziata.",
+  "portate": [
+    "contorno",
+    "antipasto"
+  ],
+  "sottocategorie": [],
+  "porzioni": 6,
+  "tempi": {
+    "preparazione": 14,
+    "cottura": 35,
+    "attesa": 0,
+    "totale": 49
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "stufatura"
+  ],
+  "origini": [
+    {
+      "continente": "Africa",
+      "paese": "Marocco"
+    }
+  ],
+  "cucine": [
+    "maghreb"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "melanzane",
+          "forma": "melanzane-crude",
+          "testoOriginale": "800 g di melanzane, a cubetti",
+          "quantita": 800,
+          "unita": "g",
+          "preparazione": "a cubetti",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 800,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pomodori",
+          "forma": "pomodori-freschi",
+          "testoOriginale": "600 g di pomodori maturi, a cubetti",
+          "quantita": 600,
+          "unita": "g",
+          "preparazione": "a cubetti",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 600,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "60 ml di olio extravergine di oliva",
+          "quantita": 60,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "4 spicchi di aglio, tritati",
+          "quantita": 4,
+          "unita": "spicchio",
+          "preparazione": "tritati",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "paprica",
+          "forma": "paprica-dolce",
+          "testoOriginale": "2 cucchiaini di paprica dolce",
+          "quantita": 2,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "cumino",
+          "forma": "cumino-macinato",
+          "testoOriginale": "1½ cucchiaini di cumino macinato",
+          "quantita": 1.5,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "peperoncino",
+          "forma": "peperoncino-macinato",
+          "testoOriginale": "¼ cucchiaino di peperoncino macinato",
+          "quantita": 0.25,
+          "unita": "cucchiaino",
+          "ruolo": "facoltativo",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "7 g di sale fino",
+          "quantita": 7,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 7,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "limone",
+          "forma": "limone-succo",
+          "testoOriginale": "15 ml di succo di limone",
+          "quantita": 15,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "coriandolo",
+          "forma": "coriandolo-fresco",
+          "testoOriginale": "15 g di coriandolo fresco, tritato",
+          "quantita": 15,
+          "unita": "g",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "taglia-le-verdure",
+      "titolo": "Taglia le verdure",
+      "fase": "preparazione",
+      "testo": "Taglia {{melanzane}} di melanzane e {{pomodori}} di pomodori.",
+      "ingredienti": [
+        "melanzane",
+        "pomodori"
+      ],
+      "durata": {
+        "minuti": 12,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Cubetti di circa 1 cm."
+    },
+    {
+      "id": "cuoci-coperto",
+      "titolo": "Cuoci coperto",
+      "fase": "cottura",
+      "testo": "Metti in pentola le verdure con {{olio}} di olio, {{aglio}} di aglio, {{paprica}} di paprica, {{cumino}} di cumino, {{peperoncino}} di peperoncino e {{sale}} di sale. Copri.",
+      "ingredienti": [
+        "olio",
+        "aglio",
+        "paprica",
+        "cumino",
+        "peperoncino",
+        "sale",
+        "melanzane",
+        "pomodori"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": false
+      },
+      "tecnica": "stufatura",
+      "attrezzatura": [
+        "Pentola larga con coperchio"
+      ],
+      "risultato": "Le melanzane si schiacciano facilmente."
+    },
+    {
+      "id": "asciuga",
+      "titolo": "Asciuga",
+      "fase": "cottura",
+      "testo": "Togli il coperchio, schiaccia con una forchetta e mescola spesso.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 15,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "È densa e si stacca dal fondo."
+    },
+    {
+      "id": "completa",
+      "titolo": "Completa",
+      "fase": "assemblaggio",
+      "testo": "Aggiungi {{limone}} di succo di limone e {{coriandolo}} di coriandolo.",
+      "ingredienti": [
+        "limone",
+        "coriandolo"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "È lucida e profumata."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Raddoppiando usa una pentola larga: il liquido deve evaporare.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero entro 2 ore e consuma entro 3 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/zaalouk.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Zaalouk",
+    "autore": "Arnaud 25",
+    "licenza": "CC0",
+    "urlLicenza": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "link": "https://commons.wikimedia.org/wiki/File:Zaalouk_01.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "ciotola:#1f6f78:#b5482a|salsa#b84a28|pezzi#6b3a4a/#a86a50*14|cubi#d9402a*9@.7|foglie#3c8a3a*11"
+}

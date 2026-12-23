@@ -1,0 +1,337 @@
+{
+  "id": "fattoush",
+  "nome": "Fattoush",
+  "nomeOriginale": {
+    "lingua": "ar",
+    "testo": "فتوش",
+    "traslitterazione": "fattūš"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Insalata croccante con pane tostato e sommacco.",
+  "portate": [
+    "insalata"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 20,
+    "cottura": 10,
+    "attesa": 0,
+    "totale": 30
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "a_crudo",
+    "forno"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Libano",
+      "areaCulturale": "Levante"
+    }
+  ],
+  "cucine": [
+    "levante"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "pane",
+          "forma": "pane-pita",
+          "testoOriginale": "120 g di pane pita",
+          "quantita": 120,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 120,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "60 ml di olio extravergine di oliva",
+          "quantita": 60,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "lattuga",
+          "forma": "lattuga-cruda",
+          "testoOriginale": "200 g di lattuga, a strisce",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "a strisce",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cetrioli",
+          "forma": "cetrioli-crudi",
+          "testoOriginale": "250 g di cetrioli, a mezze rondelle",
+          "quantita": 250,
+          "unita": "g",
+          "preparazione": "a mezze rondelle",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pomodori",
+          "forma": "pomodori-freschi",
+          "testoOriginale": "350 g di pomodori maturi, a spicchi",
+          "quantita": 350,
+          "unita": "g",
+          "preparazione": "a spicchi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 350,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "ravanelli",
+          "forma": "ravanelli-crudi",
+          "testoOriginale": "100 g di ravanelli, a fettine",
+          "quantita": 100,
+          "unita": "g",
+          "preparazione": "a fettine",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipollotto",
+          "forma": "cipollotto-fresco",
+          "testoOriginale": "50 g di cipollotti, a rondelle",
+          "quantita": 50,
+          "unita": "g",
+          "preparazione": "a rondelle",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 50,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "menta",
+          "forma": "menta-fresca",
+          "testoOriginale": "10 g di menta fresca",
+          "quantita": 10,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "prezzemolo",
+          "forma": "prezzemolo-fresco",
+          "testoOriginale": "20 g di prezzemolo fresco",
+          "quantita": 20,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "limone",
+          "forma": "limone-succo",
+          "testoOriginale": "40 ml di succo di limone",
+          "quantita": 40,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sommacco",
+          "forma": "sommacco",
+          "testoOriginale": "6 g di sommacco",
+          "quantita": 6,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 6,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "5 g di sale fino",
+          "quantita": 5,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 5,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "tosta-il-pane",
+      "titolo": "Tosta il pane",
+      "fase": "cottura",
+      "testo": "Accendi il forno. Spezza {{pane}} di pita, ungila con {{olio|0.25}} di olio e inforna.",
+      "ingredienti": [
+        "pane",
+        "olio"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 190,
+        "dove": "forno"
+      },
+      "tecnica": "forno",
+      "attrezzatura": [
+        "Teglia"
+      ],
+      "risultato": "È dorata e croccante."
+    },
+    {
+      "id": "taglia-le-verdure",
+      "titolo": "Taglia le verdure",
+      "fase": "preparazione",
+      "testo": "Prepara {{lattuga}} di lattuga, {{cetrioli}} di cetrioli, {{pomodori}} di pomodori, {{ravanelli}} di ravanelli, {{cipollotto}} di cipollotto, {{menta}} di menta e {{prezzemolo}} di prezzemolo.",
+      "ingredienti": [
+        "lattuga",
+        "cetrioli",
+        "pomodori",
+        "ravanelli",
+        "cipollotto",
+        "menta",
+        "prezzemolo"
+      ],
+      "durata": {
+        "minuti": 15,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Le verdure sono asciutte."
+    },
+    {
+      "id": "fai-il-condimento",
+      "titolo": "Fai il condimento",
+      "fase": "preparazione",
+      "testo": "Mescola {{limone}} di succo di limone, {{olio|0.75}} di olio, {{sommacco}} di sommacco e {{sale}} di sale.",
+      "ingredienti": [
+        "limone",
+        "olio",
+        "sommacco",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il condimento è rosato."
+    },
+    {
+      "id": "condisci",
+      "titolo": "Condisci",
+      "fase": "assemblaggio",
+      "testo": "Unisci verdure e condimento, poi aggiungi il pane.",
+      "ingredienti": [
+        "pane",
+        "lattuga",
+        "cetrioli",
+        "pomodori"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il pane è ancora croccante."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Per tante persone tieni pane e condimento a parte fino all’ultimo.",
+  "note": [],
+  "sicurezza": [],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/fattoush.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Fattoush",
+    "autore": "Miansari66",
+    "licenza": "CC0",
+    "urlLicenza": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "link": "https://commons.wikimedia.org/wiki/File:Fattoush_1.JPG",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "ciotola:#c8b48c:#e9f0d6|foglie#6cb04a/#c7e59a*30@1.5|spicchi#e2382c*7|dischi#eaf5d6/#8cc152*9|dischi#fff/#d8345f*7@.7|triangoli#e0b060*9"
+}

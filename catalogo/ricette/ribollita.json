@@ -1,0 +1,379 @@
+{
+  "id": "ribollita",
+  "nome": "Ribollita",
+  "nomeOriginale": null,
+  "nomiAlternativi": [],
+  "descrizione": "Zuppa toscana di fagioli, cavolo nero e pane, ancora più buona il giorno dopo.",
+  "portate": [
+    "primo",
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 6,
+  "tempi": {
+    "preparazione": 25,
+    "cottura": 70,
+    "attesa": 20,
+    "totale": 115
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "stufatura",
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Italia",
+      "regione": "Toscana"
+    }
+  ],
+  "cucine": [
+    "italia"
+  ],
+  "notaOrigine": "Il nome viene dall’uso di ribollire la zuppa di pane avanzata.",
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "fagioli",
+          "forma": "fagioli-cannellini-in-scatola",
+          "testoOriginale": "480 g di fagioli cannellini in scatola, scolati",
+          "quantita": 480,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 480,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cavolo",
+          "forma": "cavolo-nero-crudo",
+          "testoOriginale": "300 g di cavolo nero, senza costa, a strisce",
+          "quantita": 300,
+          "unita": "g",
+          "preparazione": "senza costa, a strisce",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 300,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "verza",
+          "forma": "cavolo-cappuccio",
+          "testoOriginale": "200 g di cavolo cappuccio, a strisce",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "a strisce",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "patate",
+          "forma": "patate-crude",
+          "testoOriginale": "250 g di patate, sbucciate, a cubetti",
+          "quantita": 250,
+          "unita": "g",
+          "preparazione": "a cubetti",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "carote",
+          "forma": "carote-crude",
+          "testoOriginale": "150 g di carote, a dadini",
+          "quantita": 150,
+          "unita": "g",
+          "preparazione": "a dadini",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sedano",
+          "forma": "sedano-crudo",
+          "testoOriginale": "80 g di sedano, a dadini",
+          "quantita": 80,
+          "unita": "g",
+          "preparazione": "a dadini",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 80,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "150 g di cipolla, sbucciata, tritata",
+          "quantita": 150,
+          "unita": "g",
+          "preparazione": "tritata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pomodori",
+          "forma": "pomodori-pelati",
+          "testoOriginale": "200 g di pomodori pelati in scatola, schiacciati",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "schiacciati",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "60 ml di olio extravergine di oliva",
+          "quantita": 60,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "timo",
+          "forma": "timo-secco",
+          "testoOriginale": "1 cucchiaino di timo secco",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "1,5 l di acqua",
+          "quantita": 1.5,
+          "unita": "l",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 1500,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "10 g di sale fino",
+          "quantita": 10,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "pane",
+          "forma": "pane-casereccio",
+          "testoOriginale": "250 g di pane casereccio, raffermo, a fette",
+          "quantita": 250,
+          "unita": "g",
+          "preparazione": "raffermo, a fette",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "taglia-le-verdure",
+      "titolo": "Taglia le verdure",
+      "fase": "preparazione",
+      "testo": "Prepara {{cavolo}} di cavolo nero, {{verza}} di cavolo cappuccio, {{patate}} di patate, {{carote}} di carote, {{sedano}} di sedano e {{cipolla}} di cipolla.",
+      "ingredienti": [
+        "cavolo",
+        "verza",
+        "patate",
+        "carote",
+        "sedano",
+        "cipolla"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Le verdure sono pronte in ciotole separate."
+    },
+    {
+      "id": "fai-il-soffritto",
+      "titolo": "Fai il soffritto",
+      "fase": "cottura",
+      "testo": "Cuoci cipolla, carote e sedano in {{olio|0.7}} di olio.",
+      "ingredienti": [
+        "olio",
+        "cipolla",
+        "carote",
+        "sedano"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Pentola capiente"
+      ],
+      "risultato": "La cipolla è morbida e trasparente."
+    },
+    {
+      "id": "cuoci-la-zuppa",
+      "titolo": "Cuoci la zuppa",
+      "fase": "cottura",
+      "testo": "Unisci patate, i due cavoli, {{pomodori}} di pelati, {{timo}} di timo, {{acqua}} di acqua e {{sale}} di sale. Copri e fai sobbollire.",
+      "ingredienti": [
+        "pomodori",
+        "timo",
+        "acqua",
+        "sale",
+        "patate",
+        "cavolo",
+        "verza"
+      ],
+      "durata": {
+        "minuti": 50,
+        "attesa": false
+      },
+      "tecnica": "stufatura",
+      "attrezzatura": [],
+      "risultato": "Il cavolo nero è tenero."
+    },
+    {
+      "id": "aggiungi-i-fagioli",
+      "titolo": "Aggiungi i fagioli",
+      "fase": "cottura",
+      "testo": "Schiaccia metà dei {{fagioli}} di fagioli e uniscili tutti alla zuppa.",
+      "ingredienti": [
+        "fagioli"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il brodo è cremoso."
+    },
+    {
+      "id": "alterna-con-il",
+      "titolo": "Alterna con il pane",
+      "fase": "assemblaggio",
+      "testo": "In una pentola fai strati di {{pane}} di pane e di zuppa.",
+      "ingredienti": [
+        "pane"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il pane è tutto coperto."
+    },
+    {
+      "id": "fai-riposare",
+      "titolo": "Fai riposare",
+      "fase": "assemblaggio",
+      "testo": "Copri e lascia riposare. Completa con {{olio|0.3}} di olio.",
+      "ingredienti": [
+        "olio"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "Il pane ha assorbito il brodo."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Raddoppiando, servono pentola più larga e circa 15 minuti di cottura in più.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero entro 2 ore, consuma entro 3 giorni e riscalda finché bolle."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/ribollita.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Ribollita",
+    "autore": "Ithunn",
+    "licenza": "CC BY-SA 3.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Ribollita_toscana.JPG",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "ciotola:#a9683c:#b5803f|salsa#b98a48|foglie#2f5a34/#4c7a45*26@1.2|cubi#f0dca0*8|fagioli#fff1d2*14|cubi#f08a24*7@.6"
+}

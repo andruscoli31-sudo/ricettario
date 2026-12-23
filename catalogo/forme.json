@@ -6231,5 +6231,953 @@
       "idFonte": "171610",
       "corrispondenza": "esatta"
     }
+  },
+  {
+    "id": "pasta-cotta",
+    "base": "frumento",
+    "nome": "pasta cotta, scolata",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": [
+        "glutine"
+      ]
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "168928",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "couscous-cotto",
+    "base": "frumento",
+    "nome": "couscous cotto",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": [
+        "glutine"
+      ]
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "169700",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "bulgur-cotto",
+    "base": "frumento",
+    "nome": "bulgur cotto",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": [
+        "glutine"
+      ]
+    },
+    "equivalenze": [
+      {
+        "unita": "cucchiaio",
+        "grammi": 8.4,
+        "origine": "da_tabella",
+        "nota": "USDA SR Legacy: 1 tbsp = 8,4 g"
+      }
+    ],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "170287",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "pane-integrale",
+    "base": "frumento",
+    "nome": "pane integrale",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": false,
+      "contiene": [
+        "glutine"
+      ],
+      "nota": "Il pane confezionato può contenere latte, soia o altro: controlla l’etichetta."
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "172688",
+      "corrispondenza": "simile",
+      "nota": "Pane in cassetta integrale: il pane di forno può avere meno zuccheri e grassi."
+    }
+  },
+  {
+    "id": "lenticchie-lessate",
+    "base": "lenticchie",
+    "nome": "lenticchie lessate",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [
+      {
+        "unita": "cucchiaio",
+        "grammi": 12.3,
+        "origine": "da_tabella",
+        "nota": "USDA SR Legacy: 1 tbsp = 12,3 g"
+      }
+    ],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "172421",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "fagioli-neri-lessati",
+    "base": "fagioli",
+    "nome": "fagioli neri lessati",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "173735",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "fagioli-borlotti-lessati",
+    "base": "fagioli",
+    "nome": "fagioli borlotti lessati",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "173736",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "fagioli-bianchi-lessati",
+    "base": "fagioli",
+    "nome": "fagioli bianchi lessati",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [
+      {
+        "unita": "cucchiaio",
+        "grammi": 11.2,
+        "origine": "da_tabella",
+        "nota": "USDA SR Legacy: 1 tbsp = 11,2 g"
+      }
+    ],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "175203",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "patate-lessate",
+    "base": "patate",
+    "nome": "patate lessate, senza buccia",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "170440",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "broccoli-lessati",
+    "base": "broccolo",
+    "nome": "broccoli lessati",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "169967",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "carote-lessate",
+    "base": "carota",
+    "nome": "carote lessate",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [
+      {
+        "unita": "cucchiaio",
+        "grammi": 9.7,
+        "origine": "da_tabella",
+        "nota": "USDA SR Legacy: 1 tbsp = 9,7 g"
+      }
+    ],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "170394",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "spinaci-lessati",
+    "base": "spinaci",
+    "nome": "spinaci lessati, scolati",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "168463",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "uova-sode",
+    "base": "uova-di-gallina",
+    "nome": "uova sode",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": [
+        "uova"
+      ]
+    },
+    "equivalenze": [
+      {
+        "unita": "cucchiaio",
+        "grammi": 8.5,
+        "origine": "da_tabella",
+        "nota": "USDA SR Legacy: 1 tbsp = 8,5 g"
+      }
+    ],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "173424",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "quinoa-cotta",
+    "base": "quinoa",
+    "nome": "quinoa cotta",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "168917",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "riso-integrale-cotto",
+    "base": "riso",
+    "nome": "riso integrale cotto",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "169704",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "petto-di-pollo-grigliato",
+    "base": "pollo",
+    "nome": "petto di pollo alla griglia",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "171534",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "latte-scremato",
+    "base": "latte-vaccino",
+    "nome": "latte scremato",
+    "densita": {
+      "valore": 1.036,
+      "nota": "USDA SR Legacy: 1 cup (236,6 ml) = 245 g"
+    },
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": [
+        "latte"
+      ]
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "173432",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "mais-fresco",
+    "base": "mais",
+    "nome": "mais dolce, solo i chicchi",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "169998",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "piselli-freschi",
+    "base": "piselli",
+    "nome": "piselli freschi, sgusciati",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "170419",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "kiwi-fresco",
+    "base": "kiwi",
+    "nome": "kiwi, sbucciato",
+    "pezzo": {
+      "singolare": "kiwi",
+      "plurale": "kiwi"
+    },
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [
+      {
+        "unita": "pezzo",
+        "grammi": 69.0,
+        "origine": "da_tabella",
+        "nota": "USDA SR Legacy: 1 fruit (2\" dia) = 69 g"
+      }
+    ],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "168153",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "uva-fresca",
+    "base": "uva",
+    "nome": "uva",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "174683",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "lamponi-freschi",
+    "base": "lamponi",
+    "nome": "lamponi",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "167755",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "anguria-polpa",
+    "base": "anguria",
+    "nome": "anguria, solo polpa",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "167765",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "melone-polpa",
+    "base": "melone",
+    "nome": "melone, solo polpa",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "169092",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "prugne-fresche",
+    "base": "prugne",
+    "nome": "prugne",
+    "pezzo": {
+      "singolare": "prugna",
+      "plurale": "prugne"
+    },
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [
+      {
+        "unita": "pezzo",
+        "grammi": 66.0,
+        "origine": "da_tabella",
+        "nota": "USDA SR Legacy: 1 fruit (2-1/8\" dia) = 66 g"
+      }
+    ],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "169949",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "prugne-secche",
+    "base": "prugne",
+    "nome": "prugne secche, senza nocciolo",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "168162",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "mandarini-freschi",
+    "base": "mandarino",
+    "nome": "mandarini, sbucciati",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "169105",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "cavoletti-crudi",
+    "base": "cavoletti",
+    "nome": "cavoletti di Bruxelles",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "170383",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "radicchio-crudo",
+    "base": "radicchio",
+    "nome": "radicchio",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "168564",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "cime-di-rapa-crude",
+    "base": "cime-di-rapa",
+    "nome": "cime di rapa",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "170381",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "semi-di-girasole",
+    "base": "girasole-semi",
+    "nome": "semi di girasole",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "170562",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "semi-di-lino",
+    "base": "lino-semi",
+    "nome": "semi di lino",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [
+      {
+        "unita": "cucchiaino",
+        "grammi": 3.4,
+        "origine": "da_tabella",
+        "nota": "USDA SR Legacy: 1 tsp, whole = 3,4 g"
+      },
+      {
+        "unita": "cucchiaio",
+        "grammi": 10.3,
+        "origine": "da_tabella",
+        "nota": "USDA SR Legacy: 1 tbsp, whole = 10,3 g"
+      }
+    ],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "169414",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "semi-di-chia",
+    "base": "chia",
+    "nome": "semi di chia",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "170554",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "noci-pecan",
+    "base": "noce-pecan",
+    "nome": "noci pecan",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": [
+        "frutta_a_guscio"
+      ]
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "170182",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "petto-di-tacchino",
+    "base": "tacchino",
+    "nome": "petto di tacchino, crudo",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "171098",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "calamari-puliti",
+    "base": "calamari",
+    "nome": "calamari puliti, crudi",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": [
+        "molluschi"
+      ]
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "174223",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "sardine-sott-olio",
+    "base": "sardine",
+    "nome": "sardine sott’olio, sgocciolate",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": [
+        "pesce"
+      ]
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "175139",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "spigola-filetti",
+    "base": "spigola",
+    "nome": "filetti di spigola, crudi",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": [
+        "pesce"
+      ]
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "175142",
+      "corrispondenza": "simile",
+      "nota": "La voce USDA riunisce più specie di spigola."
+    }
+  },
+  {
+    "id": "provolone-stagionato",
+    "base": "provolone",
+    "nome": "provolone",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": [
+        "latte"
+      ]
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "170850",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "sciroppo-d-acero",
+    "base": "acero-sciroppo",
+    "nome": "sciroppo d’acero",
+    "densita": {
+      "valore": 1.331,
+      "nota": "USDA SR Legacy: 1 cup (236,6 ml) = 315 g"
+    },
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [
+      {
+        "unita": "cucchiaio",
+        "grammi": 20.0,
+        "origine": "da_tabella",
+        "nota": "USDA SR Legacy: 1 tbsp = 20 g"
+      }
+    ],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "169661",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "ketchup-pronto",
+    "base": "ketchup",
+    "nome": "ketchup",
+    "densita": {
+      "valore": 1.014,
+      "nota": "USDA SR Legacy: 1 cup (236,6 ml) = 240 g"
+    },
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": false,
+      "contiene": [],
+      "nota": "La composizione cambia secondo la marca: controlla l’etichetta."
+    },
+    "equivalenze": [
+      {
+        "unita": "cucchiaio",
+        "grammi": 17.0,
+        "origine": "da_tabella",
+        "nota": "USDA SR Legacy: 1 tbsp = 17 g"
+      }
+    ],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "168556",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "maionese-pronta",
+    "base": "maionese",
+    "nome": "maionese confezionata",
+    "densita": {
+      "valore": 0.93,
+      "nota": "USDA SR Legacy: 1 cup (236,6 ml) = 220 g"
+    },
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": false,
+      "contiene": [
+        "uova"
+      ],
+      "nota": "Può contenere senape o altro: controlla l’etichetta."
+    },
+    "equivalenze": [
+      {
+        "unita": "cucchiaio",
+        "grammi": 13.8,
+        "origine": "da_tabella",
+        "nota": "USDA SR Legacy: 1 tbsp = 13,8 g"
+      }
+    ],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "171009",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "pimento-macinato",
+    "base": "pimento",
+    "nome": "pimento macinato",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [
+      {
+        "unita": "cucchiaino",
+        "grammi": 1.9,
+        "origine": "da_tabella",
+        "nota": "USDA SR Legacy: 1 tsp = 1,9 g"
+      },
+      {
+        "unita": "cucchiaio",
+        "grammi": 6.0,
+        "origine": "da_tabella",
+        "nota": "USDA SR Legacy: 1 tbsp = 6 g"
+      }
+    ],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "171315",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "pane-di-segale",
+    "base": "segale",
+    "nome": "pane di segale",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": false,
+      "contiene": [
+        "glutine"
+      ],
+      "nota": "Il pane confezionato può contenere altri allergeni: controlla l’etichetta."
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "172684",
+      "corrispondenza": "simile",
+      "nota": "La voce USDA è un pane misto di segale e frumento."
+    }
+  },
+  {
+    "id": "kecap-manis",
+    "base": "soia-dolce",
+    "nome": "salsa di soia dolce, kecap manis",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": false,
+      "contiene": [
+        "soia",
+        "glutine"
+      ],
+      "nota": "Di solito contiene frumento: controlla l’etichetta."
+    },
+    "equivalenze": [],
+    "collegamento": null
+  },
+  {
+    "id": "mirtilli-rossi-secchi",
+    "base": "mirtillo-rosso",
+    "nome": "mirtilli rossi secchi, zuccherati",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "171723",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "rape-crude",
+    "base": "rapa",
+    "nome": "rape",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "170465",
+      "corrispondenza": "esatta"
+    }
   }
 ]
