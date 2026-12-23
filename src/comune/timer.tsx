@@ -1,5 +1,5 @@
 import { createContext, use, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import { archivio, type Timer } from '../dati/archivio.ts'
+import { leggiTimer, salvaTimer, type Timer } from '../dati/archivio.ts'
 
 type Contesto = {
   timer: Timer[]
@@ -33,11 +33,9 @@ function suona() {
 export const restante = (t: Timer, ora: number) => (t.fine === null ? t.restante : Math.max(0, t.fine - ora))
 
 export function FornitoreTimer({ children }: { children: ReactNode }) {
-  const [timer, setTimer] = useState<Timer[]>([])
+  const [timer, setTimer] = useState<Timer[]>(leggiTimer)
   const [ora, setOra] = useState(() => Date.now())
   const suonati = useRef(new Set<string>())
-
-  useEffect(() => { archivio.timer.toArray().then(setTimer, () => {}) }, [])
 
   const attivo = timer.some((t) => t.fine !== null && t.fine > ora)
   useEffect(() => {
@@ -56,19 +54,19 @@ export function FornitoreTimer({ children }: { children: ReactNode }) {
     }
   }, [timer, ora])
 
+  const aggiorna = useCallback((t: Timer[]) => { setTimer(t); salvaTimer(t) }, [])
   const salva = useCallback((t: Timer) => {
     setOra(Date.now())
-    setTimer((v) => [...v.filter((x) => x.id !== t.id), t])
-    archivio.timer.put(t).catch(() => {})
-  }, [])
+    aggiorna([...timer.filter((x) => x.id !== t.id), t])
+  }, [timer, aggiorna])
 
   const valore = useMemo<Contesto>(() => ({
     timer, ora,
     avvia: (t) => { preparaSuono(); salva({ ...t, fine: Date.now() + t.durata, restante: t.durata }) },
     pausa: (id) => { const t = timer.find((x) => x.id === id); if (t) salva({ ...t, restante: restante(t, Date.now()), fine: null }) },
     riprendi: (id) => { preparaSuono(); const t = timer.find((x) => x.id === id); if (t) salva({ ...t, fine: Date.now() + t.restante }) },
-    togli: (id) => { setTimer((v) => v.filter((x) => x.id !== id)); archivio.timer.delete(id).catch(() => {}) },
-  }), [timer, ora, salva])
+    togli: (id) => aggiorna(timer.filter((x) => x.id !== id)),
+  }), [timer, ora, salva, aggiorna])
 
   return <ContestoTimer value={valore}>{children}</ContestoTimer>
 }
