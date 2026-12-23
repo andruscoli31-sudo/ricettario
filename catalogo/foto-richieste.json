@@ -1,169 +1,85 @@
 {
   "cerca": {
-    "cacio-e-pepe": [
-      "Cacio e pepe"
-    ],
-    "pasta-al-pomodoro": [
-      "Pasta al pomodoro",
-      "Penne al pomodoro"
-    ],
     "ribollita": [
-      "Ribollita"
+      "Category:Ribollita"
     ],
     "caponata": [
-      "Caponata"
+      "Category:Caponata"
     ],
     "frittata-di-zucchine": [
-      "Frittata di zucchine",
-      "zucchini frittata"
-    ],
-    "polpette-al-sugo": [
-      "Polpette al sugo",
-      "meatballs tomato sauce"
-    ],
-    "bruschetta-al-pomodoro": [
-      "Bruschetta pomodoro",
-      "tomato bruschetta"
-    ],
-    "salade-nicoise": [
-      "Salade niçoise"
+      "Category:Frittata"
     ],
     "clafoutis-aux-cerises": [
-      "Clafoutis cerises",
-      "cherry clafoutis"
+      "Category:Clafoutis"
     ],
     "patatas-bravas": [
-      "Patatas bravas"
-    ],
-    "fasolada": [
-      "Fasolada",
-      "Fasolatha"
+      "Category:Patatas bravas"
     ],
     "spanakopita": [
-      "Spanakopita"
+      "Category:Spanakopita"
     ],
     "imam-bayildi": [
-      "Imam bayildi",
-      "İmambayıldı"
-    ],
-    "mutabbal": [
-      "Baba ghanoush",
-      "Mutabbal"
+      "Category:İmam bayıldı"
     ],
     "fattoush": [
-      "Fattoush"
+      "Category:Fattoush"
     ],
     "zaalouk": [
-      "Zaalouk"
+      "Category:Zaalouk"
     ],
     "harira": [
-      "Harira"
+      "Category:Harira"
     ],
     "aloo-gobi": [
-      "Aloo gobi"
-    ],
-    "masala-chai": [
-      "Masala chai"
+      "Category:Aloo gobi"
     ],
     "jeera-rice": [
-      "Jeera rice"
-    ],
-    "suan-rong-xilanhua": [
-      "broccoli garlic stir fry",
-      "蒜蓉西兰花"
+      "Category:Jeera rice"
     ],
     "horenso-no-goma-ae": [
-      "Gomaae spinach",
-      "ほうれん草 胡麻和え"
-    ],
-    "pajeon": [
-      "Pajeon"
+      "Category:Gomaae"
     ],
     "nuoc-cham": [
-      "Nước chấm",
-      "Nuoc cham"
+      "Category:Nước chấm"
     ],
     "phat-kaphrao-gai": [
-      "Phat kaphrao",
-      "ผัดกะเพรา"
+      "Category:Phat kaphrao"
     ],
     "sopa-de-frijoles-negros": [
-      "Black bean soup",
-      "Sopa de frijoles negros"
-    ],
-    "brigadeiro": [
-      "Brigadeiro"
-    ],
-    "maafe": [
-      "Maafe",
-      "Mafé"
-    ],
-    "gomen": [
-      "Gomen Ethiopian collard greens",
-      "Ethiopian gomen"
+      "Category:Black bean soup"
     ],
     "lecso": [
-      "Lecsó"
+      "Category:Lecsó"
     ],
     "leek-and-potato-soup": [
-      "Leek potato soup",
-      "potato leek soup"
+      "Category:Leek soups"
     ],
     "porridge": [
-      "Porridge oats blueberries",
-      "oatmeal porridge bowl"
-    ],
-    "shortbread": [
-      "Shortbread"
+      "Category:Porridge"
     ],
     "mac-and-cheese": [
-      "Macaroni and cheese baked",
-      "Macaroni and cheese"
+      "Category:Macaroni and cheese"
     ],
     "banana-bread": [
-      "Banana bread"
-    ],
-    "coleslaw": [
-      "Coleslaw"
-    ],
-    "svensk-artsoppa": [
-      "Ärtsoppa",
-      "Swedish pea soup"
-    ],
-    "pressgurka": [
-      "Pressgurka",
-      "cucumber salad"
-    ],
-    "chokladbollar": [
-      "Chokladboll",
-      "Chokladbollar"
+      "Category:Banana bread"
     ],
     "rice-and-peas": [
-      "Rice and peas Jamaican",
-      "Rice and peas"
-    ],
-    "maduros": [
-      "Plátanos maduros fritos",
-      "fried sweet plantains"
+      "Category:Rice and peas"
     ],
     "nasi-goreng": [
-      "Nasi goreng"
-    ],
-    "gado-gado": [
-      "Gado-gado"
+      "Category:Nasi goreng"
     ],
     "pisang-goreng": [
-      "Pisang goreng"
+      "Category:Pisang goreng"
     ],
     "kuku-sabzi": [
-      "Kuku sabzi"
+      "Category:Kuku (food)"
     ],
     "mirza-ghasemi": [
-      "Mirza ghasemi"
+      "Category:Mirza Ghassemi"
     ],
     "adas-polo": [
-      "Adas polo",
-      "عدس پلو"
+      "Category:Adas polo"
     ]
   },
   "scarica": {}
