@@ -1,0 +1,385 @@
+{
+  "id": "bibimbap",
+  "nome": "Bibimbap",
+  "nomeOriginale": {
+    "lingua": "ko",
+    "testo": "비빔밥",
+    "traslitterazione": "bibimbap"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Riso caldo coperto di verdure condite una per una, manzo e uovo. Si mescola tutto a tavola.",
+  "portate": [
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 2,
+  "tempi": {
+    "preparazione": 9,
+    "cottura": 46,
+    "attesa": 0,
+    "totale": 55
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "padella",
+    "bollitura"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Corea del Sud"
+    }
+  ],
+  "cucine": [
+    "corea"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "riso",
+          "forma": "riso-giapponese",
+          "testoOriginale": "180 g di riso giapponese a chicco corto, crudo",
+          "quantita": 180,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 180,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "235 ml di acqua, per il riso",
+          "quantita": 235,
+          "unita": "ml",
+          "preparazione": "per il riso",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 235,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "manzo",
+          "forma": "manzo-macinato",
+          "testoOriginale": "150 g di manzo macinato, crudo",
+          "quantita": 150,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "salsa",
+          "forma": "salsa-di-soia-chiara",
+          "testoOriginale": "20 ml di salsa di soia chiara",
+          "quantita": 20,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "2 spicchi di aglio, tritati",
+          "quantita": 2,
+          "unita": "spicchio",
+          "preparazione": "tritati",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "spinaci",
+          "forma": "spinaci-freschi",
+          "testoOriginale": "200 g di spinaci freschi",
+          "quantita": 200,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "carote",
+          "forma": "carote-crude",
+          "testoOriginale": "100 g di carote, a fiammifero",
+          "quantita": 100,
+          "unita": "g",
+          "preparazione": "a fiammifero",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "germogli",
+          "forma": "germogli-di-mung",
+          "testoOriginale": "150 g di germogli di fagioli mung",
+          "quantita": 150,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-di-sesamo",
+          "testoOriginale": "20 ml di olio di sesamo tostato",
+          "quantita": 20,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "girasole",
+          "forma": "olio-di-girasole",
+          "testoOriginale": "15 ml di olio di girasole",
+          "quantita": 15,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "3 g di sale fino",
+          "quantita": 3,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 3,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "2 uova",
+          "quantita": 2,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "gochujang",
+          "forma": "gochujang",
+          "testoOriginale": "40 g di gochujang",
+          "quantita": 40,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "sesamo",
+          "forma": "sesamo-semi",
+          "testoOriginale": "6 g di semi di sesamo",
+          "quantita": 6,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 6,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "cuoci-il-riso",
+      "titolo": "Cuoci il riso",
+      "fase": "cottura",
+      "testo": "Sciacqua {{riso}} di riso e cuocilo coperto con {{acqua}} di acqua. Lascialo riposare.",
+      "ingredienti": [
+        "riso",
+        "acqua"
+      ],
+      "durata": {
+        "minuti": 25,
+        "attesa": false
+      },
+      "tecnica": "bollitura",
+      "attrezzatura": [
+        "Pentola con coperchio"
+      ],
+      "risultato": "Chicchi lucidi e morbidi."
+    },
+    {
+      "id": "cuoci-le-verdure",
+      "titolo": "Cuoci le verdure",
+      "fase": "cottura",
+      "testo": "Sbollenta {{spinaci}} di spinaci e {{germogli}} di germogli, uno alla volta, poi strizzali. Salta {{carote}} di carote con metà di {{girasole}} di olio.",
+      "ingredienti": [
+        "spinaci",
+        "germogli",
+        "carote",
+        "girasole"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Pentolino",
+        "Padella"
+      ],
+      "risultato": "Tre mucchi di verdure ancora croccanti."
+    },
+    {
+      "id": "condisci-le-verdure",
+      "titolo": "Condisci le verdure",
+      "fase": "preparazione",
+      "testo": "Condisci ogni verdura con un po’ di {{olio}} di olio di sesamo, {{sale}} di sale e metà di {{aglio}} di aglio.",
+      "ingredienti": [
+        "olio",
+        "sale",
+        "aglio",
+        "spinaci",
+        "germogli",
+        "carote"
+      ],
+      "durata": {
+        "minuti": 6,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Ogni verdura ha il suo sapore."
+    },
+    {
+      "id": "cuoci-il-manzo",
+      "titolo": "Cuoci il manzo",
+      "fase": "cottura",
+      "testo": "Rosola {{manzo}} di manzo con il resto dell’aglio e {{salsa}} di salsa di soia.",
+      "ingredienti": [
+        "manzo",
+        "salsa",
+        "aglio"
+      ],
+      "durata": {
+        "minuti": 7,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 71,
+        "dove": "cuore"
+      },
+      "attrezzatura": [],
+      "risultato": "Ben rosolato e sgranato, almeno 71 °C."
+    },
+    {
+      "id": "friggi-le-uova",
+      "titolo": "Friggi le uova",
+      "fase": "cottura",
+      "testo": "Cuoci {{uova}} nell’olio rimasto.",
+      "ingredienti": [
+        "uova",
+        "girasole"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "L’albume è compatto."
+    },
+    {
+      "id": "componi",
+      "titolo": "Componi",
+      "fase": "assemblaggio",
+      "testo": "Dividi il riso, disponi sopra verdure, carne e uova. Aggiungi {{gochujang}} di gochujang e {{sesamo}} di sesamo, poi mescola.",
+      "ingredienti": [
+        "gochujang",
+        "sesamo",
+        "riso"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Ogni chicco è rosso e lucido."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Prepara gochujang a parte: ognuno sceglie quanto piccante.",
+  "note": [],
+  "sicurezza": [
+    "Cuoci la carne macinata ad almeno 71 °C."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "ciotola:#2b2b2b:#fff6e4|riso#fffaf0*50|strisce#f08a24*13|foglie#2f6b35*14@1.4|strisce#f6f0d6*13|pezzi#7a4326*10@.8|cerchio#ffffff@.3|cerchio#ffb81f@.15|punti#c5281c*12"
+}

@@ -1,0 +1,228 @@
+{
+  "id": "misoshiru",
+  "nome": "Zuppa di miso con tofu",
+  "nomeOriginale": {
+    "lingua": "ja",
+    "testo": "味噌汁",
+    "traslitterazione": "misoshiru"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Brodo dashi, tofu e miso sciolto a fuoco spento, perché bollendo perde profumo.",
+  "portate": [
+    "primo",
+    "antipasto"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 3,
+    "cottura": 14,
+    "attesa": 30,
+    "totale": 47
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "bollitura"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Giappone"
+    }
+  ],
+  "cucine": [
+    "giappone"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "kombu",
+          "forma": "kombu-secco",
+          "testoOriginale": "10 g di alga kombu secca",
+          "quantita": 10,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "quotaConsumata": {
+            "valore": 0.0,
+            "nota": "Si toglie dal brodo"
+          },
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "900 ml di acqua",
+          "quantita": 900,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 900,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "katsuobushi",
+          "forma": "katsuobushi",
+          "testoOriginale": "15 g di katsuobushi",
+          "quantita": 15,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "quotaConsumata": {
+            "valore": 0.0,
+            "nota": "Si filtra"
+          },
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "tofu",
+          "forma": "tofu-morbido",
+          "testoOriginale": "250 g di tofu morbido, a cubetti",
+          "quantita": 250,
+          "unita": "g",
+          "preparazione": "a cubetti",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "miso",
+          "forma": "miso",
+          "testoOriginale": "60 g di miso",
+          "quantita": 60,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipollotto",
+          "forma": "cipollotto-fresco",
+          "testoOriginale": "30 g di cipollotti, a rondelle",
+          "quantita": 30,
+          "unita": "g",
+          "preparazione": "a rondelle",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "ammolla-lalga",
+      "titolo": "Ammolla l’alga",
+      "fase": "preparazione",
+      "testo": "Metti {{kombu}} di kombu in {{acqua}} di acqua fredda.",
+      "ingredienti": [
+        "kombu",
+        "acqua"
+      ],
+      "durata": {
+        "minuti": 30,
+        "attesa": true
+      },
+      "attrezzatura": [
+        "Pentola"
+      ],
+      "risultato": "L’alga si è aperta e ammorbidita."
+    },
+    {
+      "id": "fai-il-dashi",
+      "titolo": "Fai il dashi",
+      "fase": "cottura",
+      "testo": "Scalda piano e togli l’alga appena prima del bollore. Spegni, unisci {{katsuobushi}} di katsuobushi, aspetta che scenda sul fondo e filtra.",
+      "ingredienti": [
+        "katsuobushi",
+        "kombu",
+        "acqua"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "tecnica": "bollitura",
+      "attrezzatura": [
+        "Colino fine"
+      ],
+      "risultato": "Brodo limpido e dorato."
+    },
+    {
+      "id": "scalda-il-tofu",
+      "titolo": "Scalda il tofu",
+      "fase": "cottura",
+      "testo": "Rimetti il brodo sul fuoco basso con {{tofu}} di tofu.",
+      "ingredienti": [
+        "tofu"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il tofu è caldo e intero."
+    },
+    {
+      "id": "sciogli-il-miso",
+      "titolo": "Sciogli il miso",
+      "fase": "assemblaggio",
+      "testo": "Spegni. Stempera {{miso}} di miso con un mestolo di brodo, poi versalo nella pentola. Aggiungi {{cipollotto}} di cipollotti.",
+      "ingredienti": [
+        "miso",
+        "cipollotto"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il brodo è velato, senza grumi."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Il miso è salato: con dosi diverse aggiungine tre quarti, assaggia e completa.",
+  "note": [],
+  "sicurezza": [],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "ciotola:#7a1f1c:#d9a860|salsa#dfb270|cubi#fffdf3*13@.95|anelli#4f9a3c*15@.6|strisce#23402f*6@.8"
+}

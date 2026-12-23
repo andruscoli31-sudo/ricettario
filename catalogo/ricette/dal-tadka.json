@@ -1,0 +1,298 @@
+{
+  "id": "dal-tadka",
+  "nome": "Dal tadka",
+  "nomeOriginale": {
+    "lingua": "hi",
+    "testo": "दाल तड़का",
+    "traslitterazione": "dāl taṛkā"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Lenticchie cremose svegliate all’ultimo da spezie fritte nel ghi.",
+  "portate": [
+    "primo",
+    "contorno"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 9,
+    "cottura": 30,
+    "attesa": 0,
+    "totale": 39
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "bollitura",
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "India"
+    }
+  ],
+  "cucine": [
+    "india"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "lenticchie",
+          "forma": "lenticchie-rosse-secche",
+          "testoOriginale": "220 g di lenticchie rosse decorticate",
+          "quantita": 220,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 220,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "900 ml di acqua",
+          "quantita": 900,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 900,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "curcuma",
+          "forma": "curcuma-macinata",
+          "testoOriginale": "½ cucchiaino di curcuma in polvere",
+          "quantita": 0.5,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "7 g di sale fino",
+          "quantita": 7,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 7,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "ghi",
+          "forma": "ghi",
+          "testoOriginale": "35 g di ghi",
+          "quantita": 35,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 35,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cumino",
+          "forma": "cumino-semi",
+          "testoOriginale": "1 cucchiaino di semi di cumino",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "4 spicchi di aglio, a fettine",
+          "quantita": 4,
+          "unita": "spicchio",
+          "preparazione": "a fettine",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "peperoncino",
+          "forma": "peperoncino-secco",
+          "testoOriginale": "2 peperoncini secchi",
+          "quantita": 2,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "100 g di cipolla, sbucciata, tritata",
+          "quantita": 100,
+          "unita": "g",
+          "preparazione": "tritata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pomodori",
+          "forma": "pomodori-freschi",
+          "testoOriginale": "150 g di pomodori maturi, a dadini",
+          "quantita": 150,
+          "unita": "g",
+          "preparazione": "a dadini",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "coriandolo",
+          "forma": "coriandolo-fresco",
+          "testoOriginale": "10 g di coriandolo fresco",
+          "quantita": 10,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "cuoci-le-lenticchie",
+      "titolo": "Cuoci le lenticchie",
+      "fase": "cottura",
+      "testo": "Sciacqua {{lenticchie}} di lenticchie. Cuocile con {{acqua}} di acqua, {{curcuma}} di curcuma e {{sale}} di sale.",
+      "ingredienti": [
+        "lenticchie",
+        "acqua",
+        "curcuma",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": false
+      },
+      "tecnica": "bollitura",
+      "attrezzatura": [
+        "Pentola"
+      ],
+      "risultato": "Le lenticchie si disfano in crema."
+    },
+    {
+      "id": "prepara-gli-aromi",
+      "titolo": "Prepara gli aromi",
+      "fase": "preparazione",
+      "testo": "Trita {{cipolla}} di cipolla, affetta {{aglio}} di aglio e taglia {{pomodori}} di pomodori.",
+      "ingredienti": [
+        "cipolla",
+        "aglio",
+        "pomodori"
+      ],
+      "durata": {
+        "minuti": 6,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Tutto a portata di mano: il passaggio dopo è veloce."
+    },
+    {
+      "id": "friggi-le-spezie",
+      "titolo": "Friggi le spezie",
+      "fase": "cottura",
+      "testo": "Scalda {{ghi}} di ghi. Aggiungi {{cumino}} di semi di cumino e {{peperoncino}}. Quando scoppiettano unisci aglio e cipolla, poi i pomodori.",
+      "ingredienti": [
+        "ghi",
+        "cumino",
+        "peperoncino",
+        "aglio",
+        "cipolla",
+        "pomodori"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padellino"
+      ],
+      "risultato": "L’aglio è dorato e i pomodori sono morbidi."
+    },
+    {
+      "id": "unisci",
+      "titolo": "Unisci",
+      "fase": "assemblaggio",
+      "testo": "Versa il condimento caldo sulle lenticchie e completa con {{coriandolo}} di coriandolo.",
+      "ingredienti": [
+        "coriandolo"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Senti sfrigolare appena versi."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Il dal si addensa riposando: allungalo con acqua calda.",
+  "note": [],
+  "sicurezza": [
+    "Quando i semi scoppiettano l’olio schizza: tieni vicino un coperchio."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "ciotola:#b06a2c:#e8a72c|salsa#edb23a|ricciolo#c65a1a|punti#5a2f14*36|strisce#b5281c*4|foglie#3c8a3a*10"
+}

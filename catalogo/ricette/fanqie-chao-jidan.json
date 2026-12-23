@@ -1,0 +1,260 @@
+{
+  "id": "fanqie-chao-jidan",
+  "nome": "Uova saltate con pomodoro",
+  "nomeOriginale": {
+    "lingua": "zh",
+    "testo": "番茄炒蛋",
+    "traslitterazione": "fānqié chǎo jīdàn"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Il piatto di casa cinese per eccellenza: uova soffici e pomodori che fanno il sugo.",
+  "portate": [
+    "secondo"
+  ],
+  "sottocategorie": [],
+  "porzioni": 2,
+  "tempi": {
+    "preparazione": 7,
+    "cottura": 9,
+    "attesa": 0,
+    "totale": 16
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "saltatura"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Cina"
+    }
+  ],
+  "cucine": [
+    "cina"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "4 uova",
+          "quantita": 4,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "3 g di sale fino",
+          "quantita": 3,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 3,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "pomodori",
+          "forma": "pomodori-freschi",
+          "testoOriginale": "350 g di pomodori maturi, a spicchi",
+          "quantita": 350,
+          "unita": "g",
+          "preparazione": "a spicchi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 350,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-di-girasole",
+          "testoOriginale": "35 ml di olio di girasole",
+          "quantita": 35,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 35,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipollotto",
+          "forma": "cipollotto-fresco",
+          "testoOriginale": "20 g di cipollotti, a rondelle",
+          "quantita": 20,
+          "unita": "g",
+          "preparazione": "a rondelle",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "zucchero",
+          "forma": "zucchero-semolato",
+          "testoOriginale": "5 g di zucchero semolato",
+          "quantita": 5,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 5,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "amido",
+          "forma": "amido-di-mais",
+          "testoOriginale": "4 g di amido di mais",
+          "quantita": 4,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 4,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "40 ml di acqua",
+          "quantita": 40,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "prepara",
+      "titolo": "Prepara",
+      "fase": "preparazione",
+      "testo": "Sbatti {{uova}} con {{sale|0.4}} di sale. Taglia {{pomodori}} di pomodori e {{cipollotto}} di cipollotti. Sciogli {{amido}} di amido in {{acqua}} di acqua.",
+      "ingredienti": [
+        "uova",
+        "sale",
+        "pomodori",
+        "cipollotto",
+        "amido",
+        "acqua"
+      ],
+      "durata": {
+        "minuti": 7,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Tutto pronto accanto al fuoco."
+    },
+    {
+      "id": "cuoci-le-uova",
+      "titolo": "Cuoci le uova",
+      "fase": "cottura",
+      "testo": "Scalda {{olio|0.65}} di olio finché è molto caldo, versa le uova e mescola con ampi movimenti. Toglile appena si rapprendono.",
+      "ingredienti": [
+        "olio",
+        "uova"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "tecnica": "saltatura",
+      "temperatura": {
+        "gradi": 71,
+        "dove": "cuore"
+      },
+      "attrezzatura": [
+        "Wok o padella"
+      ],
+      "risultato": "Grandi fiocchi morbidi, senza parti liquide."
+    },
+    {
+      "id": "cuoci-i-pomodori",
+      "titolo": "Cuoci i pomodori",
+      "fase": "cottura",
+      "testo": "Scalda {{olio|0.35}} di olio, unisci metà dei cipollotti e i pomodori con {{zucchero}} di zucchero e {{sale|0.6}} di sale.",
+      "ingredienti": [
+        "olio",
+        "zucchero",
+        "sale",
+        "cipollotto",
+        "pomodori"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Si forma un sugo rosso, ma restano pezzi interi."
+    },
+    {
+      "id": "riunisci",
+      "titolo": "Riunisci",
+      "fase": "cottura",
+      "testo": "Versa l’amido sciolto, fai addensare e rimetti le uova. Finisci con gli altri cipollotti.",
+      "ingredienti": [
+        "amido",
+        "acqua",
+        "uova",
+        "cipollotto"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il sugo è lucido e avvolge le uova."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Cuoci al massimo 6 uova per volta.",
+  "note": [],
+  "sicurezza": [
+    "Cuoci le uova finché non restano parti liquide."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "piatto:#d8e4ea:#ffffff|macchie#ffd44a*13@1.5|macchie#ffe88a*8|spicchi#e2382c*11|anelli#5aa845*13@.6"
+}

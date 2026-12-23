@@ -1,0 +1,323 @@
+{
+  "id": "gulyas",
+  "nome": "Gulasch ungherese",
+  "nomeOriginale": {
+    "lingua": "hu",
+    "testo": "Gulyásleves"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Più zuppa che stufato: manzo, paprica dolce e patate in un brodo rosso.",
+  "portate": [
+    "primo",
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 6,
+  "tempi": {
+    "preparazione": 20,
+    "cottura": 130,
+    "attesa": 0,
+    "totale": 150
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "brasatura",
+    "bollitura"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Ungheria"
+    }
+  ],
+  "cucine": [
+    "ungheria"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "350 g di cipolla, sbucciata, tritata",
+          "quantita": 350,
+          "unita": "g",
+          "preparazione": "tritata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 350,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "strutto",
+          "forma": "strutto",
+          "testoOriginale": "40 g di strutto",
+          "quantita": 40,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "paprica",
+          "forma": "paprica-dolce",
+          "testoOriginale": "25 g di paprica dolce",
+          "quantita": 25,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 25,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "manzo",
+          "forma": "manzo-spezzatino",
+          "testoOriginale": "800 g di manzo da spezzatino, crudo, a cubi di 2 cm",
+          "quantita": 800,
+          "unita": "g",
+          "preparazione": "a cubi di 2 cm",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 800,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cumino",
+          "forma": "cumino-semi",
+          "testoOriginale": "1 cucchiaino di semi di cumino",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "3 spicchi di aglio, tritati",
+          "quantita": 3,
+          "unita": "spicchio",
+          "preparazione": "tritati",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "12 g di sale fino",
+          "quantita": 12,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 12,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "1,6 l di acqua",
+          "quantita": 1.6,
+          "unita": "l",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 1600,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "carote",
+          "forma": "carote-crude",
+          "testoOriginale": "200 g di carote, a rondelle",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "a rondelle",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "peperone",
+          "forma": "peperone-verde",
+          "testoOriginale": "150 g di peperone verde, a pezzi",
+          "quantita": 150,
+          "unita": "g",
+          "preparazione": "a pezzi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pomodori",
+          "forma": "pomodori-freschi",
+          "testoOriginale": "150 g di pomodori maturi, a pezzi",
+          "quantita": 150,
+          "unita": "g",
+          "preparazione": "a pezzi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "patate",
+          "forma": "patate-crude",
+          "testoOriginale": "500 g di patate, sbucciate, a cubi",
+          "quantita": 500,
+          "unita": "g",
+          "preparazione": "a cubi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 500,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "taglia-carne-e",
+      "titolo": "Taglia carne e verdure",
+      "fase": "preparazione",
+      "testo": "Taglia {{manzo}} di manzo, {{cipolla}} di cipolla, {{carote}} di carote, {{peperone}} di peperone, {{pomodori}} di pomodori e {{patate}} di patate.",
+      "ingredienti": [
+        "manzo",
+        "cipolla",
+        "carote",
+        "peperone",
+        "pomodori",
+        "patate"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Carne e verdure separate, patate in acqua fredda."
+    },
+    {
+      "id": "rosola-la-cipolla",
+      "titolo": "Rosola la cipolla",
+      "fase": "cottura",
+      "testo": "Sciogli {{strutto}} di strutto e cuoci la cipolla finché è dorata. Togli dal fuoco e unisci {{paprica}} di paprica.",
+      "ingredienti": [
+        "strutto",
+        "paprica",
+        "cipolla"
+      ],
+      "durata": {
+        "minuti": 15,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Pentola pesante"
+      ],
+      "risultato": "La paprica colora il grasso senza bruciare."
+    },
+    {
+      "id": "cuoci-la-carne",
+      "titolo": "Cuoci la carne",
+      "fase": "cottura",
+      "testo": "Aggiungi la carne, {{cumino}} di cumino, {{aglio}} di aglio, {{sale}} di sale e poca acqua. Mescola, poi versa il resto di {{acqua}} di acqua. Copri e fai sobbollire.",
+      "ingredienti": [
+        "cumino",
+        "aglio",
+        "sale",
+        "acqua",
+        "manzo"
+      ],
+      "durata": {
+        "minuti": 90,
+        "attesa": false
+      },
+      "tecnica": "brasatura",
+      "attrezzatura": [],
+      "risultato": "La carne si taglia quasi con il cucchiaio."
+    },
+    {
+      "id": "aggiungi-le-verdure",
+      "titolo": "Aggiungi le verdure",
+      "fase": "cottura",
+      "testo": "Unisci carote, peperone, pomodori e patate.",
+      "ingredienti": [
+        "carote",
+        "peperone",
+        "pomodori",
+        "patate"
+      ],
+      "durata": {
+        "minuti": 25,
+        "attesa": false
+      },
+      "tecnica": "bollitura",
+      "attrezzatura": [],
+      "risultato": "Le patate sono tenere, il brodo è rosso e saporito."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Se raddoppi la carne, il tempo di cottura cambia poco: controlla quando è tenera.",
+  "note": [],
+  "sicurezza": [
+    "Raffredda in contenitori bassi e metti in frigorifero entro 2 ore. Consuma entro 3 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "pentola:#4a4f52:#b5321a|salsa#c03c1e|pezzi#6b3018/#8a4526*11@1.25|cubi#f3d78a*9@.95|dischi#f08a24*9@.65|pezzi#5aa845*6@.6"
+}

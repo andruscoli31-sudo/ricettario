@@ -1,0 +1,256 @@
+{
+  "id": "menemen",
+  "nome": "Uova con pomodoro e peperoni",
+  "nomeOriginale": {
+    "lingua": "tr",
+    "testo": "Menemen"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Uova morbide in un sugo di pomodori e peperoni verdi, da mangiare con il pane.",
+  "portate": [
+    "secondo",
+    "piatto_unico"
+  ],
+  "sottocategorie": [
+    "Colazione"
+  ],
+  "porzioni": 2,
+  "tempi": {
+    "preparazione": 10,
+    "cottura": 22,
+    "attesa": 0,
+    "totale": 32
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Turchia"
+    }
+  ],
+  "cucine": [
+    "turchia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "peperone",
+          "forma": "peperone-verde",
+          "testoOriginale": "150 g di peperone verde, a pezzetti",
+          "quantita": 150,
+          "unita": "g",
+          "preparazione": "a pezzetti",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "60 g di cipolla, sbucciata, tritata",
+          "quantita": 60,
+          "unita": "g",
+          "preparazione": "tritata",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "30 ml di olio extravergine di oliva",
+          "quantita": 30,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pomodori",
+          "forma": "pomodori-freschi",
+          "testoOriginale": "400 g di pomodori maturi, pelati e tritati",
+          "quantita": 400,
+          "unita": "g",
+          "preparazione": "pelati e tritati",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "3 g di sale fino",
+          "quantita": 3,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 3,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "paprica",
+          "forma": "paprica-dolce",
+          "testoOriginale": "½ cucchiaino di paprica dolce",
+          "quantita": 0.5,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "4 uova",
+          "quantita": 4,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "pane",
+          "forma": "pane-casereccio",
+          "testoOriginale": "120 g di pane casereccio, per servire",
+          "quantita": 120,
+          "unita": "g",
+          "preparazione": "per servire",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 120,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "taglia-le-verdure",
+      "titolo": "Taglia le verdure",
+      "fase": "preparazione",
+      "testo": "Taglia {{peperone}} di peperone, {{cipolla}} di cipolla e {{pomodori}} di pomodori.",
+      "ingredienti": [
+        "peperone",
+        "cipolla",
+        "pomodori"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Pezzetti piccoli."
+    },
+    {
+      "id": "cuoci-i-peperoni",
+      "titolo": "Cuoci i peperoni",
+      "fase": "cottura",
+      "testo": "Scalda {{olio}} di olio e cuoci peperone e cipolla.",
+      "ingredienti": [
+        "olio",
+        "peperone",
+        "cipolla"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella"
+      ],
+      "risultato": "Sono morbidi ma non scuri."
+    },
+    {
+      "id": "aggiungi-i-pomodori",
+      "titolo": "Aggiungi i pomodori",
+      "fase": "cottura",
+      "testo": "Unisci i pomodori, {{sale}} di sale e {{paprica}} di paprica.",
+      "ingredienti": [
+        "sale",
+        "paprica",
+        "pomodori"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il sugo è denso e non acquoso."
+    },
+    {
+      "id": "unisci-le-uova",
+      "titolo": "Unisci le uova",
+      "fase": "cottura",
+      "testo": "Rompi {{uova}} nella padella e mescola piano. Servi subito con {{pane}} di pane.",
+      "ingredienti": [
+        "uova",
+        "pane"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 71,
+        "dove": "cuore"
+      },
+      "attrezzatura": [],
+      "risultato": "Uova cremose e rapprese, senza parti liquide."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Oltre 6 uova usa una padella più larga, altrimenti il centro resta crudo.",
+  "note": [],
+  "sicurezza": [
+    "Per persone fragili cuoci le uova finché sono del tutto rapprese (71 °C)."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "padella:#7c3b22:#d9482a|salsa#de5530|macchie#ffd54a*9|macchie#fff6dc*7|cubi#5aa845*12@.5|punti#8a1f14*14"
+}

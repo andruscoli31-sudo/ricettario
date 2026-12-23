@@ -1,0 +1,270 @@
+{
+  "id": "misir-wat",
+  "nome": "Stufato di lenticchie rosse",
+  "nomeOriginale": {
+    "lingua": "am",
+    "testo": "ምስር ወጥ",
+    "traslitterazione": "misir wäṭ"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Cipolle cotte a lungo senza fretta, berberé e lenticchie rosse. Si raccoglie con l’injera.",
+  "portate": [
+    "secondo",
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 10,
+    "cottura": 49,
+    "attesa": 0,
+    "totale": 59
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "stufatura"
+  ],
+  "origini": [
+    {
+      "continente": "Africa",
+      "paese": "Etiopia"
+    }
+  ],
+  "cucine": [
+    "etiopia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "350 g di cipolla, sbucciata, tritata finissima",
+          "quantita": 350,
+          "unita": "g",
+          "preparazione": "tritata finissima",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 350,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-di-girasole",
+          "testoOriginale": "60 ml di olio di girasole",
+          "quantita": 60,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "berbere",
+          "forma": "berbere",
+          "testoOriginale": "15 g di berberé",
+          "quantita": 15,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "4 spicchi di aglio, grattugiati",
+          "quantita": 4,
+          "unita": "spicchio",
+          "preparazione": "grattugiati",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "zenzero",
+          "forma": "zenzero-fresco",
+          "testoOriginale": "10 g di zenzero fresco, grattugiato",
+          "quantita": 10,
+          "unita": "g",
+          "preparazione": "grattugiato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "concentrato",
+          "forma": "concentrato-di-pomodoro",
+          "testoOriginale": "30 g di concentrato di pomodoro",
+          "quantita": 30,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "lenticchie",
+          "forma": "lenticchie-rosse-secche",
+          "testoOriginale": "250 g di lenticchie rosse decorticate, sciacquate",
+          "quantita": 250,
+          "unita": "g",
+          "preparazione": "sciacquate",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "850 ml di acqua",
+          "quantita": 850,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 850,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "7 g di sale fino",
+          "quantita": 7,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 7,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "trita",
+      "titolo": "Trita",
+      "fase": "preparazione",
+      "testo": "Trita finissima {{cipolla}} di cipolla. Grattugia {{aglio}} di aglio e {{zenzero}} di zenzero.",
+      "ingredienti": [
+        "cipolla",
+        "aglio",
+        "zenzero"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Quasi una purea di cipolla."
+    },
+    {
+      "id": "cuoci-le-cipolle",
+      "titolo": "Cuoci le cipolle",
+      "fase": "cottura",
+      "testo": "Metti le cipolle in pentola senza grassi e mescola finché perdono l’acqua. Poi aggiungi {{olio}} di olio.",
+      "ingredienti": [
+        "olio",
+        "cipolla"
+      ],
+      "durata": {
+        "minuti": 18,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Pentola pesante"
+      ],
+      "risultato": "Sono dorate e cremose."
+    },
+    {
+      "id": "tosta-le-spezie",
+      "titolo": "Tosta le spezie",
+      "fase": "cottura",
+      "testo": "Unisci {{berbere}} di berberé, aglio, zenzero e {{concentrato}} di concentrato. Cuoci piano: il berberé brucia in fretta.",
+      "ingredienti": [
+        "berbere",
+        "concentrato",
+        "aglio",
+        "zenzero"
+      ],
+      "durata": {
+        "minuti": 6,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Pasta rosso scuro e profumata."
+    },
+    {
+      "id": "stufa-le-lenticchie",
+      "titolo": "Stufa le lenticchie",
+      "fase": "cottura",
+      "testo": "Aggiungi {{lenticchie}} di lenticchie, {{acqua}} di acqua e {{sale}} di sale. Mescola spesso.",
+      "ingredienti": [
+        "lenticchie",
+        "acqua",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 25,
+        "attesa": false
+      },
+      "tecnica": "stufatura",
+      "attrezzatura": [],
+      "risultato": "Stufato denso, in cui il cucchiaio lascia il segno."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Il berberé è piccante: se raddoppi le porzioni, parti da una volta e mezza e assaggia.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma entro 3 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "piatto:#5a3a24:#d9b58a|cerchio#c9a27a@.8|salsa#a5341a@.62|punti#d9703a*46|foglie#3c8a3a*4|palline#e8bd6a*5@.6"
+}

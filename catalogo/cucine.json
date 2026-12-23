@@ -52,5 +52,172 @@
     ],
     "descrizione": "Dolce, salato, acido e piccante cercano l’equilibrio nello stesso pasto.",
     "provenienza": "dalla Thailandia"
+  },
+  {
+    "id": "francia",
+    "nome": "Francia",
+    "continente": "Europa",
+    "paesi": [
+      "Francia"
+    ],
+    "descrizione": "Salse, burro ed erbe, ma anche le verdure e l’olio del Sud.",
+    "provenienza": "dalla Francia"
+  },
+  {
+    "id": "grecia",
+    "nome": "Grecia",
+    "continente": "Europa",
+    "paesi": [
+      "Grecia"
+    ],
+    "descrizione": "Olio, limone, origano e formaggi freschi.",
+    "provenienza": "dalla Grecia"
+  },
+  {
+    "id": "turchia",
+    "nome": "Turchia",
+    "continente": "Asia",
+    "paesi": [
+      "Turchia"
+    ],
+    "descrizione": "Zuppe, yogurt, verdure ripiene e pane, tra Mediterraneo e Anatolia.",
+    "provenienza": "dalla Turchia"
+  },
+  {
+    "id": "maghreb",
+    "nome": "Maghreb",
+    "continente": "Africa",
+    "paesi": [
+      "Algeria",
+      "Marocco",
+      "Tunisia"
+    ],
+    "descrizione": "Semola, spezie calde, verdure e lunghe cotture.",
+    "provenienza": "dal Maghreb"
+  },
+  {
+    "id": "india",
+    "nome": "India",
+    "continente": "Asia",
+    "paesi": [
+      "India"
+    ],
+    "descrizione": "Legumi, pani e spezie, con differenze forti da una regione all’altra.",
+    "provenienza": "dall’India"
+  },
+  {
+    "id": "giappone",
+    "nome": "Giappone",
+    "continente": "Asia",
+    "paesi": [
+      "Giappone"
+    ],
+    "descrizione": "Riso, brodi leggeri, soia fermentata e pochi ingredienti per volta.",
+    "provenienza": "dal Giappone"
+  },
+  {
+    "id": "corea",
+    "nome": "Corea",
+    "continente": "Asia",
+    "paesi": [
+      "Corea del Nord",
+      "Corea del Sud"
+    ],
+    "descrizione": "Riso, verdure condite una per una e paste fermentate piccanti.",
+    "provenienza": "dalla Corea"
+  },
+  {
+    "id": "vietnam",
+    "nome": "Vietnam",
+    "continente": "Asia",
+    "paesi": [
+      "Vietnam"
+    ],
+    "descrizione": "Erbe fresche, lime e salsa di pesce, con molti contrasti.",
+    "provenienza": "dal Vietnam"
+  },
+  {
+    "id": "messico",
+    "nome": "Messico",
+    "continente": "America",
+    "paesi": [
+      "Messico"
+    ],
+    "descrizione": "Mais, fagioli, peperoncini e lime.",
+    "provenienza": "dal Messico"
+  },
+  {
+    "id": "peru",
+    "nome": "Perù",
+    "continente": "America",
+    "paesi": [
+      "Perù"
+    ],
+    "descrizione": "Patate e quinoa delle Ande, influenze cinesi e giapponesi.",
+    "provenienza": "dal Perù"
+  },
+  {
+    "id": "brasile",
+    "nome": "Brasile",
+    "continente": "America",
+    "paesi": [
+      "Brasile"
+    ],
+    "descrizione": "Manioca, fagioli, cocco e dolci al latte condensato.",
+    "provenienza": "dal Brasile"
+  },
+  {
+    "id": "africa-occidentale",
+    "nome": "Africa occidentale",
+    "continente": "Africa",
+    "paesi": [
+      "Costa d’Avorio",
+      "Ghana",
+      "Mali",
+      "Nigeria",
+      "Senegal"
+    ],
+    "descrizione": "Riso, arachidi, pomodoro e peperoncino in stufati generosi.",
+    "provenienza": "dall’Africa occidentale"
+  },
+  {
+    "id": "etiopia",
+    "nome": "Etiopia",
+    "continente": "Africa",
+    "paesi": [
+      "Etiopia"
+    ],
+    "descrizione": "Stufati speziati raccolti con l’injera, un pane di teff.",
+    "provenienza": "dall’Etiopia"
+  },
+  {
+    "id": "ungheria",
+    "nome": "Ungheria",
+    "continente": "Europa",
+    "paesi": [
+      "Ungheria"
+    ],
+    "descrizione": "Paprica, cipolle e lunghe cotture.",
+    "provenienza": "dall’Ungheria"
+  },
+  {
+    "id": "regno-unito",
+    "nome": "Regno Unito",
+    "continente": "Europa",
+    "paesi": [
+      "Regno Unito"
+    ],
+    "descrizione": "Forno, tè del pomeriggio e piatti unici sostanziosi.",
+    "provenienza": "dal Regno Unito"
+  },
+  {
+    "id": "stati-uniti",
+    "nome": "Stati Uniti",
+    "continente": "America",
+    "paesi": [
+      "Stati Uniti"
+    ],
+    "descrizione": "Colazioni abbondanti, forno e influenze da tutto il mondo.",
+    "provenienza": "dagli Stati Uniti"
   }
 ]

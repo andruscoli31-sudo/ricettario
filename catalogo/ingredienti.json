@@ -468,5 +468,2506 @@
     "descrizione": "Frutto tropicale dalla polpa dolce e succosa.",
     "conservazione": "A temperatura ambiente fino a maturazione, poi in frigorifero.",
     "stagionalita": null
+  },
+  {
+    "id": "lenticchie",
+    "nome": "Lenticchie",
+    "nomi": {
+      "inglese": "lentils",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "legumi",
+    "descrizione": "Legumi piccoli che cuociono senza ammollo.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "fagioli",
+    "nome": "Fagioli",
+    "nomi": {
+      "inglese": "beans",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "legumi",
+    "descrizione": "Legumi di molte varietà; secchi vanno ammollati e bolliti a lungo.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "fave",
+    "nome": "Fave",
+    "nomi": {
+      "inglese": "broad beans",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "legumi",
+    "descrizione": "Legumi dal gusto dolce e un po’ amarognolo.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": [
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "id": "piselli",
+    "nome": "Piselli",
+    "nomi": {
+      "inglese": "peas",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "legumi",
+    "descrizione": "Semi verdi e dolci, freschi o surgelati.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "id": "mung",
+    "nome": "Fagioli mung",
+    "nomi": {
+      "inglese": "mung beans",
+      "regionali": []
+    },
+    "sinonimi": [
+      "soia verde"
+    ],
+    "categoria": "legumi",
+    "descrizione": "Piccoli fagioli verdi, usati anche come germogli.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "edamame",
+    "nome": "Edamame",
+    "nomi": {
+      "inglese": "edamame",
+      "regionali": []
+    },
+    "sinonimi": [
+      "soia fresca"
+    ],
+    "categoria": "legumi",
+    "descrizione": "Semi di soia raccolti ancora verdi.",
+    "conservazione": "In freezer.",
+    "stagionalita": null
+  },
+  {
+    "id": "arachidi",
+    "nome": "Arachidi",
+    "nomi": {
+      "inglese": "peanuts",
+      "regionali": []
+    },
+    "sinonimi": [
+      "noccioline"
+    ],
+    "categoria": "frutta-secca-semi",
+    "descrizione": "Semi oleosi che crescono sottoterra.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "pomodoro",
+    "nome": "Pomodoro",
+    "nomi": {
+      "inglese": "tomato",
+      "regionali": []
+    },
+    "sinonimi": [
+      "pomodori"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Frutto dolce e acidulo, base di molte cucine.",
+    "conservazione": "A temperatura ambiente finché matura, poi in frigorifero.",
+    "stagionalita": [
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "melanzana",
+    "nome": "Melanzana",
+    "nomi": {
+      "inglese": "eggplant",
+      "regionali": []
+    },
+    "sinonimi": [
+      "melanzane"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Ortaggio dalla polpa spugnosa che cuocendo diventa cremosa.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "zucchina",
+    "nome": "Zucchina",
+    "nomi": {
+      "inglese": "courgette",
+      "regionali": []
+    },
+    "sinonimi": [
+      "zucchine"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Ortaggio tenero dal gusto delicato.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "peperone",
+    "nome": "Peperone",
+    "nomi": {
+      "inglese": "bell pepper",
+      "regionali": []
+    },
+    "sinonimi": [
+      "peperoni"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Ortaggio dolce e croccante, verde, giallo o rosso.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "id": "carota",
+    "nome": "Carota",
+    "nomi": {
+      "inglese": "carrot",
+      "regionali": []
+    },
+    "sinonimi": [
+      "carote"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Radice dolce e croccante.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": null
+  },
+  {
+    "id": "sedano",
+    "nome": "Sedano",
+    "nomi": {
+      "inglese": "celery",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "verdure",
+    "descrizione": "Coste croccanti e aromatiche.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": null
+  },
+  {
+    "id": "cetriolo",
+    "nome": "Cetriolo",
+    "nomi": {
+      "inglese": "cucumber",
+      "regionali": []
+    },
+    "sinonimi": [
+      "cetrioli"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Frutto fresco e acquoso.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "spinaci",
+    "nome": "Spinaci",
+    "nomi": {
+      "inglese": "spinach",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "verdure",
+    "descrizione": "Foglie tenere che in cottura si riducono molto.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "id": "bietola",
+    "nome": "Bietola",
+    "nomi": {
+      "inglese": "chard",
+      "regionali": []
+    },
+    "sinonimi": [
+      "bieta",
+      "coste"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Foglie verdi con coste carnose.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "id": "cavolo",
+    "nome": "Cavolo cappuccio",
+    "nomi": {
+      "inglese": "cabbage",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "verdure",
+    "descrizione": "Foglie compatte, croccanti da crude e dolci da cotte.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      1,
+      2,
+      3,
+      4,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "cavolo-nero",
+    "nome": "Cavolo nero",
+    "nomi": {
+      "inglese": "kale",
+      "regionali": []
+    },
+    "sinonimi": [
+      "cavolo toscano"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Foglie scure e saporite, tipiche dell’inverno.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      1,
+      2,
+      3,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "broccolo",
+    "nome": "Broccolo",
+    "nomi": {
+      "inglese": "broccoli",
+      "regionali": []
+    },
+    "sinonimi": [
+      "broccoli"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Cime verdi e compatte.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      1,
+      2,
+      3,
+      4,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "cavolfiore",
+    "nome": "Cavolfiore",
+    "nomi": {
+      "inglese": "cauliflower",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "verdure",
+    "descrizione": "Cime bianche dal gusto delicato.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      1,
+      2,
+      3,
+      4,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "zucca",
+    "nome": "Zucca",
+    "nomi": {
+      "inglese": "pumpkin",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "verdure",
+    "descrizione": "Polpa arancione, dolce e soda.",
+    "conservazione": "Al fresco, al buio e all’aria.",
+    "stagionalita": [
+      1,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "lattuga",
+    "nome": "Lattuga",
+    "nomi": {
+      "inglese": "lettuce",
+      "regionali": []
+    },
+    "sinonimi": [
+      "insalata"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Foglie tenere da mangiare crude.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": null
+  },
+  {
+    "id": "rucola",
+    "nome": "Rucola",
+    "nomi": {
+      "inglese": "rocket",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "verdure",
+    "descrizione": "Foglie dal gusto piccante.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "id": "ravanello",
+    "nome": "Ravanello",
+    "nomi": {
+      "inglese": "radish",
+      "regionali": []
+    },
+    "sinonimi": [
+      "ravanelli"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Radice piccola e pungente.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "id": "barbabietola",
+    "nome": "Barbabietola",
+    "nomi": {
+      "inglese": "beetroot",
+      "regionali": []
+    },
+    "sinonimi": [
+      "rapa rossa"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Radice dolce dal colore intenso.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": null
+  },
+  {
+    "id": "porro",
+    "nome": "Porro",
+    "nomi": {
+      "inglese": "leek",
+      "regionali": []
+    },
+    "sinonimi": [
+      "porri"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Parente dolce della cipolla.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      1,
+      2,
+      3,
+      4,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "scalogno",
+    "nome": "Scalogno",
+    "nomi": {
+      "inglese": "shallot",
+      "regionali": []
+    },
+    "sinonimi": [
+      "scalogni"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Bulbo piccolo, più dolce della cipolla.",
+    "conservazione": "Al fresco, al buio e all’aria.",
+    "stagionalita": null
+  },
+  {
+    "id": "fagiolini",
+    "nome": "Fagiolini",
+    "nomi": {
+      "inglese": "green beans",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "verdure",
+    "descrizione": "Baccelli teneri da mangiare interi.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "carciofo",
+    "nome": "Carciofo",
+    "nomi": {
+      "inglese": "artichoke",
+      "regionali": []
+    },
+    "sinonimi": [
+      "carciofi"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Fiore commestibile dal gusto amarognolo.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      1,
+      2,
+      3,
+      4,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "asparago",
+    "nome": "Asparago",
+    "nomi": {
+      "inglese": "asparagus",
+      "regionali": []
+    },
+    "sinonimi": [
+      "asparagi"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Germogli primaverili dal gusto erbaceo.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "id": "finocchio",
+    "nome": "Finocchio",
+    "nomi": {
+      "inglese": "fennel",
+      "regionali": []
+    },
+    "sinonimi": [
+      "finocchi"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Bulbo croccante che sa di anice.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      1,
+      2,
+      3,
+      4,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "mais",
+    "nome": "Mais",
+    "nomi": {
+      "inglese": "corn",
+      "regionali": []
+    },
+    "sinonimi": [
+      "granturco"
+    ],
+    "categoria": "cereali",
+    "descrizione": "Cereale dolce, in chicchi o macinato.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": [
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "okra",
+    "nome": "Okra",
+    "nomi": {
+      "inglese": "okra",
+      "regionali": []
+    },
+    "sinonimi": [
+      "gombo"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Baccelli verdi che addensano le salse.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "batata",
+    "nome": "Patata dolce",
+    "nomi": {
+      "inglese": "sweet potato",
+      "regionali": []
+    },
+    "sinonimi": [
+      "batata"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Tubero dolce dalla polpa arancione.",
+    "conservazione": "Al fresco, al buio e all’aria.",
+    "stagionalita": [
+      1,
+      2,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "manioca",
+    "nome": "Manioca",
+    "nomi": {
+      "inglese": "cassava",
+      "regionali": []
+    },
+    "sinonimi": [
+      "yuca",
+      "tapioca"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Radice amidacea; va sempre cotta.",
+    "conservazione": "Al fresco, al buio e all’aria.",
+    "stagionalita": null
+  },
+  {
+    "id": "taro",
+    "nome": "Taro",
+    "nomi": {
+      "inglese": "taro",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "verdure",
+    "descrizione": "Tubero amidaceo; va sempre cotto.",
+    "conservazione": "Al fresco, al buio e all’aria.",
+    "stagionalita": null
+  },
+  {
+    "id": "bambu",
+    "nome": "Bambù",
+    "nomi": {
+      "inglese": "bamboo",
+      "regionali": []
+    },
+    "sinonimi": [
+      "germogli di bambù"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Germogli croccanti, già cotti se in scatola.",
+    "conservazione": "Chiuso in dispensa; dopo l’apertura in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "avocado",
+    "nome": "Avocado",
+    "nomi": {
+      "inglese": "avocado",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "frutta",
+    "descrizione": "Frutto dalla polpa grassa e cremosa.",
+    "conservazione": "A temperatura ambiente finché matura, poi in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "lime",
+    "nome": "Lime",
+    "nomi": {
+      "inglese": "lime",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "frutta",
+    "descrizione": "Agrume verde, acido e profumato.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": null
+  },
+  {
+    "id": "arancia",
+    "nome": "Arancia",
+    "nomi": {
+      "inglese": "orange",
+      "regionali": []
+    },
+    "sinonimi": [
+      "arance"
+    ],
+    "categoria": "frutta",
+    "descrizione": "Agrume dolce e succoso.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      1,
+      2,
+      3,
+      4,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "mela",
+    "nome": "Mela",
+    "nomi": {
+      "inglese": "apple",
+      "regionali": []
+    },
+    "sinonimi": [
+      "mele"
+    ],
+    "categoria": "frutta",
+    "descrizione": "Frutto croccante, dolce o acidulo.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      1,
+      2,
+      3,
+      4,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "banana",
+    "nome": "Banana",
+    "nomi": {
+      "inglese": "banana",
+      "regionali": []
+    },
+    "sinonimi": [
+      "banane"
+    ],
+    "categoria": "frutta",
+    "descrizione": "Frutto dolce e morbido.",
+    "conservazione": "A temperatura ambiente finché matura, poi in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "platano",
+    "nome": "Platano",
+    "nomi": {
+      "inglese": "plantain",
+      "regionali": []
+    },
+    "sinonimi": [
+      "platani"
+    ],
+    "categoria": "frutta",
+    "descrizione": "Banana da cuocere, ricca di amido.",
+    "conservazione": "A temperatura ambiente finché matura, poi in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "ananas",
+    "nome": "Ananas",
+    "nomi": {
+      "inglese": "pineapple",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "frutta",
+    "descrizione": "Frutto tropicale dolce e acido.",
+    "conservazione": "A temperatura ambiente finché matura, poi in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "papaya",
+    "nome": "Papaya",
+    "nomi": {
+      "inglese": "papaya",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "frutta",
+    "descrizione": "Frutto tropicale; acerba si usa come verdura.",
+    "conservazione": "A temperatura ambiente finché matura, poi in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "fragola",
+    "nome": "Fragola",
+    "nomi": {
+      "inglese": "strawberry",
+      "regionali": []
+    },
+    "sinonimi": [
+      "fragole"
+    ],
+    "categoria": "frutta",
+    "descrizione": "Frutto dolce e profumato.",
+    "conservazione": "In frigorifero, ben chiuso; rispetta la data sulla confezione.",
+    "stagionalita": [
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "id": "mirtillo",
+    "nome": "Mirtillo",
+    "nomi": {
+      "inglese": "blueberry",
+      "regionali": []
+    },
+    "sinonimi": [
+      "mirtilli"
+    ],
+    "categoria": "frutta",
+    "descrizione": "Piccole bacche blu.",
+    "conservazione": "In frigorifero, ben chiuso; rispetta la data sulla confezione.",
+    "stagionalita": [
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "melagrana",
+    "nome": "Melagrana",
+    "nomi": {
+      "inglese": "pomegranate",
+      "regionali": []
+    },
+    "sinonimi": [
+      "melograno"
+    ],
+    "categoria": "frutta",
+    "descrizione": "Chicchi succosi, dolci e aciduli.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "dattero",
+    "nome": "Dattero",
+    "nomi": {
+      "inglese": "date",
+      "regionali": []
+    },
+    "sinonimi": [
+      "datteri"
+    ],
+    "categoria": "frutta",
+    "descrizione": "Frutto molto dolce, spesso secco.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": [
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "uva",
+    "nome": "Uva",
+    "nomi": {
+      "inglese": "grape",
+      "regionali": []
+    },
+    "sinonimi": [
+      "uvetta"
+    ],
+    "categoria": "frutta",
+    "descrizione": "Frutto dolce, fresco o essiccato.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": [
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "id": "albicocca",
+    "nome": "Albicocca",
+    "nomi": {
+      "inglese": "apricot",
+      "regionali": []
+    },
+    "sinonimi": [
+      "albicocche"
+    ],
+    "categoria": "frutta",
+    "descrizione": "Frutto dolce e profumato.",
+    "conservazione": "A temperatura ambiente finché matura, poi in frigorifero.",
+    "stagionalita": [
+      6,
+      7
+    ]
+  },
+  {
+    "id": "pera",
+    "nome": "Pera",
+    "nomi": {
+      "inglese": "pear",
+      "regionali": []
+    },
+    "sinonimi": [
+      "pere"
+    ],
+    "categoria": "frutta",
+    "descrizione": "Frutto dolce e succoso.",
+    "conservazione": "A temperatura ambiente finché matura, poi in frigorifero.",
+    "stagionalita": [
+      1,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "tamarindo",
+    "nome": "Tamarindo",
+    "nomi": {
+      "inglese": "tamarind",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "frutta",
+    "descrizione": "Polpa bruna, acida e dolce.",
+    "conservazione": "Chiuso in dispensa; dopo l’apertura in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "ciliegia",
+    "nome": "Ciliegia",
+    "nomi": {
+      "inglese": "cherry",
+      "regionali": []
+    },
+    "sinonimi": [
+      "ciliegie",
+      "amarene"
+    ],
+    "categoria": "frutta",
+    "descrizione": "Frutto rosso, dolce o acido.",
+    "conservazione": "In frigorifero, ben chiuso; rispetta la data sulla confezione.",
+    "stagionalita": [
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "id": "pesca",
+    "nome": "Pesca",
+    "nomi": {
+      "inglese": "peach",
+      "regionali": []
+    },
+    "sinonimi": [
+      "pesche"
+    ],
+    "categoria": "frutta",
+    "descrizione": "Frutto estivo dolce e succoso.",
+    "conservazione": "A temperatura ambiente finché matura, poi in frigorifero.",
+    "stagionalita": [
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "oliva",
+    "nome": "Oliva",
+    "nomi": {
+      "inglese": "olive",
+      "regionali": []
+    },
+    "sinonimi": [
+      "olive"
+    ],
+    "categoria": "condimenti",
+    "descrizione": "Frutto dell’olivo, conservato in salamoia.",
+    "conservazione": "Chiuso in dispensa; dopo l’apertura in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "cappero",
+    "nome": "Cappero",
+    "nomi": {
+      "inglese": "caper",
+      "regionali": []
+    },
+    "sinonimi": [
+      "capperi"
+    ],
+    "categoria": "condimenti",
+    "descrizione": "Boccioli conservati, dal gusto pungente.",
+    "conservazione": "Chiuso in dispensa; dopo l’apertura in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "mandorla",
+    "nome": "Mandorla",
+    "nomi": {
+      "inglese": "almond",
+      "regionali": []
+    },
+    "sinonimi": [
+      "mandorle"
+    ],
+    "categoria": "frutta-secca-semi",
+    "descrizione": "Seme dolce e croccante.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "noce",
+    "nome": "Noce",
+    "nomi": {
+      "inglese": "walnut",
+      "regionali": []
+    },
+    "sinonimi": [
+      "noci"
+    ],
+    "categoria": "frutta-secca-semi",
+    "descrizione": "Gheriglio ricco d’olio.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": [
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "id": "anacardo",
+    "nome": "Anacardo",
+    "nomi": {
+      "inglese": "cashew",
+      "regionali": []
+    },
+    "sinonimi": [
+      "anacardi"
+    ],
+    "categoria": "frutta-secca-semi",
+    "descrizione": "Seme tenero e dolce.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "pinolo",
+    "nome": "Pinolo",
+    "nomi": {
+      "inglese": "pine nut",
+      "regionali": []
+    },
+    "sinonimi": [
+      "pinoli"
+    ],
+    "categoria": "frutta-secca-semi",
+    "descrizione": "Seme piccolo e burroso.",
+    "conservazione": "In frigorifero, in un barattolo chiuso: l’olio che contiene irrancidisce in fretta.",
+    "stagionalita": null
+  },
+  {
+    "id": "pistacchio",
+    "nome": "Pistacchio",
+    "nomi": {
+      "inglese": "pistachio",
+      "regionali": []
+    },
+    "sinonimi": [
+      "pistacchi"
+    ],
+    "categoria": "frutta-secca-semi",
+    "descrizione": "Seme verde e aromatico.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "nocciola",
+    "nome": "Nocciola",
+    "nomi": {
+      "inglese": "hazelnut",
+      "regionali": []
+    },
+    "sinonimi": [
+      "nocciole"
+    ],
+    "categoria": "frutta-secca-semi",
+    "descrizione": "Seme tondo dal gusto intenso.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": [
+      9,
+      10
+    ]
+  },
+  {
+    "id": "zucca-semi",
+    "nome": "Semi di zucca",
+    "nomi": {
+      "inglese": "pumpkin seeds",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "frutta-secca-semi",
+    "descrizione": "Semi verdi, buoni tostati.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "papavero",
+    "nome": "Semi di papavero",
+    "nomi": {
+      "inglese": "poppy seeds",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "frutta-secca-semi",
+    "descrizione": "Semi minuscoli e croccanti.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "champignon",
+    "nome": "Champignon",
+    "nomi": {
+      "inglese": "button mushrooms",
+      "regionali": []
+    },
+    "sinonimi": [
+      "prataioli"
+    ],
+    "categoria": "funghi",
+    "descrizione": "Funghi coltivati dal gusto delicato.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": null
+  },
+  {
+    "id": "shiitake",
+    "nome": "Shiitake",
+    "nomi": {
+      "inglese": "shiitake",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "funghi",
+    "descrizione": "Funghi giapponesi dal gusto intenso.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "pollo",
+    "nome": "Pollo",
+    "nomi": {
+      "inglese": "chicken",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "carne",
+    "descrizione": "Carne bianca; va sempre cotta fino al centro.",
+    "conservazione": "In frigorifero, nella parte più fredda, uno o due giorni; oppure in freezer.",
+    "stagionalita": null
+  },
+  {
+    "id": "maiale",
+    "nome": "Maiale",
+    "nomi": {
+      "inglese": "pork",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "carne",
+    "descrizione": "Carne rosa e saporita.",
+    "conservazione": "In frigorifero, nella parte più fredda, uno o due giorni; oppure in freezer.",
+    "stagionalita": null
+  },
+  {
+    "id": "agnello",
+    "nome": "Agnello",
+    "nomi": {
+      "inglese": "lamb",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "carne",
+    "descrizione": "Carne dal gusto deciso.",
+    "conservazione": "In frigorifero, nella parte più fredda, uno o due giorni; oppure in freezer.",
+    "stagionalita": [
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "id": "merluzzo",
+    "nome": "Merluzzo",
+    "nomi": {
+      "inglese": "cod",
+      "regionali": []
+    },
+    "sinonimi": [
+      "baccalà"
+    ],
+    "categoria": "pesce",
+    "descrizione": "Pesce bianco dalle carni a scaglie.",
+    "conservazione": "In frigorifero, nella parte più fredda, al massimo un giorno; oppure in freezer.",
+    "stagionalita": null
+  },
+  {
+    "id": "salmone",
+    "nome": "Salmone",
+    "nomi": {
+      "inglese": "salmon",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "pesce",
+    "descrizione": "Pesce grasso dalla carne rosa.",
+    "conservazione": "In frigorifero, nella parte più fredda, al massimo un giorno; oppure in freezer.",
+    "stagionalita": null
+  },
+  {
+    "id": "tonno",
+    "nome": "Tonno",
+    "nomi": {
+      "inglese": "tuna",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "pesce",
+    "descrizione": "Pesce grande dalla carne compatta.",
+    "conservazione": "Chiuso in dispensa; dopo l’apertura in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "acciuga",
+    "nome": "Acciuga",
+    "nomi": {
+      "inglese": "anchovy",
+      "regionali": []
+    },
+    "sinonimi": [
+      "acciughe",
+      "alici"
+    ],
+    "categoria": "pesce",
+    "descrizione": "Pesce piccolo e saporito, spesso sotto sale.",
+    "conservazione": "Chiuso in dispensa; dopo l’apertura in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "gambero",
+    "nome": "Gambero",
+    "nomi": {
+      "inglese": "shrimp",
+      "regionali": []
+    },
+    "sinonimi": [
+      "gamberi"
+    ],
+    "categoria": "pesce",
+    "descrizione": "Crostaceo dal gusto dolce.",
+    "conservazione": "In frigorifero, nella parte più fredda, al massimo un giorno; oppure in freezer.",
+    "stagionalita": null
+  },
+  {
+    "id": "cozza",
+    "nome": "Cozza",
+    "nomi": {
+      "inglese": "mussel",
+      "regionali": []
+    },
+    "sinonimi": [
+      "cozze"
+    ],
+    "categoria": "pesce",
+    "descrizione": "Mollusco con guscio nero, da cuocere vivo.",
+    "conservazione": "In frigorifero, nella parte più fredda, al massimo un giorno; oppure in freezer.",
+    "stagionalita": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "aringa",
+    "nome": "Aringa",
+    "nomi": {
+      "inglese": "herring",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "pesce",
+    "descrizione": "Pesce azzurro dei mari del Nord.",
+    "conservazione": "In frigorifero, nella parte più fredda, al massimo un giorno; oppure in freezer.",
+    "stagionalita": null
+  },
+  {
+    "id": "bonito",
+    "nome": "Katsuobushi",
+    "nomi": {
+      "inglese": "bonito flakes",
+      "originale": "鰹節",
+      "regionali": []
+    },
+    "sinonimi": [
+      "tonnetto essiccato"
+    ],
+    "categoria": "pesce",
+    "descrizione": "Scaglie di pesce essiccato e affumicato, base del brodo dashi.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "kombu",
+    "nome": "Kombu",
+    "nomi": {
+      "inglese": "kelp",
+      "originale": "昆布",
+      "regionali": []
+    },
+    "sinonimi": [
+      "alga kombu"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Alga spessa e sapida per i brodi.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "nori",
+    "nome": "Nori",
+    "nomi": {
+      "inglese": "nori",
+      "originale": "海苔",
+      "regionali": []
+    },
+    "sinonimi": [
+      "alga nori"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Alga in fogli sottili, usata per gli onigiri.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "latte-vaccino",
+    "nome": "Latte vaccino",
+    "nomi": {
+      "inglese": "cow milk",
+      "regionali": []
+    },
+    "sinonimi": [
+      "latte"
+    ],
+    "categoria": "latticini",
+    "descrizione": "Latte di mucca, base di creme e salse.",
+    "conservazione": "In frigorifero, ben chiuso; rispetta la data sulla confezione.",
+    "stagionalita": null
+  },
+  {
+    "id": "burro",
+    "nome": "Burro",
+    "nomi": {
+      "inglese": "butter",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "oli-grassi",
+    "descrizione": "Grasso del latte, dolce e profumato.",
+    "conservazione": "In frigorifero, ben chiuso; rispetta la data sulla confezione.",
+    "stagionalita": null
+  },
+  {
+    "id": "yogurt",
+    "nome": "Yogurt",
+    "nomi": {
+      "inglese": "yogurt",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "latticini",
+    "descrizione": "Latte fermentato, acidulo e cremoso.",
+    "conservazione": "In frigorifero, ben chiuso; rispetta la data sulla confezione.",
+    "stagionalita": null
+  },
+  {
+    "id": "parmigiano",
+    "nome": "Parmigiano Reggiano",
+    "nomi": {
+      "inglese": "Parmesan",
+      "regionali": []
+    },
+    "sinonimi": [
+      "grana",
+      "formaggio"
+    ],
+    "categoria": "latticini",
+    "descrizione": "Formaggio stagionato a pasta dura.",
+    "conservazione": "In frigorifero, ben chiuso; rispetta la data sulla confezione.",
+    "stagionalita": null
+  },
+  {
+    "id": "pecorino",
+    "nome": "Pecorino romano",
+    "nomi": {
+      "inglese": "pecorino",
+      "regionali": []
+    },
+    "sinonimi": [
+      "formaggio"
+    ],
+    "categoria": "latticini",
+    "descrizione": "Formaggio di pecora stagionato e salato.",
+    "conservazione": "In frigorifero, ben chiuso; rispetta la data sulla confezione.",
+    "stagionalita": null
+  },
+  {
+    "id": "mozzarella",
+    "nome": "Mozzarella",
+    "nomi": {
+      "inglese": "mozzarella",
+      "regionali": []
+    },
+    "sinonimi": [
+      "formaggio"
+    ],
+    "categoria": "latticini",
+    "descrizione": "Formaggio fresco a pasta filata.",
+    "conservazione": "In frigorifero, ben chiuso; rispetta la data sulla confezione.",
+    "stagionalita": null
+  },
+  {
+    "id": "feta",
+    "nome": "Feta",
+    "nomi": {
+      "inglese": "feta",
+      "originale": "φέτα",
+      "regionali": []
+    },
+    "sinonimi": [
+      "formaggio"
+    ],
+    "categoria": "latticini",
+    "descrizione": "Formaggio greco in salamoia.",
+    "conservazione": "In frigorifero, ben chiuso; rispetta la data sulla confezione.",
+    "stagionalita": null
+  },
+  {
+    "id": "ricotta",
+    "nome": "Ricotta",
+    "nomi": {
+      "inglese": "ricotta",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "latticini",
+    "descrizione": "Latticino fresco e delicato.",
+    "conservazione": "In frigorifero, ben chiuso; rispetta la data sulla confezione.",
+    "stagionalita": null
+  },
+  {
+    "id": "groviera",
+    "nome": "Gruyère",
+    "nomi": {
+      "inglese": "Gruyère",
+      "regionali": []
+    },
+    "sinonimi": [
+      "groviera",
+      "formaggio"
+    ],
+    "categoria": "latticini",
+    "descrizione": "Formaggio svizzero che fonde bene.",
+    "conservazione": "In frigorifero, ben chiuso; rispetta la data sulla confezione.",
+    "stagionalita": null
+  },
+  {
+    "id": "cheddar",
+    "nome": "Cheddar",
+    "nomi": {
+      "inglese": "cheddar",
+      "regionali": []
+    },
+    "sinonimi": [
+      "formaggio"
+    ],
+    "categoria": "latticini",
+    "descrizione": "Formaggio inglese a pasta compatta.",
+    "conservazione": "In frigorifero, ben chiuso; rispetta la data sulla confezione.",
+    "stagionalita": null
+  },
+  {
+    "id": "paneer",
+    "nome": "Paneer",
+    "nomi": {
+      "inglese": "paneer",
+      "originale": "पनीर",
+      "regionali": []
+    },
+    "sinonimi": [
+      "formaggio fresco indiano"
+    ],
+    "categoria": "latticini",
+    "descrizione": "Formaggio fresco che in cottura non fonde.",
+    "conservazione": "In frigorifero, ben chiuso; rispetta la data sulla confezione.",
+    "stagionalita": null
+  },
+  {
+    "id": "formaggio-spalmabile",
+    "nome": "Formaggio spalmabile",
+    "nomi": {
+      "inglese": "cream cheese",
+      "regionali": []
+    },
+    "sinonimi": [
+      "formaggio cremoso"
+    ],
+    "categoria": "latticini",
+    "descrizione": "Formaggio fresco e cremoso.",
+    "conservazione": "In frigorifero, ben chiuso; rispetta la data sulla confezione.",
+    "stagionalita": null
+  },
+  {
+    "id": "mascarpone",
+    "nome": "Mascarpone",
+    "nomi": {
+      "inglese": "mascarpone",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "latticini",
+    "descrizione": "Crema densa di panna.",
+    "conservazione": "In frigorifero, ben chiuso; rispetta la data sulla confezione.",
+    "stagionalita": null
+  },
+  {
+    "id": "soia-bevanda",
+    "nome": "Bevanda di soia",
+    "nomi": {
+      "inglese": "soy drink",
+      "regionali": []
+    },
+    "sinonimi": [
+      "latte di soia"
+    ],
+    "categoria": "bevande-vegetali",
+    "descrizione": "Bevanda ottenuta dai semi di soia.",
+    "conservazione": "In frigorifero, ben chiuso; rispetta la data sulla confezione.",
+    "stagionalita": null
+  },
+  {
+    "id": "avena",
+    "nome": "Avena",
+    "nomi": {
+      "inglese": "oats",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "cereali",
+    "descrizione": "Cereale morbido, in fiocchi o farina.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "quinoa",
+    "nome": "Quinoa",
+    "nomi": {
+      "inglese": "quinoa",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "cereali",
+    "descrizione": "Semi andini da cuocere come un cereale.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "farro",
+    "nome": "Farro",
+    "nomi": {
+      "inglese": "farro",
+      "regionali": []
+    },
+    "sinonimi": [
+      "spelta"
+    ],
+    "categoria": "cereali",
+    "descrizione": "Frumento antico dal chicco sodo.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "orzo",
+    "nome": "Orzo",
+    "nomi": {
+      "inglese": "barley",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "cereali",
+    "descrizione": "Cereale dal chicco morbido.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "miglio",
+    "nome": "Miglio",
+    "nomi": {
+      "inglese": "millet",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "cereali",
+    "descrizione": "Cereale in piccoli chicchi gialli.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "grano-saraceno",
+    "nome": "Grano saraceno",
+    "nomi": {
+      "inglese": "buckwheat",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "farine-amidi",
+    "descrizione": "Seme dal gusto rustico, anche in farina.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "ceci-farina",
+    "nome": "Farina di ceci",
+    "nomi": {
+      "inglese": "chickpea flour",
+      "regionali": []
+    },
+    "sinonimi": [
+      "besan"
+    ],
+    "categoria": "farine-amidi",
+    "descrizione": "Farina gialla di ceci macinati.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "teff",
+    "nome": "Teff",
+    "nomi": {
+      "inglese": "teff",
+      "originale": "ጤፍ",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "farine-amidi",
+    "descrizione": "Cereale etiope dai semi minuscoli.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "lievito-chimico",
+    "nome": "Lievito per dolci",
+    "nomi": {
+      "inglese": "baking powder",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "acqua-sale-lieviti",
+    "descrizione": "Polvere che fa gonfiare in cottura.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "burro-cacao",
+    "nome": "Cacao",
+    "nomi": {
+      "inglese": "cocoa",
+      "regionali": []
+    },
+    "sinonimi": [
+      "cioccolato"
+    ],
+    "categoria": "dolcificanti",
+    "descrizione": "Semi tostati, in polvere o in tavolette.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "miele",
+    "nome": "Miele",
+    "nomi": {
+      "inglese": "honey",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "dolcificanti",
+    "descrizione": "Dolce naturale delle api.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "vaniglia",
+    "nome": "Vaniglia",
+    "nomi": {
+      "inglese": "vanilla",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "spezie",
+    "descrizione": "Baccello profumato per i dolci.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "cannella",
+    "nome": "Cannella",
+    "nomi": {
+      "inglese": "cinnamon",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "spezie",
+    "descrizione": "Corteccia dolce e calda.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "curcuma",
+    "nome": "Curcuma",
+    "nomi": {
+      "inglese": "turmeric",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "spezie",
+    "descrizione": "Radice gialla dal gusto terroso.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "coriandolo",
+    "nome": "Coriandolo",
+    "nomi": {
+      "inglese": "coriander",
+      "regionali": []
+    },
+    "sinonimi": [
+      "cilantro"
+    ],
+    "categoria": "spezie",
+    "descrizione": "Se ne usano i semi come spezia e le foglie come erba.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "cardamomo",
+    "nome": "Cardamomo",
+    "nomi": {
+      "inglese": "cardamom",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "spezie",
+    "descrizione": "Baccelli dal profumo fresco e agrumato.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "garofano",
+    "nome": "Chiodi di garofano",
+    "nomi": {
+      "inglese": "cloves",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "spezie",
+    "descrizione": "Boccioli secchi molto aromatici.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "noce-moscata",
+    "nome": "Noce moscata",
+    "nomi": {
+      "inglese": "nutmeg",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "spezie",
+    "descrizione": "Seme da grattugiare al momento.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "pepe",
+    "nome": "Pepe",
+    "nomi": {
+      "inglese": "pepper",
+      "regionali": []
+    },
+    "sinonimi": [
+      "pepe nero"
+    ],
+    "categoria": "spezie",
+    "descrizione": "Bacche piccanti e profumate.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "paprica",
+    "nome": "Paprica",
+    "nomi": {
+      "inglese": "paprika",
+      "regionali": []
+    },
+    "sinonimi": [
+      "pimentón",
+      "paprika"
+    ],
+    "categoria": "spezie",
+    "descrizione": "Polvere di peperoni secchi, dolce o affumicata.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "zafferano",
+    "nome": "Zafferano",
+    "nomi": {
+      "inglese": "saffron",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "spezie",
+    "descrizione": "Stimmi rossi che colorano di giallo.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "fieno-greco",
+    "nome": "Fieno greco",
+    "nomi": {
+      "inglese": "fenugreek",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "spezie",
+    "descrizione": "Semi amarognoli usati nei curry.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "senape",
+    "nome": "Senape",
+    "nomi": {
+      "inglese": "mustard",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "spezie",
+    "descrizione": "Semi piccanti, interi o in salsa.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "garam-masala",
+    "nome": "Garam masala",
+    "nomi": {
+      "inglese": "garam masala",
+      "originale": "गरम मसाला",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "spezie",
+    "descrizione": "Miscela indiana di spezie calde.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "curry",
+    "nome": "Curry in polvere",
+    "nomi": {
+      "inglese": "curry powder",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "spezie",
+    "descrizione": "Miscela di spezie nata in epoca coloniale.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "berbere",
+    "nome": "Berberé",
+    "nomi": {
+      "inglese": "berbere",
+      "originale": "በርበሬ",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "spezie",
+    "descrizione": "Miscela etiope piccante di peperoncino e spezie.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "sommacco",
+    "nome": "Sommacco",
+    "nomi": {
+      "inglese": "sumac",
+      "originale": "سماق",
+      "regionali": []
+    },
+    "sinonimi": [
+      "sumac"
+    ],
+    "categoria": "spezie",
+    "descrizione": "Bacche rosse macinate, dal gusto acido.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "zaatar",
+    "nome": "Za’atar",
+    "nomi": {
+      "inglese": "za’atar",
+      "originale": "زعتر",
+      "regionali": []
+    },
+    "sinonimi": [
+      "zatar"
+    ],
+    "categoria": "spezie",
+    "descrizione": "Miscela di erbe, sommacco e sesamo.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "cinque-spezie",
+    "nome": "Cinque spezie",
+    "nomi": {
+      "inglese": "five-spice",
+      "originale": "五香粉",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "spezie",
+    "descrizione": "Miscela cinese con anice stellato e cannella.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "anice-stellato",
+    "nome": "Anice stellato",
+    "nomi": {
+      "inglese": "star anise",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "spezie",
+    "descrizione": "Stella profumata di liquirizia.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "semi-finocchio",
+    "nome": "Semi di finocchio",
+    "nomi": {
+      "inglese": "fennel seeds",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "spezie",
+    "descrizione": "Semi dal profumo di anice.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "alloro",
+    "nome": "Alloro",
+    "nomi": {
+      "inglese": "bay leaf",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "erbe",
+    "descrizione": "Foglie aromatiche da togliere prima di servire.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "origano",
+    "nome": "Origano",
+    "nomi": {
+      "inglese": "oregano",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "erbe",
+    "descrizione": "Erba mediterranea, più intensa da secca.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "timo",
+    "nome": "Timo",
+    "nomi": {
+      "inglese": "thyme",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "erbe",
+    "descrizione": "Erba dal profumo secco e resinoso.",
+    "conservazione": "In frigorifero, con i gambi avvolti in carta umida.",
+    "stagionalita": null
+  },
+  {
+    "id": "basilico",
+    "nome": "Basilico",
+    "nomi": {
+      "inglese": "basil",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "erbe",
+    "descrizione": "Erba tenera e profumata, da aggiungere alla fine.",
+    "conservazione": "In frigorifero, con i gambi avvolti in carta umida.",
+    "stagionalita": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "menta",
+    "nome": "Menta",
+    "nomi": {
+      "inglese": "mint",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "erbe",
+    "descrizione": "Erba fresca per piatti e bevande.",
+    "conservazione": "In frigorifero, con i gambi avvolti in carta umida.",
+    "stagionalita": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "id": "aneto",
+    "nome": "Aneto",
+    "nomi": {
+      "inglese": "dill",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "erbe",
+    "descrizione": "Erba piumosa tipica del Nord e dell’Est.",
+    "conservazione": "In frigorifero, con i gambi avvolti in carta umida.",
+    "stagionalita": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "erba-cipollina",
+    "nome": "Erba cipollina",
+    "nomi": {
+      "inglese": "chives",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "erbe",
+    "descrizione": "Fili verdi dal gusto di cipolla.",
+    "conservazione": "In frigorifero, con i gambi avvolti in carta umida.",
+    "stagionalita": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "id": "salvia",
+    "nome": "Salvia",
+    "nomi": {
+      "inglese": "sage",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "erbe",
+    "descrizione": "Foglie vellutate e profumate.",
+    "conservazione": "In frigorifero, con i gambi avvolti in carta umida.",
+    "stagionalita": null
+  },
+  {
+    "id": "citronella",
+    "nome": "Citronella",
+    "nomi": {
+      "inglese": "lemongrass",
+      "regionali": []
+    },
+    "sinonimi": [
+      "lemongrass"
+    ],
+    "categoria": "erbe",
+    "descrizione": "Gambo dal profumo di limone.",
+    "conservazione": "In frigorifero, nel cassetto delle verdure.",
+    "stagionalita": null
+  },
+  {
+    "id": "maggiorana",
+    "nome": "Maggiorana",
+    "nomi": {
+      "inglese": "marjoram",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "erbe",
+    "descrizione": "Erba delicata, simile all’origano.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "lime-kaffir",
+    "nome": "Foglie di lime kaffir",
+    "nomi": {
+      "inglese": "makrut lime leaves",
+      "originale": "ใบมะกรูด",
+      "regionali": []
+    },
+    "sinonimi": [
+      "makrut",
+      "combava"
+    ],
+    "categoria": "erbe",
+    "descrizione": "Foglie molto profumate della cucina thailandese.",
+    "conservazione": "In freezer.",
+    "stagionalita": null
+  },
+  {
+    "id": "aceto",
+    "nome": "Aceto",
+    "nomi": {
+      "inglese": "vinegar",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "condimenti",
+    "descrizione": "Liquido acido per condire.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "pesce-salsa",
+    "nome": "Salsa di pesce",
+    "nomi": {
+      "inglese": "fish sauce",
+      "originale": "nước mắm",
+      "regionali": []
+    },
+    "sinonimi": [
+      "nam pla",
+      "nuoc mam"
+    ],
+    "categoria": "fermentati",
+    "descrizione": "Liquido salato di pesce fermentato.",
+    "conservazione": "Chiuso in dispensa; dopo l’apertura in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "ostriche-salsa",
+    "nome": "Salsa di ostriche",
+    "nomi": {
+      "inglese": "oyster sauce",
+      "originale": "蚝油",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "condimenti",
+    "descrizione": "Salsa densa, salata e dolce.",
+    "conservazione": "Chiuso in dispensa; dopo l’apertura in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "miso",
+    "nome": "Miso",
+    "nomi": {
+      "inglese": "miso",
+      "originale": "味噌",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "fermentati",
+    "descrizione": "Pasta giapponese di soia fermentata.",
+    "conservazione": "Chiuso in dispensa; dopo l’apertura in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "gochujang",
+    "nome": "Gochujang",
+    "nomi": {
+      "inglese": "gochujang",
+      "originale": "고추장",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "fermentati",
+    "descrizione": "Pasta coreana di peperoncino e soia fermentata.",
+    "conservazione": "Chiuso in dispensa; dopo l’apertura in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "gochugaru",
+    "nome": "Gochugaru",
+    "nomi": {
+      "inglese": "gochugaru",
+      "originale": "고춧가루",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "spezie",
+    "descrizione": "Peperoncino coreano in fiocchi.",
+    "conservazione": "In un barattolo chiuso, lontano da luce e calore.",
+    "stagionalita": null
+  },
+  {
+    "id": "mirin",
+    "nome": "Mirin",
+    "nomi": {
+      "inglese": "mirin",
+      "originale": "みりん",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "condimenti",
+    "descrizione": "Vino dolce di riso per cucinare.",
+    "conservazione": "Chiuso in dispensa; dopo l’apertura in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "vino",
+    "nome": "Vino",
+    "nomi": {
+      "inglese": "wine",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "condimenti",
+    "descrizione": "Uva fermentata; in cottura dà acidità.",
+    "conservazione": "Chiuso in dispensa; dopo l’apertura in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "curry-verde",
+    "nome": "Pasta di curry verde",
+    "nomi": {
+      "inglese": "green curry paste",
+      "originale": "พริกแกงเขียวหวาน",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "condimenti",
+    "descrizione": "Pasta thailandese di erbe e peperoncini.",
+    "conservazione": "Chiuso in dispensa; dopo l’apertura in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "brodo",
+    "nome": "Brodo",
+    "nomi": {
+      "inglese": "stock",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "condimenti",
+    "descrizione": "Liquido saporito di verdure o carne.",
+    "conservazione": "Chiuso in dispensa; dopo l’apertura in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "harissa",
+    "nome": "Harissa",
+    "nomi": {
+      "inglese": "harissa",
+      "originale": "هريسة",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "condimenti",
+    "descrizione": "Pasta nordafricana di peperoncino e spezie.",
+    "conservazione": "Chiuso in dispensa; dopo l’apertura in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "limone-confit",
+    "nome": "Limone sotto sale",
+    "nomi": {
+      "inglese": "preserved lemon",
+      "originale": "حامض مصيّر",
+      "regionali": []
+    },
+    "sinonimi": [
+      "limone confit"
+    ],
+    "categoria": "condimenti",
+    "descrizione": "Limone conservato nel sale, da comprare pronto.",
+    "conservazione": "Chiuso in dispensa; dopo l’apertura in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "arachide-olio",
+    "nome": "Olio di arachidi",
+    "nomi": {
+      "inglese": "peanut oil",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "oli-grassi",
+    "descrizione": "Olio adatto a friggere.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "palma-olio",
+    "nome": "Olio di palma rosso",
+    "nomi": {
+      "inglese": "red palm oil",
+      "regionali": []
+    },
+    "sinonimi": [
+      "dendê"
+    ],
+    "categoria": "oli-grassi",
+    "descrizione": "Olio denso e arancione dell’Africa e del Brasile.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "strutto",
+    "nome": "Strutto",
+    "nomi": {
+      "inglese": "lard",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "oli-grassi",
+    "descrizione": "Grasso di maiale per impasti e fritture.",
+    "conservazione": "In frigorifero, ben chiuso; rispetta la data sulla confezione.",
+    "stagionalita": null
+  },
+  {
+    "id": "te",
+    "nome": "Tè",
+    "nomi": {
+      "inglese": "tea",
+      "originale": "茶",
+      "regionali": []
+    },
+    "sinonimi": [
+      "tè verde",
+      "tè nero"
+    ],
+    "categoria": "condimenti",
+    "descrizione": "Foglie da infondere in acqua calda.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "caffe",
+    "nome": "Caffè",
+    "nomi": {
+      "inglese": "coffee",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "condimenti",
+    "descrizione": "Semi tostati e macinati.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "ibisco",
+    "nome": "Ibisco",
+    "nomi": {
+      "inglese": "hibiscus",
+      "regionali": []
+    },
+    "sinonimi": [
+      "karkadè",
+      "bissap"
+    ],
+    "categoria": "condimenti",
+    "descrizione": "Fiori rossi e aciduli per bevande.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "gelatina",
+    "nome": "Gelatina",
+    "nomi": {
+      "inglese": "gelatin",
+      "regionali": []
+    },
+    "sinonimi": [
+      "colla di pesce"
+    ],
+    "categoria": "condimenti",
+    "descrizione": "Addensante di origine animale.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "fiori-arancio",
+    "nome": "Acqua di fiori d’arancio",
+    "nomi": {
+      "inglese": "orange blossom water",
+      "originale": "ماء زهر",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "condimenti",
+    "descrizione": "Acqua profumata per dolci.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "savoiardi",
+    "nome": "Savoiardi",
+    "nomi": {
+      "inglese": "ladyfingers",
+      "regionali": []
+    },
+    "sinonimi": [
+      "biscotti"
+    ],
+    "categoria": "cereali",
+    "descrizione": "Biscotti leggeri e porosi.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "worcester",
+    "nome": "Salsa Worcestershire",
+    "nomi": {
+      "inglese": "Worcestershire sauce",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "condimenti",
+    "descrizione": "Salsa inglese acida e speziata.",
+    "conservazione": "Chiuso in dispensa; dopo l’apertura in frigorifero.",
+    "stagionalita": null
   }
 ]

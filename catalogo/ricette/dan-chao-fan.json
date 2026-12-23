@@ -1,0 +1,250 @@
+{
+  "id": "dan-chao-fan",
+  "nome": "Riso saltato all’uovo",
+  "nomeOriginale": {
+    "lingua": "zh",
+    "testo": "蛋炒饭",
+    "traslitterazione": "dàn chǎo fàn"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Il modo migliore di usare il riso avanzato e freddo: chicchi asciutti, uovo e cipollotto.",
+  "portate": [
+    "primo",
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 2,
+  "tempi": {
+    "preparazione": 6,
+    "cottura": 9,
+    "attesa": 0,
+    "totale": 15
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "saltatura"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Cina"
+    }
+  ],
+  "cucine": [
+    "cina"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "riso",
+          "forma": "riso-cotto",
+          "testoOriginale": "450 g di riso bianco cotto e freddo, freddo di frigorifero",
+          "quantita": 450,
+          "unita": "g",
+          "preparazione": "freddo di frigorifero",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 450,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "3 uova",
+          "quantita": 3,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "olio",
+          "forma": "olio-di-girasole",
+          "testoOriginale": "35 ml di olio di girasole",
+          "quantita": 35,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 35,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipollotto",
+          "forma": "cipollotto-fresco",
+          "testoOriginale": "40 g di cipollotti, a rondelle",
+          "quantita": 40,
+          "unita": "g",
+          "preparazione": "a rondelle",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "piselli",
+          "forma": "piselli-surgelati",
+          "testoOriginale": "80 g di piselli surgelati, scongelati",
+          "quantita": 80,
+          "unita": "g",
+          "preparazione": "scongelati",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 80,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "3 g di sale fino",
+          "quantita": 3,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 3,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "salsa",
+          "forma": "salsa-di-soia-chiara",
+          "testoOriginale": "10 ml di salsa di soia chiara",
+          "quantita": 10,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pepe",
+          "forma": "pepe-bianco",
+          "testoOriginale": "¼ cucchiaino di pepe bianco",
+          "quantita": 0.25,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "sgrana-il-riso",
+      "titolo": "Sgrana il riso",
+      "fase": "preparazione",
+      "testo": "Separa {{riso}} di riso con le mani bagnate. Sbatti {{uova}}. Affetta {{cipollotto}} di cipollotti.",
+      "ingredienti": [
+        "riso",
+        "uova",
+        "cipollotto"
+      ],
+      "durata": {
+        "minuti": 6,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Nessun grumo di riso."
+    },
+    {
+      "id": "rapprendi-le-uova",
+      "titolo": "Rapprendi le uova",
+      "fase": "cottura",
+      "testo": "Scalda {{olio}} di olio in una padella molto calda e versa le uova.",
+      "ingredienti": [
+        "olio",
+        "uova"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "tecnica": "saltatura",
+      "attrezzatura": [
+        "Wok o padella larga"
+      ],
+      "risultato": "Sono rapprese per metà."
+    },
+    {
+      "id": "salta-il-riso",
+      "titolo": "Salta il riso",
+      "fase": "cottura",
+      "testo": "Aggiungi subito il riso e schiaccialo con la spatola. Unisci {{piselli}} di piselli, {{sale}} di sale e {{pepe}} di pepe. Alla fine versa {{salsa}} di salsa di soia sul bordo.",
+      "ingredienti": [
+        "piselli",
+        "sale",
+        "pepe",
+        "salsa",
+        "riso"
+      ],
+      "durata": {
+        "minuti": 6,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "I chicchi saltano separati e l’uovo è asciutto."
+    },
+    {
+      "id": "completa",
+      "titolo": "Completa",
+      "fase": "cottura",
+      "testo": "Aggiungi i cipollotti e mescola ancora per un attimo.",
+      "ingredienti": [
+        "cipollotto"
+      ],
+      "durata": {
+        "minuti": 1,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Sono verdi e croccanti."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Più di 2 porzioni per volta raffreddano la padella: cuoci a turni.",
+  "note": [],
+  "sicurezza": [
+    "Usa riso raffreddato in fretta e tenuto in frigorifero non più di un giorno, poi riscaldalo finché fuma."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "ciotola:#b5281c:#f6e7c0|riso#fff3d6/#f3e0b0*160|macchie#ffce3a*11@.8|palline#5aa845*13@.45|anelli#3f8f3b*13@.5"
+}

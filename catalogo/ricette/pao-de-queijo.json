@@ -1,0 +1,237 @@
+{
+  "id": "pao-de-queijo",
+  "nome": "Panini al formaggio",
+  "nomeOriginale": {
+    "lingua": "pt",
+    "testo": "Pão de queijo"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Bocconi di amido di manioca e formaggio, croccanti fuori ed elastici dentro.",
+  "portate": [
+    "snack",
+    "pane_e_forno"
+  ],
+  "sottocategorie": [],
+  "porzioni": 6,
+  "tempi": {
+    "preparazione": 17,
+    "cottura": 27,
+    "attesa": 15,
+    "totale": 59
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "forno"
+  ],
+  "origini": [
+    {
+      "continente": "America",
+      "paese": "Brasile",
+      "regione": "Minas Gerais"
+    }
+  ],
+  "cucine": [
+    "brasile"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "latte",
+          "forma": "latte-intero",
+          "testoOriginale": "200 ml di latte intero",
+          "quantita": 200,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-di-girasole",
+          "testoOriginale": "80 ml di olio di girasole",
+          "quantita": 80,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 80,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "5 g di sale fino",
+          "quantita": 5,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 5,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "amido",
+          "forma": "amido-di-manioca",
+          "testoOriginale": "350 g di amido di manioca",
+          "quantita": 350,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 350,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "2 uova",
+          "quantita": 2,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "parmigiano",
+          "forma": "parmigiano-grattugiato",
+          "testoOriginale": "180 g di Parmigiano Reggiano, grattugiato",
+          "quantita": 180,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 180,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "scalda-i-liquidi",
+      "titolo": "Scalda i liquidi",
+      "fase": "cottura",
+      "testo": "Porta a bollore {{latte}} di latte, {{olio}} di olio e {{sale}} di sale.",
+      "ingredienti": [
+        "latte",
+        "olio",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Pentolino"
+      ],
+      "risultato": "Il latte sale nel pentolino."
+    },
+    {
+      "id": "scotta-lamido",
+      "titolo": "Scotta l’amido",
+      "fase": "preparazione",
+      "testo": "Versa il liquido bollente su {{amido}} di amido e mescola con un cucchiaio.",
+      "ingredienti": [
+        "amido",
+        "latte"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Massa granulosa e appiccicosa."
+    },
+    {
+      "id": "fai-intiepidire",
+      "titolo": "Fai intiepidire",
+      "fase": "preparazione",
+      "testo": "Aspetta che l’impasto sia appena tiepido, altrimenti cuoce le uova.",
+      "ingredienti": [
+        "amido"
+      ],
+      "durata": {
+        "minuti": 15,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "Si può toccare senza scottarsi."
+    },
+    {
+      "id": "impasta-e-forma",
+      "titolo": "Impasta e forma",
+      "fase": "preparazione",
+      "testo": "Unisci {{uova}} e {{parmigiano}} di formaggio. Con le mani unte forma palline da circa 4 cm.",
+      "ingredienti": [
+        "uova",
+        "parmigiano"
+      ],
+      "durata": {
+        "minuti": 12,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Impasto morbido e un po’ appiccicoso."
+    },
+    {
+      "id": "inforna",
+      "titolo": "Inforna",
+      "fase": "cottura",
+      "testo": "Disponi le palline distanziate su carta da forno.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 22,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 190,
+        "dove": "forno"
+      },
+      "tecnica": "forno",
+      "attrezzatura": [
+        "Teglia"
+      ],
+      "risultato": "Gonfie, dorate e con piccole crepe."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Le palline crude si congelano: cuocile da congelate con qualche minuto in più.",
+  "note": [
+    "In Brasile si usa il formaggio Minas stagionato: qui c’è il Parmigiano, più facile da trovare."
+  ],
+  "sicurezza": [
+    "L’impasto contiene uova crude: non assaggiarlo prima della cottura."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "teglia:#5a6166:#7a8388|palline#e5a83c/#f7d98a*14@2|punti#a86a1c*34"
+}

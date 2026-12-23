@@ -1,0 +1,288 @@
+{
+  "id": "pollo-alla-cacciatora",
+  "nome": "Pollo alla cacciatora",
+  "nomeOriginale": null,
+  "nomiAlternativi": [],
+  "descrizione": "Pollo rosolato e poi cotto piano con pomodoro, olive e rosmarino.",
+  "portate": [
+    "secondo"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 12,
+    "cottura": 53,
+    "attesa": 0,
+    "totale": 65
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "padella",
+    "brasatura"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Italia"
+    }
+  ],
+  "cucine": [
+    "italia"
+  ],
+  "notaOrigine": "Ogni zona ha la sua versione, con o senza pomodoro.",
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "cosce",
+          "forma": "cosce-di-pollo-disossate",
+          "testoOriginale": "700 g di sovracosce di pollo disossate, senza pelle, crude, a pezzi grandi",
+          "quantita": 700,
+          "unita": "g",
+          "preparazione": "a pezzi grandi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 700,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "6 g di sale fino",
+          "quantita": 6,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 6,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "35 ml di olio extravergine di oliva",
+          "quantita": 35,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 35,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "120 g di cipolla, sbucciata, affettata",
+          "quantita": 120,
+          "unita": "g",
+          "preparazione": "affettata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 120,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "carote",
+          "forma": "carote-crude",
+          "testoOriginale": "80 g di carote, a rondelle",
+          "quantita": 80,
+          "unita": "g",
+          "preparazione": "a rondelle",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 80,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "2 spicchi di aglio",
+          "quantita": 2,
+          "unita": "spicchio",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "vino",
+          "forma": "vino-rosso",
+          "testoOriginale": "120 ml di vino rosso",
+          "quantita": 120,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 120,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pomodori",
+          "forma": "pomodori-pelati",
+          "testoOriginale": "400 g di pomodori pelati in scatola",
+          "quantita": 400,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olive",
+          "forma": "olive-nere",
+          "testoOriginale": "60 g di olive nere, denocciolate",
+          "quantita": 60,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "rosmarino",
+          "forma": "rosmarino-fresco",
+          "testoOriginale": "4 g di rosmarino fresco",
+          "quantita": 4,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 4,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "prepara-carne-e",
+      "titolo": "Prepara carne e verdure",
+      "fase": "preparazione",
+      "testo": "Sala {{cosce}} di pollo con {{sale}} di sale. Affetta {{cipolla}} di cipolla e {{carote}} di carote.",
+      "ingredienti": [
+        "cosce",
+        "sale",
+        "cipolla",
+        "carote"
+      ],
+      "durata": {
+        "minuti": 12,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Pezzi di pollo asciutti e di misura simile."
+    },
+    {
+      "id": "rosola-il-pollo",
+      "titolo": "Rosola il pollo",
+      "fase": "cottura",
+      "testo": "Scalda {{olio}} di olio e rosola il pollo senza muoverlo troppo.",
+      "ingredienti": [
+        "olio",
+        "cosce"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Casseruola larga"
+      ],
+      "risultato": "La superficie è ben dorata, l’interno è ancora crudo."
+    },
+    {
+      "id": "aggiungi-verdure-e",
+      "titolo": "Aggiungi verdure e vino",
+      "fase": "cottura",
+      "testo": "Unisci cipolla, carote e {{aglio}} di aglio. Quando sono morbide versa {{vino}} di vino e fallo evaporare.",
+      "ingredienti": [
+        "aglio",
+        "vino",
+        "cipolla",
+        "carote"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Non si sente più l’odore pungente del vino."
+    },
+    {
+      "id": "cuoci-coperto",
+      "titolo": "Cuoci coperto",
+      "fase": "cottura",
+      "testo": "Aggiungi {{pomodori}} di pelati, {{olive}} di olive e {{rosmarino}} di rosmarino. Copri e cuoci a fuoco basso.",
+      "ingredienti": [
+        "pomodori",
+        "olive",
+        "rosmarino",
+        "cosce"
+      ],
+      "durata": {
+        "minuti": 35,
+        "attesa": false
+      },
+      "tecnica": "brasatura",
+      "temperatura": {
+        "gradi": 75,
+        "dove": "cuore"
+      },
+      "attrezzatura": [],
+      "risultato": "La carne si divide con la forchetta e il centro è ad almeno 75 °C."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Se raddoppi, rosola il pollo in due volte: troppi pezzi insieme lessano invece di dorare.",
+  "note": [],
+  "sicurezza": [
+    "Cuoci il pollo finché il centro raggiunge almeno 75 °C.",
+    "Non lavare il pollo crudo e pulisci bene coltello e tagliere."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "padella:#2f3437:#b8401f|salsa#c04a22|pezzi#d99a55/#b86f2f*9@1.5|dischi#f08a24*9@.55|palline#2c2433*9@.7|foglie#4d7a3a*8"
+}

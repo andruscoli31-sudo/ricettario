@@ -1,0 +1,291 @@
+{
+  "id": "ratatouille",
+  "nome": "Ratatouille",
+  "nomeOriginale": {
+    "lingua": "fr",
+    "testo": "Ratatouille niçoise"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Verdure estive cotte una alla volta e poi insieme, così ognuna conserva il suo gusto.",
+  "portate": [
+    "contorno",
+    "secondo"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 20,
+    "cottura": 53,
+    "attesa": 0,
+    "totale": 73
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "padella",
+    "stufatura"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Francia",
+      "regione": "Provenza-Alpi-Costa Azzurra",
+      "localita": "Nizza"
+    }
+  ],
+  "cucine": [
+    "francia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "melanzane",
+          "forma": "melanzane-crude",
+          "testoOriginale": "350 g di melanzane, a cubi",
+          "quantita": 350,
+          "unita": "g",
+          "preparazione": "a cubi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 350,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "zucchine",
+          "forma": "zucchine-crude",
+          "testoOriginale": "350 g di zucchine, a cubi",
+          "quantita": 350,
+          "unita": "g",
+          "preparazione": "a cubi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 350,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "peperone",
+          "forma": "peperone-rosso",
+          "testoOriginale": "250 g di peperone rosso, a quadrati",
+          "quantita": 250,
+          "unita": "g",
+          "preparazione": "a quadrati",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "150 g di cipolla, sbucciata, affettata",
+          "quantita": 150,
+          "unita": "g",
+          "preparazione": "affettata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "3 spicchi di aglio",
+          "quantita": 3,
+          "unita": "spicchio",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "pomodori",
+          "forma": "pomodori-freschi",
+          "testoOriginale": "500 g di pomodori maturi, a pezzi",
+          "quantita": 500,
+          "unita": "g",
+          "preparazione": "a pezzi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 500,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "70 ml di olio extravergine di oliva",
+          "quantita": 70,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 70,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "timo",
+          "forma": "timo-fresco",
+          "testoOriginale": "1 cucchiaino di timo fresco",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "7 g di sale fino",
+          "quantita": 7,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 7,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "basilico",
+          "forma": "basilico-fresco",
+          "testoOriginale": "10 g di basilico fresco",
+          "quantita": 10,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "taglia-le-verdure",
+      "titolo": "Taglia le verdure",
+      "fase": "preparazione",
+      "testo": "Taglia a pezzi di 2 cm {{melanzane}} di melanzane, {{zucchine}} di zucchine, {{peperone}} di peperone, {{pomodori}} di pomodori. Affetta {{cipolla}} di cipolla.",
+      "ingredienti": [
+        "melanzane",
+        "zucchine",
+        "peperone",
+        "pomodori",
+        "cipolla"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Quattro mucchi separati."
+    },
+    {
+      "id": "rosola-separatamente",
+      "titolo": "Rosola separatamente",
+      "fase": "cottura",
+      "testo": "Con {{olio|0.7}} di olio rosola prima le melanzane, poi le zucchine. Mettile da parte.",
+      "ingredienti": [
+        "olio",
+        "melanzane",
+        "zucchine"
+      ],
+      "durata": {
+        "minuti": 18,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella larga"
+      ],
+      "risultato": "Sono dorate fuori e ancora sode."
+    },
+    {
+      "id": "fai-la-base",
+      "titolo": "Fai la base",
+      "fase": "cottura",
+      "testo": "Cuoci cipolla e peperone con {{olio|0.3}} di olio. Unisci {{aglio}} di aglio, i pomodori, {{timo}} di timo e {{sale}} di sale.",
+      "ingredienti": [
+        "olio",
+        "aglio",
+        "timo",
+        "sale",
+        "cipolla",
+        "peperone",
+        "pomodori"
+      ],
+      "durata": {
+        "minuti": 15,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "I pomodori si sono disfatti."
+    },
+    {
+      "id": "cuoci-insieme",
+      "titolo": "Cuoci insieme",
+      "fase": "cottura",
+      "testo": "Rimetti melanzane e zucchine, copri in parte e cuoci piano. Alla fine aggiungi {{basilico}} di basilico.",
+      "ingredienti": [
+        "basilico",
+        "melanzane",
+        "zucchine"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": false
+      },
+      "tecnica": "stufatura",
+      "attrezzatura": [],
+      "risultato": "Verdure morbide ma riconoscibili, poco liquido sul fondo."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Se raddoppi, rosola in più volte: le verdure ammassate bollono.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma entro 3 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "pentola:#24506e:#c8502a|salsa#cc5a2e|cubi#5b2a5a/#e8d3a0*11|cubi#6fae45/#e3f0b8*11|cubi#d9302c*9|foglie#2f7d32*8"
+}

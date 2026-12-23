@@ -1,0 +1,246 @@
+{
+  "id": "spaghetti-aglio-olio",
+  "nome": "Spaghetti aglio, olio e peperoncino",
+  "nomeOriginale": null,
+  "nomiAlternativi": [],
+  "descrizione": "Tre ingredienti e un po’ di acqua di cottura: tutto sta nel non bruciare l’aglio.",
+  "portate": [
+    "primo"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 8,
+    "cottura": 18,
+    "attesa": 0,
+    "totale": 26
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "bollitura",
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Italia",
+      "regione": "Campania",
+      "localita": "Napoli"
+    }
+  ],
+  "cucine": [
+    "italia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "spaghetti",
+          "forma": "spaghetti-secchi",
+          "testoOriginale": "320 g di spaghetti secchi",
+          "quantita": 320,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 320,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "3 l di acqua, per la pasta",
+          "quantita": 3,
+          "unita": "l",
+          "preparazione": "per la pasta",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "quotaConsumata": {
+            "valore": 0.0,
+            "nota": "Si scola dopo la cottura"
+          },
+          "normalizzata": {
+            "valore": 3000,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "30 g di sale fino, per l’acqua",
+          "quantita": 30,
+          "unita": "g",
+          "preparazione": "per l’acqua",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "quotaConsumata": {
+            "valore": 0.14,
+            "nota": "Stima: la pasta trattiene circa un settimo dell’acqua salata"
+          },
+          "normalizzata": {
+            "valore": 30,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Regola il sale sulla quantità di acqua: circa 10 g per litro."
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "4 spicchi di aglio, a fettine sottili",
+          "quantita": 4,
+          "unita": "spicchio",
+          "preparazione": "a fettine sottili",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "peperoncino",
+          "forma": "peperoncino-secco",
+          "testoOriginale": "2 peperoncini secchi, sbriciolati",
+          "quantita": 2,
+          "unita": "pezzo",
+          "preparazione": "sbriciolati",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "70 ml di olio extravergine di oliva",
+          "quantita": 70,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 70,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "prezzemolo",
+          "forma": "prezzemolo-fresco",
+          "testoOriginale": "15 g di prezzemolo fresco, tritato",
+          "quantita": 15,
+          "unita": "g",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "prepara-gli-aromi",
+      "titolo": "Prepara gli aromi",
+      "fase": "preparazione",
+      "testo": "Porta a bollore {{acqua}} di acqua. Intanto affetta {{aglio}} di aglio, sbriciola {{peperoncino}} e trita {{prezzemolo}} di prezzemolo.",
+      "ingredienti": [
+        "acqua",
+        "aglio",
+        "peperoncino",
+        "prezzemolo"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Tutto è pronto prima di buttare la pasta."
+    },
+    {
+      "id": "scalda-piano-laglio",
+      "titolo": "Scalda piano l’aglio",
+      "fase": "cottura",
+      "testo": "Metti {{olio}} di olio, l’aglio e il peperoncino in una padella larga ancora fredda. Scalda a fuoco basso.",
+      "ingredienti": [
+        "olio",
+        "aglio",
+        "peperoncino"
+      ],
+      "durata": {
+        "minuti": 6,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella larga"
+      ],
+      "risultato": "L’aglio è appena dorato e profuma. Se scurisce diventa amaro: ricomincia."
+    },
+    {
+      "id": "lessa-la-pasta",
+      "titolo": "Lessa la pasta",
+      "fase": "cottura",
+      "testo": "Sala l’acqua con {{sale}} di sale e cuoci {{spaghetti}} di spaghetti. Fermati 2 minuti prima del tempo indicato sulla confezione. Tieni da parte una tazza di acqua di cottura.",
+      "ingredienti": [
+        "sale",
+        "spaghetti",
+        "acqua"
+      ],
+      "durata": {
+        "minuti": 9,
+        "attesa": false
+      },
+      "tecnica": "bollitura",
+      "attrezzatura": [
+        "Pentola capiente"
+      ],
+      "risultato": "Il centro degli spaghetti è ancora sodo."
+    },
+    {
+      "id": "salta-in-padella",
+      "titolo": "Salta in padella",
+      "fase": "cottura",
+      "testo": "Passa gli spaghetti nella padella con un mestolo di acqua di cottura. Mescola a fuoco vivace, poi spegni e unisci il prezzemolo.",
+      "ingredienti": [
+        "spaghetti",
+        "olio",
+        "prezzemolo"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Olio e acqua formano una crema lucida che avvolge la pasta."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Per più di 4 persone usa due padelle: la pasta ammassata si incolla invece di saltare.",
+  "note": [],
+  "sicurezza": [],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "piatto:#e9dfcd:#fff|pasta#f0cf7e*26|punti#c5281c*16|foglie#3c8a3a*12|fette#fff3cf*7@.5"
+}

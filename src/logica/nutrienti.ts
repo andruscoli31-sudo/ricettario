@@ -98,7 +98,7 @@ export function calcolaNutrienti(
   return {
     ricetta: totali,
     porzione: dividi(ricetta.porzioni),
-    per100g: ricetta.resa ? dividi(ricetta.resa / 100) : null,
+    per100g: ricetta.resa ? dividi(ricetta.resa.grammi / 100) : null,
     affidabilita: incompleta ? 'incompleta' : simili.size || stimate.size || aPiacere.size ? 'stimata' : 'buona',
     motivi: motivi.length ? motivi : ['Tutti gli ingredienti hanno un peso dichiarato e una corrispondenza esatta nella fonte'],
   }

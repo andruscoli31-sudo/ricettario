@@ -53,17 +53,17 @@ async function interroga(parametri: Record<string, string>, larghezza: number) {
 
 const elenco: Record<string, unknown> = {}
 if (process.argv[2] === 'cerca') {
-  for (const [ricetta, testo] of Object.entries(richieste.cerca)) {
+  for (const [ricetta, testo] of Object.entries(richieste.cerca)) try {
     const trovate = await interroga(testo.startsWith('Category:')
       ? { generator: 'categorymembers', gcmtitle: testo, gcmtype: 'file', gcmlimit: '50' }
       : { generator: 'search', gsrnamespace: '6', gsrlimit: '30', gsrsearch: testo }, 330)
     console.log(ricetta, 'trovate', trovate.length, [...new Set(trovate.map((f) => `${f.tipo} ${f.licenza}`))].join('; '))
     const adatte = trovate
-      .filter((f) => f.tipo === 'image/jpeg' && f.larghezza >= 1400 && LICENZE.test(f.licenza)).slice(0, 21)
+      .filter((f) => f.tipo === 'image/jpeg' && f.larghezza >= 1400 && LICENZE.test(f.licenza)).slice(0, 7)
     for (const [n, f] of adatte.entries()) writeFileSync(join(USCITA, `${ricetta}-${n}.jpg`), Buffer.from(await (await prendi(f.miniatura)).arrayBuffer()))
     elenco[ricetta] = adatte
     console.log(ricetta, adatte.length)
-  }
+  } catch (e) { console.log(ricetta, 'errore', String(e)) }
 } else {
   for (const [ricetta, titolo] of Object.entries(richieste.scarica)) {
     const [f] = await interroga({ titles: titolo }, 1600)

@@ -1,0 +1,176 @@
+{
+  "id": "lassi-al-mango",
+  "nome": "Lassi al mango",
+  "nomeOriginale": {
+    "lingua": "hi",
+    "testo": "आम की लस्सी",
+    "traslitterazione": "ām kī lassī"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Yogurt e mango frullati, con un pizzico di cardamomo.",
+  "portate": [
+    "bevanda"
+  ],
+  "sottocategorie": [],
+  "porzioni": 2,
+  "tempi": {
+    "preparazione": 8,
+    "cottura": 0,
+    "attesa": 0,
+    "totale": 8
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "a_crudo"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "India",
+      "regione": "Punjab"
+    }
+  ],
+  "cucine": [
+    "india"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "mango",
+          "forma": "mango-fresco",
+          "testoOriginale": "300 g di mango maturo, polpa",
+          "quantita": 300,
+          "unita": "g",
+          "preparazione": "polpa",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 300,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "yogurt",
+          "forma": "yogurt-bianco",
+          "testoOriginale": "250 g di yogurt bianco intero",
+          "quantita": 250,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "latte",
+          "forma": "latte-intero",
+          "testoOriginale": "100 ml di latte intero, freddo",
+          "quantita": 100,
+          "unita": "ml",
+          "preparazione": "freddo",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "zucchero",
+          "forma": "zucchero-semolato",
+          "testoOriginale": "15 g di zucchero semolato",
+          "quantita": 15,
+          "unita": "g",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cardamomo",
+          "forma": "cardamomo-macinato",
+          "testoOriginale": "¼ cucchiaino di cardamomo macinato",
+          "quantita": 0.25,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "prepara-il-mango",
+      "titolo": "Prepara il mango",
+      "fase": "preparazione",
+      "testo": "Sbuccia il mango e taglia {{mango}} di polpa a pezzi.",
+      "ingredienti": [
+        "mango"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Polpa morbida e senza fili."
+    },
+    {
+      "id": "frulla",
+      "titolo": "Frulla",
+      "fase": "assemblaggio",
+      "testo": "Frulla il mango con {{yogurt}} di yogurt, {{latte}} di latte, {{zucchero}} di zucchero e {{cardamomo}} di cardamomo. Servi freddo.",
+      "ingredienti": [
+        "yogurt",
+        "latte",
+        "zucchero",
+        "cardamomo",
+        "mango"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "tecnica": "a_crudo",
+      "attrezzatura": [
+        "Frullatore"
+      ],
+      "risultato": "Liscio e denso, ma si beve."
+    }
+  ],
+  "resa": {
+    "grammi": 669,
+    "origine": "somma_ingredienti"
+  },
+  "notaPorzioni": "Regola lo zucchero dopo aver assaggiato: dipende da quanto è maturo il mango.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma in giornata."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "bicchiere:#fff0cc:#ffb52e|ricciolo#ffd983@.6|cubi#ff9a1a*7@.5|punti#5a7a2a*16|foglie#3c9a4a*3"
+}

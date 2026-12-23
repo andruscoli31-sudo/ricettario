@@ -1,0 +1,317 @@
+{
+  "id": "paella-de-verduras",
+  "nome": "Paella di verdure",
+  "nomeOriginale": {
+    "lingua": "es",
+    "testo": "Paella de verduras"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Riso in uno strato sottile, senza mai mescolare, finché sul fondo si forma una crosticina.",
+  "portate": [
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 15,
+    "cottura": 32,
+    "attesa": 5,
+    "totale": 52
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "padella",
+    "bollitura"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Spagna",
+      "regione": "Comunità Valenciana"
+    }
+  ],
+  "cucine": [
+    "spagna"
+  ],
+  "notaOrigine": "La paella valenciana tradizionale ha pollo, coniglio e fagioli: questa è una versione di sole verdure.",
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "peperone",
+          "forma": "peperone-rosso",
+          "testoOriginale": "200 g di peperone rosso, a strisce",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "a strisce",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "fagiolini",
+          "forma": "fagiolini-crudi",
+          "testoOriginale": "200 g di fagiolini, a pezzi",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "a pezzi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "carciofi",
+          "forma": "carciofi-crudi",
+          "testoOriginale": "150 g di carciofi, puliti, a spicchi",
+          "quantita": 150,
+          "unita": "g",
+          "preparazione": "a spicchi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "60 ml di olio extravergine di oliva",
+          "quantita": 60,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "2 spicchi di aglio, tritati",
+          "quantita": 2,
+          "unita": "spicchio",
+          "preparazione": "tritati",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "pomodori",
+          "forma": "pomodori-freschi",
+          "testoOriginale": "200 g di pomodori maturi, grattugiati",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "grattugiati",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "paprica",
+          "forma": "paprica-affumicata",
+          "testoOriginale": "1 cucchiaino di paprica affumicata",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "zafferano",
+          "forma": "zafferano-pistilli",
+          "testoOriginale": "0,2 g di zafferano",
+          "quantita": 0.2,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 0.2,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "brodo",
+          "forma": "brodo-vegetale",
+          "testoOriginale": "1 l di brodo vegetale, caldo",
+          "quantita": 1,
+          "unita": "l",
+          "preparazione": "caldo",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 1000,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "5 g di sale fino",
+          "quantita": 5,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 5,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "riso",
+          "forma": "riso-bomba",
+          "testoOriginale": "320 g di riso bomba, crudo",
+          "quantita": 320,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 320,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "limone",
+          "forma": "limone-fresco",
+          "testoOriginale": "1 limone, a spicchi",
+          "quantita": 1,
+          "unita": "pezzo",
+          "preparazione": "a spicchi",
+          "ruolo": "facoltativo",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "prepara-le-verdure",
+      "titolo": "Prepara le verdure",
+      "fase": "preparazione",
+      "testo": "Taglia {{peperone}} di peperone, {{fagiolini}} di fagiolini e {{carciofi}} di carciofi. Sciogli {{zafferano}} di zafferano in {{brodo}} di brodo caldo.",
+      "ingredienti": [
+        "peperone",
+        "fagiolini",
+        "carciofi",
+        "zafferano",
+        "brodo"
+      ],
+      "durata": {
+        "minuti": 15,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Pezzi simili e brodo giallo."
+    },
+    {
+      "id": "rosola",
+      "titolo": "Rosola",
+      "fase": "cottura",
+      "testo": "Scalda {{olio}} di olio e cuoci le verdure con {{sale}} di sale. Quando prendono colore spostale sul bordo e cuoci al centro {{aglio}} di aglio e {{pomodori}} di pomodoro.",
+      "ingredienti": [
+        "olio",
+        "sale",
+        "aglio",
+        "pomodori",
+        "peperone",
+        "fagiolini",
+        "carciofi"
+      ],
+      "durata": {
+        "minuti": 12,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella larga da 34 cm"
+      ],
+      "risultato": "Il pomodoro è scuro e quasi asciutto."
+    },
+    {
+      "id": "cuoci-il-riso",
+      "titolo": "Cuoci il riso",
+      "fase": "cottura",
+      "testo": "Aggiungi {{paprica}} di paprica e {{riso}} di riso, mescola una volta sola e versa il brodo. Cuoci 8 minuti a fuoco vivo e poi 12 a fuoco basso, senza mescolare.",
+      "ingredienti": [
+        "paprica",
+        "riso",
+        "brodo"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": false
+      },
+      "tecnica": "bollitura",
+      "attrezzatura": [],
+      "risultato": "Il liquido è assorbito e senti un leggero crepitio sul fondo."
+    },
+    {
+      "id": "fai-riposare",
+      "titolo": "Fai riposare",
+      "fase": "assemblaggio",
+      "testo": "Copri con un canovaccio pulito. Servi con {{limone}}.",
+      "ingredienti": [
+        "limone"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "I chicchi sono asciutti e separati."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Lo strato di riso deve restare alto circa 2 cm: per più persone serve una padella più larga, non più profonda.",
+  "note": [],
+  "sicurezza": [],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "padella:#30363a:#eab02c|riso#f3c13a/#e8a820*120|strisce#d8342a*12|strisce#4c9a3c*11|spicchi#ffe45c*4"
+}

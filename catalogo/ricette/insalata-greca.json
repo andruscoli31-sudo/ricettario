@@ -1,0 +1,258 @@
+{
+  "id": "insalata-greca",
+  "nome": "Insalata greca",
+  "nomeOriginale": {
+    "lingua": "el",
+    "testo": "Χωριάτικη σαλάτα",
+    "traslitterazione": "Choriátiki saláta"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Pomodori, cetrioli e feta a fetta intera, con molto olio e origano.",
+  "portate": [
+    "insalata",
+    "contorno"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 15,
+    "cottura": 0,
+    "attesa": 0,
+    "totale": 15
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "a_crudo"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Grecia"
+    }
+  ],
+  "cucine": [
+    "grecia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "pomodori",
+          "forma": "pomodori-freschi",
+          "testoOriginale": "600 g di pomodori maturi, a spicchi",
+          "quantita": 600,
+          "unita": "g",
+          "preparazione": "a spicchi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 600,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cetrioli",
+          "forma": "cetrioli-crudi",
+          "testoOriginale": "300 g di cetrioli, a rondelle spesse",
+          "quantita": 300,
+          "unita": "g",
+          "preparazione": "a rondelle spesse",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 300,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "peperone",
+          "forma": "peperone-verde",
+          "testoOriginale": "120 g di peperone verde, ad anelli",
+          "quantita": 120,
+          "unita": "g",
+          "preparazione": "ad anelli",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 120,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-rossa",
+          "testoOriginale": "80 g di cipolla rossa, sbucciata, a fette sottili",
+          "quantita": 80,
+          "unita": "g",
+          "preparazione": "a fette sottili",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 80,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olive",
+          "forma": "olive-nere",
+          "testoOriginale": "80 g di olive nere, denocciolate",
+          "quantita": 80,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 80,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "2 g di sale fino",
+          "quantita": 2,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 2,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "feta",
+          "forma": "feta",
+          "testoOriginale": "200 g di feta, in una fetta sola",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "in una fetta sola",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "origano",
+          "forma": "origano-secco",
+          "testoOriginale": "1 cucchiaino di origano secco",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "60 ml di olio extravergine di oliva",
+          "quantita": 60,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aceto",
+          "forma": "aceto-di-vino-rosso",
+          "testoOriginale": "10 ml di aceto di vino rosso",
+          "quantita": 10,
+          "unita": "ml",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "taglia-le-verdure",
+      "titolo": "Taglia le verdure",
+      "fase": "preparazione",
+      "testo": "Taglia {{pomodori}} di pomodori, {{cetrioli}} di cetrioli, {{peperone}} di peperone e {{cipolla}} di cipolla.",
+      "ingredienti": [
+        "pomodori",
+        "cetrioli",
+        "peperone",
+        "cipolla"
+      ],
+      "durata": {
+        "minuti": 12,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Pezzi grandi, che restano croccanti."
+    },
+    {
+      "id": "condisci",
+      "titolo": "Condisci",
+      "fase": "assemblaggio",
+      "testo": "Mescola le verdure con {{olive}} di olive, {{sale}} di sale e {{aceto}} di aceto. Appoggia sopra {{feta}} di feta, poi versa {{olio}} di olio e {{origano}} di origano.",
+      "ingredienti": [
+        "olive",
+        "sale",
+        "aceto",
+        "feta",
+        "olio",
+        "origano",
+        "pomodori",
+        "cetrioli"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "tecnica": "a_crudo",
+      "attrezzatura": [],
+      "risultato": "I pomodori cominciano a rilasciare il loro succo."
+    }
+  ],
+  "resa": {
+    "grammi": 1448,
+    "origine": "somma_ingredienti"
+  },
+  "notaPorzioni": "Condisci solo la quantità che servi subito: le verdure salate perdono acqua.",
+  "note": [],
+  "sicurezza": [
+    "Consuma in giornata. Conserva in frigorifero."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "ciotola:#2f6db0:#f4f8fb|spicchi#e2382c*9|dischi#8cc152/#e4f3c4*9|anelli#3f9a45*5@1.5|anelli#a14a8a*6@1.2|palline#2c2433*9@.75|cubi#ffffff*6@1"
+}

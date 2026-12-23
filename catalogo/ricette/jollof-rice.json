@@ -1,0 +1,301 @@
+{
+  "id": "jollof-rice",
+  "nome": "Riso jollof",
+  "nomeOriginale": {
+    "lingua": "en",
+    "testo": "Jollof rice"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Riso cotto dentro una salsa di pomodoro, peperone e peperoncino, fino a diventare rosso e affumicato.",
+  "portate": [
+    "primo",
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 6,
+  "tempi": {
+    "preparazione": 12,
+    "cottura": 46,
+    "attesa": 8,
+    "totale": 66
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "padella",
+    "bollitura"
+  ],
+  "origini": [
+    {
+      "continente": "Africa",
+      "areaCulturale": "Africa occidentale"
+    }
+  ],
+  "cucine": [
+    "africa-occidentale"
+  ],
+  "notaOrigine": "Nigeria, Ghana e Senegal se lo contendono; il nome rimanda al popolo wolof.",
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "pomodori",
+          "forma": "pomodori-pelati",
+          "testoOriginale": "400 g di pomodori pelati in scatola",
+          "quantita": 400,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "peperone",
+          "forma": "peperone-rosso",
+          "testoOriginale": "250 g di peperone rosso",
+          "quantita": 250,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "peperoncino",
+          "forma": "peperoncino-fresco",
+          "testoOriginale": "15 g di peperoncino rosso fresco",
+          "quantita": 15,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "200 g di cipolla, sbucciata",
+          "quantita": 200,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-di-arachidi",
+          "testoOriginale": "60 ml di olio di arachidi",
+          "quantita": 60,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "concentrato",
+          "forma": "concentrato-di-pomodoro",
+          "testoOriginale": "70 g di concentrato di pomodoro",
+          "quantita": 70,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 70,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "curry",
+          "forma": "curry-in-polvere",
+          "testoOriginale": "2 cucchiaini di curry in polvere",
+          "quantita": 2,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "timo",
+          "forma": "timo-secco",
+          "testoOriginale": "1 cucchiaino di timo secco",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "riso",
+          "forma": "riso-basmati",
+          "testoOriginale": "450 g di riso basmati, crudo, sciacquato",
+          "quantita": 450,
+          "unita": "g",
+          "preparazione": "sciacquato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 450,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "brodo",
+          "forma": "brodo-di-pollo",
+          "testoOriginale": "650 ml di brodo di pollo",
+          "quantita": 650,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 650,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "8 g di sale fino",
+          "quantita": 8,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 8,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "frulla-la-base",
+      "titolo": "Frulla la base",
+      "fase": "preparazione",
+      "testo": "Frulla {{pomodori}} di pelati, {{peperone}} di peperone, {{peperoncino}} di peperoncino e metà di {{cipolla}} di cipolla. Affetta l’altra metà.",
+      "ingredienti": [
+        "pomodori",
+        "peperone",
+        "peperoncino",
+        "cipolla"
+      ],
+      "durata": {
+        "minuti": 12,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Frullatore"
+      ],
+      "risultato": "Salsa liscia e rossa."
+    },
+    {
+      "id": "riduci-la-salsa",
+      "titolo": "Riduci la salsa",
+      "fase": "cottura",
+      "testo": "Rosola la cipolla affettata in {{olio}} di olio. Unisci {{concentrato}} di concentrato, poi la salsa frullata, {{curry}} di curry e {{timo}} di timo.",
+      "ingredienti": [
+        "olio",
+        "concentrato",
+        "curry",
+        "timo",
+        "cipolla",
+        "pomodori",
+        "peperone",
+        "peperoncino"
+      ],
+      "durata": {
+        "minuti": 18,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Pentola pesante"
+      ],
+      "risultato": "L’olio affiora e la salsa è scura."
+    },
+    {
+      "id": "cuoci-il-riso",
+      "titolo": "Cuoci il riso",
+      "fase": "cottura",
+      "testo": "Aggiungi {{riso}} di riso, {{brodo}} di brodo e {{sale}} di sale. Copri bene e cuoci a fuoco minimo.",
+      "ingredienti": [
+        "riso",
+        "brodo",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 28,
+        "attesa": false
+      },
+      "tecnica": "bollitura",
+      "attrezzatura": [],
+      "risultato": "Il liquido è assorbito e sul fondo c’è una crosticina."
+    },
+    {
+      "id": "riposa-e-sgrana",
+      "titolo": "Riposa e sgrana",
+      "fase": "assemblaggio",
+      "testo": "Lascia coperto, poi sgrana con la forchetta.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 8,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "Chicchi separati e rossi."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Con dosi doppie usa una pentola larga: in una stretta il riso sotto si spappola.",
+  "note": [],
+  "sicurezza": [
+    "Metti gli avanzi in frigorifero entro un’ora e riscaldali finché fumano."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "ciotola:#1f5c3a:#d9582a|riso#e2602c/#f0863c*180|cubi#c0281c*9@.5|anelli#f6e2c0*6|foglie#3c8a3a*7"
+}

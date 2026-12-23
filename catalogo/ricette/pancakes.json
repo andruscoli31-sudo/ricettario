@@ -1,0 +1,279 @@
+{
+  "id": "pancakes",
+  "nome": "Pancake",
+  "nomeOriginale": {
+    "lingua": "en",
+    "testo": "Pancakes"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Alti e soffici grazie al latticello, impilati con mirtilli e burro.",
+  "portate": [
+    "dolce",
+    "snack"
+  ],
+  "sottocategorie": [
+    "Colazione"
+  ],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 10,
+    "cottura": 16,
+    "attesa": 10,
+    "totale": 36
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "America",
+      "paese": "Stati Uniti"
+    }
+  ],
+  "cucine": [
+    "stati-uniti"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "farina",
+          "forma": "farina-00",
+          "testoOriginale": "220 g di farina di frumento tipo 00",
+          "quantita": 220,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 220,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "lievito",
+          "forma": "lievito-per-dolci",
+          "testoOriginale": "8 g di lievito per dolci",
+          "quantita": 8,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 8,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Pesalo con precisione: in eccesso lascia un retrogusto."
+        },
+        {
+          "id": "bicarbonato",
+          "forma": "bicarbonato-di-sodio",
+          "testoOriginale": "½ cucchiaino di bicarbonato di sodio",
+          "quantita": 0.5,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Pesalo con precisione: in eccesso lascia un retrogusto."
+        },
+        {
+          "id": "zucchero",
+          "forma": "zucchero-semolato",
+          "testoOriginale": "25 g di zucchero semolato",
+          "quantita": 25,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 25,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "2 g di sale fino",
+          "quantita": 2,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 2,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "latticello",
+          "forma": "latticello",
+          "testoOriginale": "360 ml di latticello",
+          "quantita": 360,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 360,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "2 uova",
+          "quantita": 2,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "burro",
+          "forma": "burro-dolce",
+          "testoOriginale": "45 g di burro, fuso",
+          "quantita": 45,
+          "unita": "g",
+          "preparazione": "fuso",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 45,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "mirtilli",
+          "forma": "mirtilli-freschi",
+          "testoOriginale": "150 g di mirtilli",
+          "quantita": 150,
+          "unita": "g",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "miele",
+          "forma": "miele",
+          "testoOriginale": "3 cucchiai di miele, per servire",
+          "quantita": 3,
+          "unita": "cucchiaio",
+          "preparazione": "per servire",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "fai-la-pastella",
+      "titolo": "Fai la pastella",
+      "fase": "preparazione",
+      "testo": "Mescola {{farina}} di farina, {{lievito}} di lievito, {{bicarbonato}} di bicarbonato, {{zucchero}} di zucchero e {{sale}} di sale. A parte sbatti {{latticello}} di latticello, {{uova}} e {{burro|0.7}} di burro. Unisci i due composti con poche mescolate.",
+      "ingredienti": [
+        "farina",
+        "lievito",
+        "bicarbonato",
+        "zucchero",
+        "sale",
+        "latticello",
+        "uova",
+        "burro"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Due ciotole"
+      ],
+      "risultato": "Restano dei grumi: va bene così."
+    },
+    {
+      "id": "fai-riposare",
+      "titolo": "Fai riposare",
+      "fase": "preparazione",
+      "testo": "Lascia la pastella ferma.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 10,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "È gonfia e piena di bolle."
+    },
+    {
+      "id": "cuoci",
+      "titolo": "Cuoci",
+      "fase": "cottura",
+      "testo": "Ungi la padella con {{burro|0.3}} di burro. Versa un mestolino per volta e gira quando le bolle in superficie restano aperte.",
+      "ingredienti": [
+        "burro"
+      ],
+      "durata": {
+        "minuti": 16,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella antiaderente"
+      ],
+      "risultato": "Dorati, alti e asciutti al centro."
+    },
+    {
+      "id": "servi",
+      "titolo": "Servi",
+      "fase": "assemblaggio",
+      "testo": "Impila e completa con {{mirtilli}} di mirtilli e {{miele}} di miele.",
+      "ingredienti": [
+        "mirtilli",
+        "miele"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Caldi e soffici."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Tieni caldi i primi pancake in forno a 90 °C mentre cuoci gli altri.",
+  "note": [],
+  "sicurezza": [
+    "La pastella contiene uova crude: usala subito e non assaggiarla."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "piatto:#c9d8df:#ffffff|dischi#c9853a/#f0c57a*3@5|dischi#d79547/#f6d38f*1@4.6|palline#2f3f7a*13@.75|cubi#ffe89a*1@1.1|gocce#b8701c*9"
+}

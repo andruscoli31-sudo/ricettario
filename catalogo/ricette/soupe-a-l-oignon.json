@@ -1,0 +1,304 @@
+{
+  "id": "soupe-a-l-oignon",
+  "nome": "Zuppa di cipolle gratinata",
+  "nomeOriginale": {
+    "lingua": "fr",
+    "testo": "Soupe à l’oignon gratinée"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Cipolle dorate per quasi un’ora, brodo e una crosta di pane e formaggio.",
+  "portate": [
+    "primo"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 20,
+    "cottura": 76,
+    "attesa": 0,
+    "totale": 96
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "padella",
+    "bollitura",
+    "forno"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Francia",
+      "regione": "Île-de-France",
+      "localita": "Parigi"
+    }
+  ],
+  "cucine": [
+    "francia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "900 g di cipolla, sbucciata, a fette sottili",
+          "quantita": 900,
+          "unita": "g",
+          "preparazione": "a fette sottili",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 900,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "burro",
+          "forma": "burro-dolce",
+          "testoOriginale": "40 g di burro",
+          "quantita": 40,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "15 ml di olio extravergine di oliva",
+          "quantita": 15,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "4 g di sale fino",
+          "quantita": 4,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 4,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "farina",
+          "forma": "farina-00",
+          "testoOriginale": "15 g di farina di frumento tipo 00",
+          "quantita": 15,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "vino",
+          "forma": "vino-bianco",
+          "testoOriginale": "150 ml di vino bianco secco",
+          "quantita": 150,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "brodo",
+          "forma": "brodo-di-manzo",
+          "testoOriginale": "1 l di brodo di manzo",
+          "quantita": 1,
+          "unita": "l",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 1000,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "timo",
+          "forma": "timo-secco",
+          "testoOriginale": "½ cucchiaino di timo secco",
+          "quantita": 0.5,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "pane",
+          "forma": "pane-casereccio",
+          "testoOriginale": "160 g di pane casereccio, a fette",
+          "quantita": 160,
+          "unita": "g",
+          "preparazione": "a fette",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 160,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "gruyere",
+          "forma": "gruyere",
+          "testoOriginale": "140 g di Gruyère, grattugiato",
+          "quantita": 140,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 140,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "affetta-le-cipolle",
+      "titolo": "Affetta le cipolle",
+      "fase": "preparazione",
+      "testo": "Taglia {{cipolla}} di cipolle a fette sottili e regolari.",
+      "ingredienti": [
+        "cipolla"
+      ],
+      "durata": {
+        "minuti": 15,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Fette di pochi millimetri."
+    },
+    {
+      "id": "falle-caramellare",
+      "titolo": "Falle caramellare",
+      "fase": "cottura",
+      "testo": "Sciogli {{burro}} di burro con {{olio}} di olio, unisci cipolle e {{sale}} di sale. Cuoci a fuoco medio-basso mescolando spesso.",
+      "ingredienti": [
+        "burro",
+        "olio",
+        "sale",
+        "cipolla"
+      ],
+      "durata": {
+        "minuti": 45,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Casseruola pesante"
+      ],
+      "risultato": "Sono color ambra, dolci e ridotte a un quarto del volume."
+    },
+    {
+      "id": "aggiungi-il-brodo",
+      "titolo": "Aggiungi il brodo",
+      "fase": "cottura",
+      "testo": "Spolvera {{farina}} di farina, versa {{vino}} di vino e raschia il fondo. Unisci {{brodo}} di brodo e {{timo}} di timo, poi fai sobbollire.",
+      "ingredienti": [
+        "farina",
+        "vino",
+        "brodo",
+        "timo"
+      ],
+      "durata": {
+        "minuti": 25,
+        "attesa": false
+      },
+      "tecnica": "bollitura",
+      "attrezzatura": [],
+      "risultato": "Il brodo è scuro e leggermente legato."
+    },
+    {
+      "id": "componi",
+      "titolo": "Componi",
+      "fase": "assemblaggio",
+      "testo": "Tosta {{pane}} di pane. Dividi la zuppa in 4 ciotole da forno, appoggia il pane e copri con {{gruyere}} di Gruyère.",
+      "ingredienti": [
+        "pane",
+        "gruyere"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "4 ciotole resistenti al forno"
+      ],
+      "risultato": "Il pane copre tutta la superficie."
+    },
+    {
+      "id": "gratina",
+      "titolo": "Gratina",
+      "fase": "cottura",
+      "testo": "Metti sotto il grill caldo e controlla a vista.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 6,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 230,
+        "dove": "forno"
+      },
+      "tecnica": "forno",
+      "attrezzatura": [],
+      "risultato": "Il formaggio è fuso, con macchie brune."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Raddoppiando, le cipolle impiegano più tempo: usa due casseruole o prevedi 15 minuti in più.",
+  "note": [],
+  "sicurezza": [
+    "Le ciotole escono dal forno bollenti: usa le presine e avvisa chi è a tavola."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "ciotola:#5b3a26:#8a5428|salsa#8f5a2a|pezzi#e2b266/#c98a3c*7@1.8|scaglie#ffe08a*26|punti#7a3f14*14"
+}

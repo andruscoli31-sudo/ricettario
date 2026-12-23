@@ -208,8 +208,11 @@ export const Ricetta = z.object({
   cucine: z.array(Id).min(1),
   gruppi: z.array(z.object({ nome: Testo.nullable(), righe: z.array(RigaIngrediente).min(1) })).min(1),
   passaggi: z.array(Passaggio).min(1),
-  /** Peso del prodotto finito in g; null se nessuno l'ha pesato. */
-  resa: z.number().positive().nullable(),
+  /**
+   * Peso del prodotto finito in g. `somma_ingredienti` vale solo per ricette senza cottura né scarti,
+   * dove il peso finale è la somma degli ingredienti. Negli altri casi null finché nessuno lo pesa.
+   */
+  resa: z.object({ grammi: z.number().positive(), origine: z.enum(['pesata', 'somma_ingredienti']) }).nullable(),
   /** Avviso quando le porzioni cambiano molto (teglia, padella, tempi). */
   notaPorzioni: Testo,
   note: z.array(Testo).default([]),
@@ -224,6 +227,8 @@ export const Ricetta = z.object({
   stato: z.enum(['bozza', 'da_provare', 'provata']),
   creata: Data,
   immagine: Immagine.nullable(),
+  /** Illustrazione usata quando manca la foto; la sintassi è in src/comune/disegno.ts. */
+  disegno: Testo.optional(),
 })
 
 export type Categoria = z.infer<typeof Categoria>
@@ -247,7 +252,7 @@ export type Tecnica = (typeof TECNICHE)[number]
 /** Riga dell'indice: l'unica cosa caricata all'avvio. */
 export type VoceIndice = Pick<Ricetta,
   'id' | 'nome' | 'nomeOriginale' | 'nomiAlternativi' | 'descrizione' | 'portate' | 'cucine' |
-  'tempi' | 'difficolta' | 'tecniche' | 'porzioni' | 'stato' | 'immagine'> & {
+  'tempi' | 'difficolta' | 'tecniche' | 'porzioni' | 'stato' | 'immagine' | 'disegno'> & {
   /** Nomi di ingredienti e sinonimi, per la ricerca. */
   ingredienti: string[]
 }
