@@ -52,6 +52,7 @@ export function caricaCatalogo() {
   const idCategorie = new Set(categorie.map((c) => c.id))
   for (const b of basi) if (!idCategorie.has(b.categoria)) errori.push(`${b.id}: categoria sconosciuta "${b.categoria}"`)
 
+  const categoriaDi = new Map(basi.map((b) => [b.id, b.categoria]))
   const idBasi = new Set(basi.map((b) => b.id))
   const complete: Record<string, FormaCompleta> = {}
   for (const f of forme) {
@@ -62,7 +63,7 @@ export function caricaCatalogo() {
       if (!nutrienti) errori.push(`${f.id}: profilo ${f.collegamento.fonte}:${f.collegamento.idFonte} non trovato`)
       if (f.collegamento.corrispondenza !== 'esatta' && !f.collegamento.nota) errori.push(`${f.id}: spiega perché la corrispondenza è "${f.collegamento.corrispondenza}"`)
     } else avvisi.push(`${f.id}: nessun collegamento ai valori nutrizionali`)
-    complete[f.id] = { ...f, nutrienti }
+    complete[f.id] = { ...f, categoria: categoriaDi.get(f.base) ?? 'altro', nutrienti }
   }
 
   const idCucine = new Set(cucine.map((c) => c.id))
@@ -125,6 +126,7 @@ export function controllaRicetta(
     const dichiarato = t[k as keyof typeof parti]
     if (Math.abs(v - dichiarato) > Math.max(5, dichiarato * 0.2)) err(`${k}: dichiarati ${dichiarato} min, i passaggi ne sommano ${v}`)
   }
+  if (r.fonte.tipo === 'personale') err('una ricetta personale non può stare nel catalogo')
   if (r.fonte.tipo === 'licenza_aperta' && !r.fonte.link) err('una ricetta con licenza aperta richiede il link')
   if (r.disegno) try { leggiDisegno(r.disegno) } catch (e) { err((e as Error).message) }
   if (!r.sicurezza.length && r.tecniche.includes('frittura_profonda')) err('una frittura profonda richiede note di sicurezza')

@@ -86,7 +86,7 @@ Nessuna voce adatta: il valore resta assente, non zero.
 | alga nori tostata |  |
 | paneer | Paneer agli spinaci |
 | pasta di curry verde | Curry verde di pollo |
-| pasta doubanjiang | Mapo tofu |
+| doubanjiang, pasta piccante di fave | Mapo tofu |
 | pepe di Sichuan | Mapo tofu |
 | salsa di soia scura |  |
 | salvia fresca |  |

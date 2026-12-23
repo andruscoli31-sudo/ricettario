@@ -3,16 +3,26 @@ import { archivio, useArchivio, type Cottura } from '../dati/archivio.ts'
 import { useIndice } from '../dati/catalogo.ts'
 import { filtra } from '../logica/ricerca.ts'
 import { fattorePorzioni } from '../logica/porzioni.ts'
+import { voceDa } from '../logica/personale.ts'
 import { righeRicetta } from '../logica/testo.ts'
-import type { Portata, SchedaRicetta } from '../modello/schema.ts'
+import type { Portata, SchedaRicetta, VoceIndice } from '../modello/schema.ts'
 import { PORTATA } from './etichette.ts'
 import { sostituisci, urlRicetta, urlRicette } from './rotta.ts'
 
 const PORTATE_ORDINATE = Object.keys(PORTATA) as Portata[]
 
+/** Le ricette personali prima, poi il catalogo. */
+export function useTutteLeRicette(): VoceIndice[] {
+  const { ricette } = useIndice()
+  const mie = useArchivio(() => archivio.personali.orderBy('aggiornata').reverse().toArray())
+  return useMemo(() => (mie?.length ? [...mie.map((m) => voceDa(m.scheda)), ...ricette] : ricette), [mie, ricette])
+}
+
 /** Filtri tenuti nell'indirizzo: il tasto Indietro e i link li conservano. */
 export function useFiltri(parametri: URLSearchParams) {
-  const indice = useIndice()
+  const catalogo = useIndice()
+  const tutte = useTutteLeRicette()
+  const indice = useMemo(() => ({ ...catalogo, ricette: tutte }), [catalogo, tutte])
   const preferiti = usePreferiti()
   const chiave = parametri.toString()
   const valori = useMemo(() => {

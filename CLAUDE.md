@@ -19,6 +19,7 @@ PWA in italiano, pensata prima per il telefono: ricette, porzioni, valori nutriz
 ## Struttura
 
 - `catalogo/`: dati versionati (fonte di verità). `public/dati/` è generato: non modificarlo.
+- `src/modello/file.ts`: file ricevuti e copie, con Zod; si carica solo con `import()`.
 - `src/modello/schema.ts`: schema Zod. L'app ne importa solo i tipi, così Zod non finisce nel pacchetto.
 - `src/logica/`: funzioni pure, senza React, coperte da `test/`.
 - `src/dati/`: catalogo e dati personali (IndexedDB con Dexie).

@@ -1,8 +1,8 @@
 /** Navigazione con l'indirizzo dopo "#": funziona su GitHub Pages e senza rete. */
 import { useSyncExternalStore } from 'react'
 
-const CON_ID = ['ricetta', 'cucina', 'ingrediente'] as const
-const SENZA_ID = ['home', 'ricette', 'cucine', 'ingredienti', 'altro', 'offline', 'crediti'] as const
+const CON_ID = ['ricetta', 'cucina', 'ingrediente', 'modifica'] as const
+const SENZA_ID = ['home', 'ricette', 'cucine', 'ingredienti', 'altro', 'offline', 'crediti', 'casa', 'spesa', 'mie', 'backup', 'importa'] as const
 export type Rotta =
   | { pagina: (typeof SENZA_ID)[number]; parametri: URLSearchParams }
   | { pagina: (typeof CON_ID)[number]; id: string; parametri: URLSearchParams }

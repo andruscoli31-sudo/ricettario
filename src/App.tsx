@@ -14,6 +14,12 @@ const Ingredienti = lazy(async () => ({ default: (await import('./pagine/Ingredi
 const Ingrediente = lazy(async () => ({ default: (await import('./pagine/Ingredienti.tsx')).Ingrediente }))
 const Altro = lazy(async () => ({ default: (await import('./pagine/Altro.tsx')).Altro }))
 const Offline = lazy(async () => ({ default: (await import('./pagine/Altro.tsx')).Offline }))
+const Casa = lazy(async () => ({ default: (await import('./pagine/Casa.tsx')).Casa }))
+const Spesa = lazy(async () => ({ default: (await import('./pagine/Spesa.tsx')).Spesa }))
+const Modifica = lazy(async () => ({ default: (await import('./pagine/Modifica.tsx')).Modifica }))
+const Mie = lazy(async () => ({ default: (await import('./pagine/Mie.tsx')).Mie }))
+const Backup = lazy(async () => ({ default: (await import('./pagine/Mie.tsx')).Backup }))
+const Importa = lazy(async () => ({ default: (await import('./pagine/Mie.tsx')).Importa }))
 const Crediti = lazy(async () => ({ default: (await import('./pagine/Altro.tsx')).Crediti }))
 
 function Contenuto({ r }: { r: Rotta }): ReactNode {
@@ -27,6 +33,12 @@ function Contenuto({ r }: { r: Rotta }): ReactNode {
     case 'ingrediente': return <Ingrediente id={r.id} />
     case 'altro': return <Altro />
     case 'offline': return <Offline />
+    case 'casa': return <Casa />
+    case 'spesa': return <Spesa />
+    case 'mie': return <Mie />
+    case 'modifica': return <Modifica key={r.id} id={r.id} />
+    case 'backup': return <Backup />
+    case 'importa': return <Importa />
     case 'crediti': return <Crediti />
   }
 }
@@ -64,7 +76,7 @@ function Aggiornamento() {
 }
 
 const TITOLI: Partial<Record<Rotta['pagina'], string>> = {
-  ricette: 'Ricette', cucine: 'Cucine del mondo', ingredienti: 'Ingredienti', ingrediente: 'Ingrediente', altro: 'Altro', offline: 'Uso senza rete', crediti: 'Crediti',
+  ricette: 'Ricette', cucine: 'Cucine del mondo', ingredienti: 'Ingredienti', ingrediente: 'Ingrediente', altro: 'Altro', casa: 'In casa', spesa: 'Spesa', mie: 'Le mie ricette', modifica: 'Modifica', backup: 'Copia dei dati', importa: 'Apri un file', offline: 'Uso senza rete', crediti: 'Crediti',
 }
 
 export function App() {

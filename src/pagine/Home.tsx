@@ -1,6 +1,7 @@
 import { PORTATA } from '../comune/etichette.ts'
-import { usePortate, usePreferiti } from '../comune/ganci.ts'
+import { usePortate, usePreferiti, useTutteLeRicette } from '../comune/ganci.ts'
 import { Geometria } from '../comune/geometrie.tsx'
+import { AvvisoBackup } from '../comune/AvvisoBackup.tsx'
 import { CercaDaHome, Manifesto, Riprendi } from '../comune/navigazione.tsx'
 import { urlRicette } from '../comune/rotta.ts'
 import { useIndice } from '../dati/catalogo.ts'
@@ -12,13 +13,14 @@ const giro = <T,>(voci: T[], quante: number, passo: number): T[] =>
 
 export function Home() {
   const { ricette, cucine } = useIndice()
+  const tutte = useTutteLeRicette()
   const portate = usePortate()
   const preferiti = usePreferiti()
   const nome = (id: string) => cucine.find((c) => c.id === id)?.nome ?? ''
-  const amate = ricette.filter((r) => preferiti.has(r.id))
+  const amate = tutte.filter((r) => preferiti.has(r.id))
   return (
     <div className="home">
-      <div className="contenitore apertura"><h1>Da quale cucina partiamo?</h1><CercaDaHome /><Riprendi /></div>
+      <div className="contenitore apertura"><h1>Da quale cucina partiamo?</h1><CercaDaHome /><Riprendi /><AvvisoBackup /></div>
       <div>
         <ul className="fasce">
           {giro(cucine, 5, 4).map((c) => {
@@ -33,7 +35,7 @@ export function Home() {
         <p className="contenitore"><a className="tutte" href="#/cucine">Tutte le {cucine.length} cucine del mondo</a></p>
       </div>
       {amate.length > 0 && (
-        <section className="contenitore"><h2>Le tue preferite</h2><div className="manifesti">{amate.slice(0, 4).map((r) => <Manifesto key={r.id} r={r} cucina={nome(r.cucine[0]!)} />)}</div>
+        <section className="contenitore"><h2>Le tue preferite</h2><div className="manifesti">{amate.slice(0, 4).map((r) => <Manifesto key={r.id} r={r} cucina={nome(r.cucine[0] ?? '')} />)}</div>
           {amate.length > 4 && <p><a className="tutte" href={urlRicette({ preferiti: 1 })}>Vedi tutte le {amate.length} preferite</a></p>}</section>
       )}
       <section className="contenitore"><h2>Per portata</h2><ul className="portate">{portate.map((p) => <li key={p}><a href={urlRicette({ portata: p })}>{PORTATA[p]}<span>{ricette.filter((r) => r.portate.includes(p)).length}</span></a></li>)}</ul></section>
