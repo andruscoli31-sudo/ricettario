@@ -450,6 +450,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/mapo-tofu.webp",
+    "larghezza": 1200,
+    "altezza": 675,
+    "alt": "Cubi di tofu in una salsa rossa e lucida, con cipollotto a rondelle",
+    "autore": "Brücke-Osteuropa",
+    "licenza": "Pubblico dominio",
+    "urlLicenza": "https://commons.wikimedia.org/wiki/File:Cuisine_of_China_0106.JPG",
+    "link": "https://commons.wikimedia.org/wiki/File:Cuisine_of_China_0106.JPG",
+    "modifiche": "Ridimensionata e convertita in WebP; l’app può mostrarne un ritaglio."
+  },
   "resa": null
 }

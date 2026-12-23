@@ -68,6 +68,16 @@ test('funziona senza rete dopo la prima apertura', async ({ page, context }) => 
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Mescola l’impasto')
 })
 
+test('ogni foto si carica e ha autore e licenza', async ({ page }) => {
+  await scegli(page, 'rivista')
+  for (const id of ['hummus', 'mapo-tofu', 'focaccia-in-teglia', 'tortilla-de-patatas', 'riso-mango-e-cocco']) {
+    await page.goto(`./#/ricetta/${id}`)
+    const foto = page.locator(`img[src$="${id}.webp"]`).first()
+    await expect.poll(() => foto.evaluate((i: HTMLImageElement) => i.naturalWidth)).toBeGreaterThan(0)
+    await expect(page.locator('.credito a')).toHaveCount(2)
+  }
+})
+
 test('un link sbagliato spiega che cosa fare', async ({ page }) => {
   await page.goto('./#/ricetta/non-esiste')
   await expect(page.getByRole('heading', { name: 'Questa ricetta non c’è' })).toBeVisible()

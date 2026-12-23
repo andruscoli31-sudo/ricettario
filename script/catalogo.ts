@@ -1,5 +1,5 @@
 /** Legge e controlla il catalogo. Usato dalla validazione, dalla generazione dei dati e dai test. */
-import { existsSync, readdirSync, readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import { z } from 'zod'
 import { Categoria, Cucina, Forma, IngredienteBase, ProfiloNutrienti, Ricetta } from '../src/modello/schema.ts'
@@ -125,5 +125,10 @@ export function controllaRicetta(
     if (Math.abs(v - dichiarato) > Math.max(5, dichiarato * 0.2)) err(`${k}: dichiarati ${dichiarato} min, i passaggi ne sommano ${v}`)
   }
   if (r.fonte.tipo === 'licenza_aperta' && !r.fonte.link) err('una ricetta con licenza aperta richiede il link')
-  if (r.immagine && !r.immagine.file.startsWith('foto/')) err('le foto devono stare in public/foto')
+  if (r.immagine) {
+    const foto = join(RADICE, 'public', r.immagine.file)
+    if (!r.immagine.file.startsWith('foto/')) err('le foto devono stare in public/foto')
+    else if (!existsSync(foto)) err(`manca il file ${r.immagine.file}`)
+    else if (statSync(foto).size > 150_000) err(`${r.immagine.file} supera 150 KB`)
+  }
 }

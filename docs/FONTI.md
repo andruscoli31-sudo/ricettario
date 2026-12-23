@@ -40,6 +40,18 @@ Le 5 ricette sono testi originali creati con AI, non provati in cucina. Licenza 
 
 Illustrazioni e composizioni geometriche originali, disegnate in SVG nel codice.
 
+Fotografie da Wikimedia Commons, scaricate il 23/12/2026 con `script/foto.ts`, ridimensionate e convertite in WebP. Autore e licenza sono quelli dichiarati da Commons:
+
+| Ricetta | Autore | Licenza | Pagina |
+| --- | --- | --- | --- |
+| Hummus | israel zeller ישראל זלר | CC BY 2.5 | [95873 jaffa dish of hummus](https://commons.wikimedia.org/wiki/File:95873_jaffa_dish_of_hummus_PikiWiki_Israel.jpg) |
+| Mapo tofu | Brücke-Osteuropa | Pubblico dominio | [Cuisine of China 0106](https://commons.wikimedia.org/wiki/File:Cuisine_of_China_0106.JPG) |
+| Focaccia | Gatorfan252525 | CC BY-SA 4.0 | [A homemade rosemary focaccia](https://commons.wikimedia.org/wiki/File:A_homemade_rosemary_focaccia_baked_in_the_United_States.jpg) |
+| Tortilla | Juan Emilio Prades Bel | CC BY 4.0 | [Tortilla española con patatas y cebolla](https://commons.wikimedia.org/wiki/File:Tortilla_espa%C3%B1ola_con_patatas_y_cebolla.jpg) |
+| Riso al mango | Dennis Wong | CC BY 2.0 | [Mango sticy rice](https://commons.wikimedia.org/wiki/File:Mango_sticy_rice_(3859549574).jpg) |
+
+La foto ridotta della focaccia mantiene la licenza CC BY-SA 4.0. Per il pubblico dominio il link della licenza porta alla pagina del file.
+
 ## Caratteri
 
 Caprasimo, Figtree, Bodoni Moda, Source Serif 4, Instrument Sans, Bricolage Grotesque, Atkinson Hyperlegible Next: SIL Open Font License 1.1, dai pacchetti Fontsource.
