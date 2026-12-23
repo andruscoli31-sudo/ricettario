@@ -301,6 +301,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/oyakodon.webp",
+    "larghezza": 1200,
+    "altezza": 801,
+    "alt": "Foto del piatto: Riso con pollo e uova",
+    "autore": "Ocdp",
+    "licenza": "CC0",
+    "urlLicenza": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "link": "https://commons.wikimedia.org/wiki/File:Oyakodon_003.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "ciotola:#23395b:#fff5dc|riso#fffaf0*90|macchie#ffcf4a*13@1.4|pezzi#e2b57c*9@1.1|strisce#f6ead0*7|anelli#4f9a3c*12@.55"
 }

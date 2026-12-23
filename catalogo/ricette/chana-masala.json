@@ -368,6 +368,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/chana-masala.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Ceci speziati",
+    "autore": "Simon Law (sfllaw) from Montréal, QC, Canada",
+    "licenza": "CC BY-SA 2.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Chana_masala.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "ciotola:#8c2f39:#b9521c|salsa#c05c22|palline#e8bd6a*24@.85|cubi#c8321c*9@.45|punti#5a2412*30|foglie#3c8a3a*11"
 }

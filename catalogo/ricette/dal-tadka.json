@@ -293,6 +293,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/dal-tadka.webp",
+    "larghezza": 1200,
+    "altezza": 675,
+    "alt": "Foto del piatto: Dal tadka",
+    "autore": "Surajpwr",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:CLIMG_20150614_222039.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "ciotola:#b06a2c:#e8a72c|salsa#edb23a|ricciolo#c65a1a|punti#5a2f14*36|strisce#b5281c*4|foglie#3c8a3a*10"
 }

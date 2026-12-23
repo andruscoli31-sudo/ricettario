@@ -286,6 +286,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/ratatouille.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Ratatouille",
+    "autore": "Ordercrazy",
+    "licenza": "CC0",
+    "urlLicenza": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "link": "https://commons.wikimedia.org/wiki/File:Ratatouille_mit_H%C3%BCttenk%C3%A4se.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "pentola:#24506e:#c8502a|salsa#cc5a2e|cubi#5b2a5a/#e8d3a0*11|cubi#6fae45/#e3f0b8*11|cubi#d9302c*9|foglie#2f7d32*8"
 }

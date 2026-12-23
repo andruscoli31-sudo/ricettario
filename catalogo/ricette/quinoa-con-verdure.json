@@ -283,6 +283,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/quinoa-con-verdure.webp",
+    "larghezza": 1200,
+    "altezza": 810,
+    "alt": "Foto del piatto: Insalata di quinoa",
+    "autore": "Jennifer from Vancouver, Canada",
+    "licenza": "CC BY 2.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Summer_Quinoa_Salad_(Vegan)_(7475479352).jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "ciotola:#a8336a:#f4ead2|riso#ead9ae/#d9bf86*150@.6|palline#ffcf3a*20@.5|pezzi#e2382c*10@.7|cubi#9cc152*10@.75|foglie#2f7d32*10"
 }

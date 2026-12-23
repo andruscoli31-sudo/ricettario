@@ -155,6 +155,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/limonata-alla-menta.webp",
+    "larghezza": 992,
+    "altezza": 1200,
+    "alt": "Foto del piatto: Limonata alla menta",
+    "autore": "Sadiikul",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Mint_lemonade_(Homemade).jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "bicchiere:#dff0d0:#cfe69a|dischi#ffe45c/#fff7c0*4@1.1|foglie#3c9a4a*12|cubi#ffffff*5@.8"
 }

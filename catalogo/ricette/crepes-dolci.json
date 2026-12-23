@@ -246,6 +246,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/crepes-dolci.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Crêpes",
+    "autore": "Nicolas Ray",
+    "licenza": "CC BY-SA 3.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "link": "https://commons.wikimedia.org/wiki/File:Crepe_au_beurre.JPG",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "piatto:#e4d5c0:#ffffff|triangoli#f0c572/#d99a3e*4@1.9|punti#fff*30|spicchi#ffe45c*3|foglie#4d9a48*3"
 }

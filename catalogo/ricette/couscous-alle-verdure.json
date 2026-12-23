@@ -423,6 +423,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/couscous-alle-verdure.webp",
+    "larghezza": 900,
+    "altezza": 1200,
+    "alt": "Foto del piatto: Couscous alle sette verdure",
+    "autore": "HaJunkiyada",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Algerian_Couscous_with_Vegetables.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "piatto:#b5562c:#f3dfae|riso#e9c469/#f3d88c*170@.7|strisce#f08a24*8@1.5|strisce#6fae45*7@1.5|cubi#eb7a1c*5@1.2|palline#e0b566*12@.55|foglie#3c8a3a*7"
 }

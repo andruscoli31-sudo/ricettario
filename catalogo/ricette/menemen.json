@@ -251,6 +251,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/menemen.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Uova con pomodoro e peperoni",
+    "autore": "E4024",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Menemen_in_a_sahan.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "padella:#7c3b22:#d9482a|salsa#de5530|macchie#ffd54a*9|macchie#fff6dc*7|cubi#5aa845*12@.5|punti#8a1f14*14"
 }

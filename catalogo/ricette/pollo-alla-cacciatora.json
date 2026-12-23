@@ -283,6 +283,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/pollo-alla-cacciatora.webp",
+    "larghezza": 797,
+    "altezza": 1200,
+    "alt": "Foto del piatto: Pollo alla cacciatora",
+    "autore": "Evan Joshua Swigart (TheCulinaryGeek) from Chicago, Illinois, USA; hometown of Ames, Iowa, USA",
+    "licenza": "CC BY 2.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Flickr_preppybyday_4618397089--Chicken_cacciatore.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "padella:#2f3437:#b8401f|salsa#c04a22|pezzi#d99a55/#b86f2f*9@1.5|dischi#f08a24*9@.55|palline#2c2433*9@.7|foglie#4d7a3a*8"
 }

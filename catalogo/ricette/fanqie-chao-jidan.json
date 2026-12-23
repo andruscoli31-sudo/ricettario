@@ -255,6 +255,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/fanqie-chao-jidan.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Uova saltate con pomodoro",
+    "autore": "Huangdan2060",
+    "licenza": "CC BY 3.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Hunan_cuisine,_stir-fried_tomato_with_eggs.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "piatto:#d8e4ea:#ffffff|macchie#ffd44a*13@1.5|macchie#ffe88a*8|spicchi#e2382c*11|anelli#5aa845*13@.6"
 }

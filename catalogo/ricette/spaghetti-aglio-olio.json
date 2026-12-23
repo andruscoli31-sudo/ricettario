@@ -241,6 +241,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/spaghetti-aglio-olio.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Spaghetti aglio, olio e peperoncino",
+    "autore": "Bairuilong",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Spaghetti_aglio_e_olio_KB.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "piatto:#e9dfcd:#fff|pasta#f0cf7e*26|punti#c5281c*16|foglie#3c8a3a*12|fette#fff3cf*7@.5"
 }

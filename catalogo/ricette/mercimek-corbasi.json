@@ -292,6 +292,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/mercimek-corbasi.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Zuppa di lenticchie rosse",
+    "autore": "E4024",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Mercimek_in_%C3%A7anak.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "ciotola:#1f7a8c:#e79a35|salsa#eba240|ricciolo#c93a1c|punti#7a2a14*18|foglie#3c8a3a*5|spicchi#ffe45c*2"
 }

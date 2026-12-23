@@ -274,6 +274,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/pancakes.webp",
+    "larghezza": 1200,
+    "altezza": 904,
+    "alt": "Foto del piatto: Pancake",
+    "autore": "Andy Li",
+    "licenza": "CC0",
+    "urlLicenza": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "link": "https://commons.wikimedia.org/wiki/File:Blueberry_Pancake_-_Nowhere_Man_2025-07-10.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "piatto:#c9d8df:#ffffff|dischi#c9853a/#f0c57a*3@5|dischi#d79547/#f6d38f*1@4.6|palline#2f3f7a*13@.75|cubi#ffe89a*1@1.1|gocce#b8701c*9"
 }

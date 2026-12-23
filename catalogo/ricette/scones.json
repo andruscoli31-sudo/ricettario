@@ -249,6 +249,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/scones.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Scones",
+    "autore": "James Petts from London, England",
+    "licenza": "CC BY-SA 2.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Baking_(9677274995).jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "piatto:#9fb8c8:#ffffff|dischi#e8b765/#f4d79a*7@2.1|punti#5a2f24*18|cerchio#c0283a@.17|ricciolo#fff6e0@.2"
 }

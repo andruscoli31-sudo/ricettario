@@ -232,6 +232,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/pao-de-queijo.webp",
+    "larghezza": 1200,
+    "altezza": 798,
+    "alt": "Foto del piatto: Panini al formaggio",
+    "autore": "Murilo manzini",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Cheesebread.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "teglia:#5a6166:#7a8388|palline#e5a83c/#f7d98a*14@2|punti#a86a1c*34"
 }

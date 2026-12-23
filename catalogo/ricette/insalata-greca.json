@@ -253,6 +253,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/insalata-greca.webp",
+    "larghezza": 1200,
+    "altezza": 726,
+    "alt": "Foto del piatto: Insalata greca",
+    "autore": "Scudsvlad",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Horiatiki_salad.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "ciotola:#2f6db0:#f4f8fb|spicchi#e2382c*9|dischi#6fae45/#d8efb4*8@1.1|anelli#3f9a45*5@1.5|anelli#a14a8a*6@1.2|palline#2c2433*9@.75|cubi#ffffff*6@1"
 }

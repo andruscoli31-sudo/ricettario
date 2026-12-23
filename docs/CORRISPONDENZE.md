@@ -111,11 +111,54 @@ Stime del progetto, non dati di una fonte. L'app le dichiara.
 
 | Ricetta | Autore | Licenza | Pagina | Modifiche |
 | --- | --- | --- | --- | --- |
+| Bibimbap | ProjectManhattan | CC BY-SA 3.0 | <https://commons.wikimedia.org/wiki/File:Bibimbap_3.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Ceci speziati | Simon Law (sfllaw) from Montréal, QC, Canada | CC BY-SA 2.0 | <https://commons.wikimedia.org/wiki/File:Chana_masala.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Chapati | കാക്കര | CC BY-SA 3.0 | <https://commons.wikimedia.org/wiki/File:Chappathi_-_%E0%B4%9A%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B4%BE%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B4%BF.JPG> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Couscous alle sette verdure | HaJunkiyada | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Algerian_Couscous_with_Vegetables.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Crema pasticcera | SKopp | CC BY-SA 3.0 | <https://commons.wikimedia.org/wiki/File:Pastry_cream.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Crêpes | Nicolas Ray | CC BY-SA 3.0 | <https://commons.wikimedia.org/wiki/File:Crepe_au_beurre.JPG> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Dal tadka | Surajpwr | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:CLIMG_20150614_222039.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Falafel | Tamorlan | CC BY-SA 3.0 | <https://commons.wikimedia.org/wiki/File:Falafel_-_Spain.JPG> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Uova saltate con pomodoro | Huangdan2060 | CC BY 3.0 | <https://commons.wikimedia.org/wiki/File:Hunan_cuisine,_stir-fried_tomato_with_eggs.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
 | Focaccia morbida in teglia | Gatorfan252525 | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:A_homemade_rosemary_focaccia_baked_in_the_United_States.jpg> | Ridimensionata e convertita in WebP; l’app può mostrarne un ritaglio. |
+| Curry verde di pollo | Takeaway | CC BY-SA 3.0 | <https://commons.wikimedia.org/wiki/File:Thai_green_chicken_curry_and_roti.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Gamberi all’aglio | Miguel Discart | CC BY-SA 2.0 | <https://commons.wikimedia.org/wiki/File:2014-07-11_23-57-48_-_Benidorm_-_50711441746.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Gazpacho | Tamorlan | CC BY-SA 3.0 | <https://commons.wikimedia.org/wiki/File:Gazpacho_-_La_Ola.JPG> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Involtini freschi con gamberi | Tran Hai Duong | CC0 | <https://commons.wikimedia.org/wiki/File:G%E1%BB%8Fi_cu%E1%BB%91n.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Guacamole | stu_spivack | CC BY-SA 2.0 | <https://commons.wikimedia.org/wiki/File:El_tango_guacamole.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
 | Hummus di ceci | israel zeller ישראל זלר | CC BY 2.5 | <https://commons.wikimedia.org/wiki/File:95873_jaffa_dish_of_hummus_PikiWiki_Israel.jpg> | Ridimensionata e convertita in WebP; l’app può mostrarne un ritaglio. |
+| Insalata greca | Scudsvlad | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Horiatiki_salad.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Riso jollof | DromoTetteh | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Jollof_(Jollof-_Rice).jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Limonata alla menta | Sadiikul | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Mint_lemonade_(Homemade).jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
 | Mapo tofu | Brücke-Osteuropa | Pubblico dominio | <https://commons.wikimedia.org/wiki/File:Cuisine_of_China_0106.JPG> | Ridimensionata e convertita in WebP; l’app può mostrarne un ritaglio. |
+| Uova con pomodoro e peperoni | E4024 | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Menemen_in_a_sahan.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Zuppa di lenticchie rosse | E4024 | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Mercimek_in_%C3%A7anak.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Minestrone di verdure | Julie Anne Workman | CC BY-SA 3.0 | <https://commons.wikimedia.org/wiki/File:Homemade_minestrone.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Lenticchie e riso con cipolle | Bazel | CC BY-SA 3.0 | <https://commons.wikimedia.org/wiki/File:Mujaddara.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Riso con pollo e uova | Ocdp | CC0 | <https://commons.wikimedia.org/wiki/File:Oyakodon_003.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Cetrioli schiacciati | Daniela Eftimova | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B8%D0%BD%D0%B5%D1%81%D0%BA%D0%B0_%D1%81%D0%B0%D0%BB%D0%B0%D1%82%D0%B0_%D1%81%D0%BE_%D0%BA%D1%80%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%86%D0%B0_%D0%B8_%D0%BB%D1%83%D0%BA.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Paneer agli spinaci | DreamyFlutura11 | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Palak_Paneer_(Cottage_cheese_in_spinach_gravy).jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Pancake | Andy Li | CC0 | <https://commons.wikimedia.org/wiki/File:Blueberry_Pancake_-_Nowhere_Man_2025-07-10.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Panna cotta con fragole | Kippelboy | CC BY-SA 3.0 | <https://commons.wikimedia.org/wiki/File:Panacota_Il_Buco_Sabadell.JPG> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Panini al formaggio | Murilo manzini | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Cheesebread.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Parmigiana di melanzane | Schellenberg | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Parmigiana_di_melanzane.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Pasta e fagioli | Spinoziano | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Pasta_e_fagioli_cannellini.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Pesto di basilico | AlfonsoLucifredi | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Pesto_alla_genovese.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Pico de gallo | jeffreyw | CC BY 2.0 | <https://commons.wikimedia.org/wiki/File:Mmm..._Pico_de_Gallo_(5923456035).jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Pollo alla cacciatora | Evan Joshua Swigart (TheCulinaryGeek) from Chicago, Illinois, USA; hometown of Ames, Iowa, USA | CC BY 2.0 | <https://commons.wikimedia.org/wiki/File:Flickr_preppybyday_4618397089--Chicken_cacciatore.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Insalata di quinoa | Jennifer from Vancouver, Canada | CC BY 2.0 | <https://commons.wikimedia.org/wiki/File:Summer_Quinoa_Salad_(Vegan)_(7475479352).jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Raita di cetriolo | Miansari66 | CC0 | <https://commons.wikimedia.org/wiki/File:Kheere_Ka_Raita.JPG> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Ratatouille | Ordercrazy | CC0 | <https://commons.wikimedia.org/wiki/File:Ratatouille_mit_H%C3%BCttenk%C3%A4se.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
 | Riso glutinoso al mango e cocco | Dennis Wong from Hong Kong, Hong Kong | CC BY 2.0 | <https://commons.wikimedia.org/wiki/File:Mango_sticy_rice_(3859549574).jpg> | Ridimensionata e convertita in WebP; l’app può mostrarne un ritaglio. |
+| Risotto allo zafferano | Number55 | CC BY-SA 3.0 | <https://commons.wikimedia.org/wiki/File:Risotto_alla_Milanese.JPG> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Scones | James Petts from London, England | CC BY-SA 2.0 | <https://commons.wikimedia.org/wiki/File:Baking_(9677274995).jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Shakshuka | Calliopejen1 | CC BY-SA 3.0 | <https://commons.wikimedia.org/wiki/File:Shakshuka_by_Calliopejen1.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Zuppa di cipolle gratinata | Ludovic Péron | CC BY-SA 3.0 | <https://commons.wikimedia.org/wiki/File:Soupe_%C3%A0_l%27oignon.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Spaghetti aglio, olio e peperoncino | Bairuilong | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Spaghetti_aglio_e_olio_KB.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Tabbulè | cyclonebill | CC BY-SA 2.0 | <https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Tabbouleh.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
+| Tè verde alla menta | Adam Harangozó | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Mint_tea,_Marrakesh.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
 | Tortilla di patate | Juan Emilio Prades Bel | CC BY 4.0 | <https://commons.wikimedia.org/wiki/File:Tortilla_espa%C3%B1ola_con_patatas_y_cebolla.jpg> | Ridimensionata e convertita in WebP; l’app può mostrarne un ritaglio. |
+| Tzatziki | Robert Kindermann | CC BY-SA 2.5 | <https://commons.wikimedia.org/wiki/File:Tzatziki01.jpg> | Ridimensionata e convertita in WebP; miniatura ritagliata. |
 
 ## Corrispondenze esatte
 

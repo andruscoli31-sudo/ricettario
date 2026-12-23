@@ -263,6 +263,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/gambas-al-ajillo.webp",
+    "larghezza": 1200,
+    "altezza": 1168,
+    "alt": "Foto del piatto: Gamberi all’aglio",
+    "autore": "Miguel Discart",
+    "licenza": "CC BY-SA 2.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:2014-07-11_23-57-48_-_Benidorm_-_50711441746.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "padella:#8a4a2c:#d98a35|salsa#e0a046|gamberi#ec5f3f/#ffd2bd*8@1.25|fette#fff3cf*10@.5|punti#b5281c*14|foglie#3c8a3a*8"
 }

@@ -191,6 +191,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/pico-de-gallo.webp",
+    "larghezza": 1200,
+    "altezza": 831,
+    "alt": "Foto del piatto: Pico de gallo",
+    "autore": "jeffreyw",
+    "licenza": "CC BY 2.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Mmm..._Pico_de_Gallo_(5923456035).jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "ciotola:#e9dcc3:#d8482c|cubi#e2382c*30@.6|cubi#fff*20@.42|cubi#5aa845*13@.36|foglie#2f7d32*13"
 }

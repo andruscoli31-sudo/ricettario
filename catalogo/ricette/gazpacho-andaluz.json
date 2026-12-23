@@ -251,6 +251,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/gazpacho-andaluz.webp",
+    "larghezza": 1200,
+    "altezza": 800,
+    "alt": "Foto del piatto: Gazpacho",
+    "autore": "Tamorlan",
+    "licenza": "CC BY-SA 3.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Gazpacho_-_La_Ola.JPG",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "ciotola:#f1ece0:#e2542c|salsa#e65c30|ricciolo#f2905a|cubi#8cc152*8@.35|cubi#fff*6@.3|gocce#d8b62c*9"
 }

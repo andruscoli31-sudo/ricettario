@@ -303,6 +303,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/falafel.webp",
+    "larghezza": 1200,
+    "altezza": 800,
+    "alt": "Foto del piatto: Falafel",
+    "autore": "Tamorlan",
+    "licenza": "CC BY-SA 3.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Falafel_-_Spain.JPG",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "piatto:#3c7a89:#f7f1e3|palline#8a5524/#b57a38*11@1.7|foglie#3c8a3a*12|spicchi#e2382c*3|ricciolo#fff7e6@.35"
 }

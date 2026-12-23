@@ -199,6 +199,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/raita-di-cetriolo.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Raita di cetriolo",
+    "autore": "Miansari66",
+    "licenza": "CC0",
+    "urlLicenza": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "link": "https://commons.wikimedia.org/wiki/File:Kheere_Ka_Raita.JPG",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "ciotola:#c8553d:#ffffff|salsa#fbfdf6|ricciolo#e9f0dd|strisce#8cc152*16@.5|punti#8a5a2a*34|foglie#3c9a4a*8"
 }

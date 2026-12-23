@@ -195,6 +195,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/crema-pasticcera.webp",
+    "larghezza": 1200,
+    "altezza": 960,
+    "alt": "Foto del piatto: Crema pasticcera",
+    "autore": "SKopp",
+    "licenza": "CC BY-SA 3.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Pastry_cream.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "ciotola:#5d8aa8:#f7d774|salsa#f6d267|ricciolo#fbe7a0|scaglie#e8b52a*8@.6"
 }

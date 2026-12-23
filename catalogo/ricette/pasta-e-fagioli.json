@@ -296,6 +296,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/pasta-e-fagioli.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Pasta e fagioli",
+    "autore": "Spinoziano",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Pasta_e_fagioli_cannellini.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "ciotola:#7a4a2b:#c9793f|salsa#b8622c|fagioli#8a3a24/#a85238*18|anelli#f2d79a*14|foglie#4a7a35*6"
 }

@@ -216,6 +216,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/tzatziki.webp",
+    "larghezza": 1200,
+    "altezza": 800,
+    "alt": "Foto del piatto: Tzatziki",
+    "autore": "Robert Kindermann",
+    "licenza": "CC BY-SA 2.5",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/2.5",
+    "link": "https://commons.wikimedia.org/wiki/File:Tzatziki01.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "ciotola:#2f6db0:#ffffff|salsa#f8fbf2|ricciolo#e6efd6|strisce#8cc152*18@.5|gocce#c9b52c*9|foglie#4a9a4a*9"
 }

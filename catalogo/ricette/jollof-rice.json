@@ -296,6 +296,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/jollof-rice.webp",
+    "larghezza": 1200,
+    "altezza": 800,
+    "alt": "Foto del piatto: Riso jollof",
+    "autore": "DromoTetteh",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Jollof_(Jollof-_Rice).jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "ciotola:#1f5c3a:#d9582a|riso#e2602c/#f0863c*180|cubi#c0281c*9@.5|anelli#f6e2c0*6|foglie#3c8a3a*7"
 }

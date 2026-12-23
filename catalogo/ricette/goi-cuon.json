@@ -304,6 +304,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/goi-cuon.webp",
+    "larghezza": 1200,
+    "altezza": 675,
+    "alt": "Foto del piatto: Involtini freschi con gamberi",
+    "autore": "Tran Hai Duong",
+    "licenza": "CC0",
+    "urlLicenza": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "link": "https://commons.wikimedia.org/wiki/File:G%E1%BB%8Fi_cu%E1%BB%91n.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "piatto:#2f6f73:#f4f7f2|rotolini#f3f7ee/#f28a6a*5@1.4|foglie#3c9a4a*10|strisce#f08a24*8|cerchio#a8642c@.2"
 }

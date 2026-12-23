@@ -333,6 +333,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/minestrone-di-verdure.webp",
+    "larghezza": 1200,
+    "altezza": 1064,
+    "alt": "Foto del piatto: Minestrone di verdure",
+    "autore": "Julie Anne Workman",
+    "licenza": "CC BY-SA 3.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Homemade_minestrone.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "ciotola:#c8553d:#e9b872|salsa#df9a4c|cubi#f08a24*12@.5|cubi#f3e3a0*12@.55|dischi#8cc152/#dff0b8*9@.6|fagioli#fff2d8*8|foglie#3e7d3a*6"
 }

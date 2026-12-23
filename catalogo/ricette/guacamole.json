@@ -201,6 +201,16 @@
   "licenza": "CC BY-SA 4.0",
   "stato": "da_provare",
   "creata": "2026-12-23",
-  "immagine": null,
+  "immagine": {
+    "file": "foto/guacamole.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Guacamole",
+    "autore": "stu_spivack",
+    "licenza": "CC BY-SA 2.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:El_tango_guacamole.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
   "disegno": "ciotola:#4a4440:#a8c65a|salsa#9cbf4e|ricciolo#c6da84|cubi#e2382c*12@.42|cubi#fff*9@.32|foglie#2f7d32*10"
 }
