@@ -80,7 +80,10 @@ test('cerca con un refuso e combina i filtri', async ({ page }) => {
 
 test('i preferiti restano dopo la chiusura', async ({ page }) => {
   await page.goto('./#/ricetta/guacamole')
-  await page.getByRole('button', { name: 'Guacamole: ricetta preferita' }).click()
+  const cuore = page.getByRole('button', { name: 'Guacamole: ricetta preferita' })
+  await cuore.click()
+  // Il cuore si accende quando il salvataggio è finito, non prima.
+  await expect(cuore).toHaveAttribute('aria-pressed', 'true')
   await page.reload()
   await expect(page.getByRole('button', { name: 'Guacamole: ricetta preferita' })).toHaveAttribute('aria-pressed', 'true')
   await page.goto('./#/ricette?preferiti=1')
