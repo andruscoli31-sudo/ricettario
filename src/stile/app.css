@@ -323,3 +323,5 @@ textarea { resize: vertical; }
 .barra { display: block; height: 8px; margin-top: 6px; background: var(--linea); }
 .barra i { display: block; height: 100%; background: var(--g2); }
 .confronto td:last-child .barra i { background: var(--g3); }
+.nutrizione > .scelta { margin-bottom: 18px; }
+.altri-filtri .nota { margin-top: 12px; }

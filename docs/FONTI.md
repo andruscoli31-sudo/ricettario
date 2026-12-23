@@ -18,7 +18,7 @@ Elenco completo di corrispondenze esatte, simili e mancanti, stime e crediti del
 
 ## Non ancora usate
 
-- **Ciqual (ANSES):** licenza e versione da verificare al momento del download, prima della fase 3.
+- **Ciqual (ANSES):** non serve finora: tutti i profili vengono da una sola fonte, USDA. Se si aggiunge, vanno prima verificate licenza e versione.
 - **CREA, Open Food Facts, BDA:** esclusi.
 
 ## Testi delle ricette

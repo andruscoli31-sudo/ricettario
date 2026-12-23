@@ -71,7 +71,7 @@ function ConfrontoRicette({ id }: { id: string[] }) {
     <>
       {cento
         ? <div className="scelta" role="group" aria-label="Quantità"><button type="button" aria-pressed={!per100} onClick={() => setPer100(false)}>Per porzione</button><button type="button" aria-pressed={per100} onClick={() => setPer100(true)}>Per 100 g</button></div>
-        : <p className="nota">Le porzioni possono avere pesi diversi. Il confronto per 100 g serve il peso del piatto finito, che qui non è noto.</p>}
+        : <p className="nota">Le porzioni possono avere pesi diversi. Per confrontare 100 g serve il peso del piatto finito, che qui manca.</p>}
       <Tabella voci={voci} />
       {voci.map((v) => v.nota && <p key={v.url} className="nota">{v.nota}</p>)}
     </>

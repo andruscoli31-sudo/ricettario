@@ -178,6 +178,8 @@ export const AFFIDABILITA = { buona: 'Affidabilità buona', stimata: 'Valori sti
 export function mostra(t: Totale, unita: string, decimali = 1): string {
   if (t.valore === null) return 'dato assente'
   if (t.valore === 0 && t.tracce) return 'tracce'
+  const minimo = 10 ** -decimali
+  if (t.valore > 0 && t.valore < minimo / 2) return `meno di ${numero(minimo)} ${unita}`
   return `${numero(t.valore, t.valore >= 10 ? 0 : decimali)} ${unita}`
 }
 
