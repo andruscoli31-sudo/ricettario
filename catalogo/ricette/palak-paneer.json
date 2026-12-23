@@ -1,0 +1,339 @@
+{
+  "id": "palak-paneer",
+  "nome": "Paneer agli spinaci",
+  "nomeOriginale": {
+    "lingua": "hi",
+    "testo": "पालक पनीर",
+    "traslitterazione": "pālak panīr"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Cubi di formaggio fresco in una crema di spinaci verde brillante.",
+  "portate": [
+    "secondo"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 10,
+    "cottura": 26,
+    "attesa": 0,
+    "totale": 36
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "padella",
+    "bollitura"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "India",
+      "regione": "Punjab"
+    }
+  ],
+  "cucine": [
+    "india"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "spinaci",
+          "forma": "spinaci-freschi",
+          "testoOriginale": "600 g di spinaci freschi",
+          "quantita": 600,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 600,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "2 l di acqua, per sbollentare",
+          "quantita": 2,
+          "unita": "l",
+          "preparazione": "per sbollentare",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "quotaConsumata": {
+            "valore": 0.0,
+            "nota": "Si scola"
+          },
+          "normalizzata": {
+            "valore": 2000,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "150 g di cipolla, sbucciata, tritata",
+          "quantita": 150,
+          "unita": "g",
+          "preparazione": "tritata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "ghi",
+          "forma": "ghi",
+          "testoOriginale": "35 g di ghi",
+          "quantita": 35,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 35,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "4 spicchi di aglio, grattugiati",
+          "quantita": 4,
+          "unita": "spicchio",
+          "preparazione": "grattugiati",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "zenzero",
+          "forma": "zenzero-fresco",
+          "testoOriginale": "15 g di zenzero fresco, grattugiato",
+          "quantita": 15,
+          "unita": "g",
+          "preparazione": "grattugiato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "peperoncino",
+          "forma": "peperoncino-verde-fresco",
+          "testoOriginale": "15 g di peperoncino verde fresco, tritato",
+          "quantita": 15,
+          "unita": "g",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "cumino",
+          "forma": "cumino-macinato",
+          "testoOriginale": "1 cucchiaino di cumino macinato",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "6 g di sale fino",
+          "quantita": 6,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 6,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "paneer",
+          "forma": "paneer",
+          "testoOriginale": "300 g di paneer, a cubi",
+          "quantita": 300,
+          "unita": "g",
+          "preparazione": "a cubi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 300,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "panna",
+          "forma": "panna-fresca",
+          "testoOriginale": "60 ml di panna fresca",
+          "quantita": 60,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "garam",
+          "forma": "garam-masala",
+          "testoOriginale": "2 g di garam masala",
+          "quantita": 2,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 2,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "prepara-gli-aromi",
+      "titolo": "Prepara gli aromi",
+      "fase": "preparazione",
+      "testo": "Trita {{cipolla}} di cipolla, {{aglio}} di aglio, {{zenzero}} di zenzero e {{peperoncino}} di peperoncino. Taglia {{paneer}} di paneer.",
+      "ingredienti": [
+        "cipolla",
+        "aglio",
+        "zenzero",
+        "peperoncino",
+        "paneer"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Cubi di circa 2 cm."
+    },
+    {
+      "id": "sbollenta-gli-spinaci",
+      "titolo": "Sbollenta gli spinaci",
+      "fase": "cottura",
+      "testo": "Tuffa {{spinaci}} di spinaci in {{acqua}} di acqua bollente per un minuto, poi raffreddali in acqua fredda. Strizza e frulla.",
+      "ingredienti": [
+        "spinaci",
+        "acqua"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "tecnica": "bollitura",
+      "attrezzatura": [
+        "Pentola",
+        "Frullatore"
+      ],
+      "risultato": "Crema di un verde vivo."
+    },
+    {
+      "id": "cuoci-la-base",
+      "titolo": "Cuoci la base",
+      "fase": "cottura",
+      "testo": "Rosola la cipolla in {{ghi}} di ghi. Aggiungi aglio, zenzero, peperoncino e {{cumino}} di cumino.",
+      "ingredienti": [
+        "ghi",
+        "cumino",
+        "cipolla",
+        "aglio",
+        "zenzero",
+        "peperoncino"
+      ],
+      "durata": {
+        "minuti": 14,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [],
+      "risultato": "La cipolla è dorata e il profumo non è più crudo."
+    },
+    {
+      "id": "unisci-tutto",
+      "titolo": "Unisci tutto",
+      "fase": "cottura",
+      "testo": "Aggiungi gli spinaci, {{sale}} di sale, {{panna}} di panna e il paneer. Scalda piano e finisci con {{garam}} di garam masala.",
+      "ingredienti": [
+        "sale",
+        "panna",
+        "garam",
+        "spinaci",
+        "paneer"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il paneer è caldo e morbido."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Con molti spinaci sbollentali in due volte, altrimenti l’acqua smette di bollire.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma entro 2 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/palak-paneer.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Paneer agli spinaci",
+    "autore": "DreamyFlutura11",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Palak_Paneer_(Cottage_cheese_in_spinach_gravy).jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "ciotola:#c8893c:#3f7d35|salsa#4b8c3c|ricciolo#e9efcf@.7|cubi#fffbe9*13@1.05|punti#cfe3a0*16"
+}

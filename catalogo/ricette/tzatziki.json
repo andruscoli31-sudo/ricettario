@@ -1,0 +1,231 @@
+{
+  "id": "tzatziki",
+  "nome": "Tzatziki",
+  "nomeOriginale": {
+    "lingua": "el",
+    "testo": "Τζατζίκι",
+    "traslitterazione": "Tzatzíki"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Yogurt denso, cetriolo ben strizzato e aglio. Rinfresca carne, verdure e pane.",
+  "portate": [
+    "salsa_e_condimento",
+    "antipasto"
+  ],
+  "sottocategorie": [],
+  "porzioni": 6,
+  "tempi": {
+    "preparazione": 13,
+    "cottura": 0,
+    "attesa": 20,
+    "totale": 33
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "a_crudo"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Grecia"
+    }
+  ],
+  "cucine": [
+    "grecia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "cetrioli",
+          "forma": "cetrioli-crudi",
+          "testoOriginale": "250 g di cetrioli, grattugiato",
+          "quantita": 250,
+          "unita": "g",
+          "preparazione": "grattugiato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "4 g di sale fino",
+          "quantita": 4,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 4,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "yogurt",
+          "forma": "yogurt-greco",
+          "testoOriginale": "400 g di yogurt greco intero",
+          "quantita": 400,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "1 spicchio di aglio, grattugiato",
+          "quantita": 1,
+          "unita": "spicchio",
+          "preparazione": "grattugiato",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "25 ml di olio extravergine di oliva",
+          "quantita": 25,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 25,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aceto",
+          "forma": "aceto-di-vino-bianco",
+          "testoOriginale": "10 ml di aceto di vino bianco",
+          "quantita": 10,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aneto",
+          "forma": "aneto-fresco",
+          "testoOriginale": "6 g di aneto fresco, tritato",
+          "quantita": 6,
+          "unita": "g",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 6,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "sala-il-cetriolo",
+      "titolo": "Sala il cetriolo",
+      "fase": "preparazione",
+      "testo": "Grattugia {{cetrioli}} di cetriolo e mescolalo con {{sale}} di sale in un colino.",
+      "ingredienti": [
+        "cetrioli",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Colino"
+      ],
+      "risultato": "Comincia a gocciolare."
+    },
+    {
+      "id": "lascialo-scolare",
+      "titolo": "Lascialo scolare",
+      "fase": "preparazione",
+      "testo": "Aspetta, poi strizzalo bene con le mani pulite.",
+      "ingredienti": [
+        "cetrioli"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "È quasi asciutto: così la salsa resta densa."
+    },
+    {
+      "id": "mescola",
+      "titolo": "Mescola",
+      "fase": "assemblaggio",
+      "testo": "Unisci il cetriolo a {{yogurt}} di yogurt, {{aglio}} di aglio, {{olio}} di olio, {{aceto}} di aceto e {{aneto}} di aneto.",
+      "ingredienti": [
+        "yogurt",
+        "aglio",
+        "olio",
+        "aceto",
+        "aneto",
+        "cetrioli"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "tecnica": "a_crudo",
+      "attrezzatura": [],
+      "risultato": "Crema densa che resta sul cucchiaio."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Se aumenti le dosi, aggiungi l’aglio poco alla volta: il sapore cresce nelle ore.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma entro 2 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/tzatziki.webp",
+    "larghezza": 1200,
+    "altezza": 800,
+    "alt": "Foto del piatto: Tzatziki",
+    "autore": "Robert Kindermann",
+    "licenza": "CC BY-SA 2.5",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/2.5",
+    "link": "https://commons.wikimedia.org/wiki/File:Tzatziki01.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "ciotola:#2f6db0:#ffffff|salsa#f8fbf2|ricciolo#e6efd6|strisce#8cc152*18@.5|gocce#c9b52c*9|foglie#4a9a4a*9"
+}

@@ -1,0 +1,265 @@
+{
+  "id": "risotto-allo-zafferano",
+  "nome": "Risotto allo zafferano",
+  "nomeOriginale": {
+    "lingua": "it",
+    "testo": "Risotto alla milanese"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Dorato, cremoso, con i chicchi ancora sodi. Si mescola poco e si manteca fuori dal fuoco.",
+  "portate": [
+    "primo"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 14,
+    "cottura": 22,
+    "attesa": 0,
+    "totale": 36
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "padella",
+    "bollitura"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Italia",
+      "regione": "Lombardia",
+      "localita": "Milano"
+    }
+  ],
+  "cucine": [
+    "italia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "zafferano",
+          "forma": "zafferano-pistilli",
+          "testoOriginale": "0,3 g di zafferano",
+          "quantita": 0.3,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 0.3,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "brodo",
+          "forma": "brodo-vegetale",
+          "testoOriginale": "1,2 l di brodo vegetale, caldo",
+          "quantita": 1.2,
+          "unita": "l",
+          "preparazione": "caldo",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 1200,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "scalogno",
+          "forma": "scalogno-crudo",
+          "testoOriginale": "40 g di scalogno, tritato fine",
+          "quantita": 40,
+          "unita": "g",
+          "preparazione": "tritato fine",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "burro",
+          "forma": "burro-dolce",
+          "testoOriginale": "60 g di burro, freddo",
+          "quantita": 60,
+          "unita": "g",
+          "preparazione": "freddo",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "riso",
+          "forma": "riso-carnaroli",
+          "testoOriginale": "320 g di riso Carnaroli, crudo",
+          "quantita": 320,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 320,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "vino",
+          "forma": "vino-bianco",
+          "testoOriginale": "100 ml di vino bianco secco",
+          "quantita": 100,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "parmigiano",
+          "forma": "parmigiano-grattugiato",
+          "testoOriginale": "60 g di Parmigiano Reggiano, grattugiato",
+          "quantita": 60,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "sale fino q.b.",
+          "quantita": null,
+          "unita": "qb",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "metti-in-infusione",
+      "titolo": "Metti in infusione lo zafferano",
+      "fase": "preparazione",
+      "testo": "Scalda {{brodo}} di brodo e tienilo al limite del bollore. Versane un mestolo su {{zafferano}} di zafferano e lascia riposare. Trita {{scalogno}} di scalogno.",
+      "ingredienti": [
+        "brodo",
+        "zafferano",
+        "scalogno"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il liquido diventa arancione intenso."
+    },
+    {
+      "id": "tosta-il-riso",
+      "titolo": "Tosta il riso",
+      "fase": "cottura",
+      "testo": "Fai appassire lo scalogno con {{burro|0.4}} di burro. Aggiungi {{riso}} di riso e mescola finché è molto caldo. Versa {{vino}} di vino.",
+      "ingredienti": [
+        "burro",
+        "riso",
+        "vino",
+        "scalogno"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Casseruola larga"
+      ],
+      "risultato": "I chicchi sono lucidi e il vino è evaporato."
+    },
+    {
+      "id": "cuoci-con-il",
+      "titolo": "Cuoci con il brodo",
+      "fase": "cottura",
+      "testo": "Aggiungi il brodo caldo un mestolo alla volta, quando il precedente è quasi assorbito. A metà cottura unisci lo zafferano con il suo liquido.",
+      "ingredienti": [
+        "brodo",
+        "zafferano"
+      ],
+      "durata": {
+        "minuti": 17,
+        "attesa": false
+      },
+      "tecnica": "bollitura",
+      "attrezzatura": [],
+      "risultato": "Il riso è cremoso ma il cuore resta sodo."
+    },
+    {
+      "id": "manteca",
+      "titolo": "Manteca",
+      "fase": "assemblaggio",
+      "testo": "Togli dal fuoco. Aggiungi {{burro|0.6}} di burro freddo e {{parmigiano}} di Parmigiano, mescola con energia, copri e aspetta 2 minuti. Assaggia e regola di sale.",
+      "ingredienti": [
+        "burro",
+        "parmigiano",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Se inclini il piatto, il risotto scorre lentamente come un’onda."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Oltre le 6 porzioni il riso cuoce in modo irregolare: meglio due casseruole.",
+  "note": [
+    "Nella versione tradizionale si aggiunge midollo di bue: qui non c’è."
+  ],
+  "sicurezza": [],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/risotto-allo-zafferano.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Risotto allo zafferano",
+    "autore": "Number55",
+    "licenza": "CC BY-SA 3.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Risotto_alla_Milanese.JPG",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "piatto:#d8d2c4:#fffaf0|salsa#f0b429|riso#f7c948/#fbdc7a*150@.8|punti#b5330f*18|scaglie#fff0b8*8"
+}

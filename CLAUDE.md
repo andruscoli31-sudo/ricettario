@@ -12,6 +12,8 @@ PWA in italiano, pensata prima per il telefono: ricette, porzioni, valori nutriz
 | `npm run build` | Valida, genera i dati, compila e controlla il peso del JavaScript |
 | `npm run e2e` | Percorsi principali nel browser, sulla build già fatta |
 | `npm run controlla` | Tutto, in ordine |
+| `node script/elenca-fonti.ts` | Riscrive `docs/CORRISPONDENZE.md` dal catalogo |
+| `python3 -I script/sistema-foto.py foto.zip` | Prepara le foto scaricate dal workflow "Foto" |
 | `node script/estrai-usda.ts` | Rigenera l'estratto USDA (istruzioni nel file) |
 
 ## Struttura
@@ -20,7 +22,7 @@ PWA in italiano, pensata prima per il telefono: ricette, porzioni, valori nutriz
 - `src/modello/schema.ts`: schema Zod. L'app ne importa solo i tipi, così Zod non finisce nel pacchetto.
 - `src/logica/`: funzioni pure, senza React, coperte da `test/`.
 - `src/dati/`: catalogo e dati personali (IndexedDB con Dexie).
-- `src/comune/`: parti condivise. `src/proposte/`: le tre proposte di design della fase 0.
+- `src/pagine/`: una per schermata. `src/comune/`: parti condivise. `src/stile/`: base, app, tinte delle cucine.
 
 ## Regole
 
@@ -34,5 +36,6 @@ PWA in italiano, pensata prima per il telefono: ricette, porzioni, valori nutriz
 - Niente account, server, chiavi API, tracciamento, pulsanti "in arrivo".
 - Per IndexedDB si aggiunge una nuova `version()`: non si modifica quella esistente.
 - Un importo da siti e libri è privato: non entra mai nel repository.
+- Ogni ricetta ha una riga `disegno`; una foto si usa solo se mostra davvero quel piatto.
 - Testi dell'interfaccia in italiano semplice. Nomi nel codice in italiano.
 - Prima di chiudere una fase: `npm run controlla` e schermate guardate a 360 px e da computer, in chiaro e scuro.

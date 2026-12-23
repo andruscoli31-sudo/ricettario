@@ -1,0 +1,266 @@
+{
+  "id": "gazpacho-andaluz",
+  "nome": "Gazpacho",
+  "nomeOriginale": {
+    "lingua": "es",
+    "testo": "Gazpacho andaluz"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Pomodori e verdure crude frullati con olio e aceto. Si beve freddissimo.",
+  "portate": [
+    "primo",
+    "antipasto"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 17,
+    "cottura": 0,
+    "attesa": 120,
+    "totale": 137
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "a_crudo"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Spagna",
+      "regione": "Andalusia"
+    }
+  ],
+  "cucine": [
+    "spagna"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "pomodori",
+          "forma": "pomodori-freschi",
+          "testoOriginale": "1000 g di pomodori maturi, a pezzi",
+          "quantita": 1000,
+          "unita": "g",
+          "preparazione": "a pezzi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 1000,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cetrioli",
+          "forma": "cetrioli-crudi",
+          "testoOriginale": "150 g di cetrioli, sbucciato",
+          "quantita": 150,
+          "unita": "g",
+          "preparazione": "sbucciato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "peperone",
+          "forma": "peperone-verde",
+          "testoOriginale": "100 g di peperone verde",
+          "quantita": 100,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "40 g di cipolla, sbucciata",
+          "quantita": 40,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "1 spicchio di aglio",
+          "quantita": 1,
+          "unita": "spicchio",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "pane",
+          "forma": "pane-casereccio",
+          "testoOriginale": "60 g di pane casereccio, senza crosta",
+          "quantita": 60,
+          "unita": "g",
+          "preparazione": "senza crosta",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "60 ml di olio extravergine di oliva",
+          "quantita": 60,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aceto",
+          "forma": "aceto-di-vino-rosso",
+          "testoOriginale": "20 ml di aceto di vino rosso",
+          "quantita": 20,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "6 g di sale fino",
+          "quantita": 6,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 6,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "taglia-le-verdure",
+      "titolo": "Taglia le verdure",
+      "fase": "preparazione",
+      "testo": "Lava e taglia {{pomodori}} di pomodori, {{cetrioli}} di cetriolo, {{peperone}} di peperone e {{cipolla}} di cipolla. Unisci {{aglio}} di aglio, {{pane}} di pane e {{sale}} di sale.",
+      "ingredienti": [
+        "pomodori",
+        "cetrioli",
+        "peperone",
+        "cipolla",
+        "aglio",
+        "pane",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 12,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Pezzi abbastanza piccoli per il frullatore."
+    },
+    {
+      "id": "frulla",
+      "titolo": "Frulla",
+      "fase": "preparazione",
+      "testo": "Frulla tutto a lungo. Aggiungi {{aceto}} di aceto e {{olio}} di olio a filo.",
+      "ingredienti": [
+        "aceto",
+        "olio",
+        "pomodori",
+        "cetrioli",
+        "peperone"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "tecnica": "a_crudo",
+      "attrezzatura": [
+        "Frullatore"
+      ],
+      "risultato": "La zuppa diventa più chiara e vellutata."
+    },
+    {
+      "id": "raffredda",
+      "titolo": "Raffredda",
+      "fase": "assemblaggio",
+      "testo": "Metti in frigorifero in un contenitore chiuso. Mescola e assaggia prima di servire.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 120,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "È ben freddo."
+    }
+  ],
+  "resa": {
+    "grammi": 1434,
+    "origine": "somma_ingredienti"
+  },
+  "notaPorzioni": "Con tante porzioni frulla in più riprese, poi mescola tutto insieme.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma entro 2 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/gazpacho-andaluz.webp",
+    "larghezza": 1200,
+    "altezza": 800,
+    "alt": "Foto del piatto: Gazpacho",
+    "autore": "Tamorlan",
+    "licenza": "CC BY-SA 3.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Gazpacho_-_La_Ola.JPG",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "ciotola:#f1ece0:#e2542c|salsa#e65c30|ricciolo#f2905a|cubi#8cc152*8@.35|cubi#fff*6@.3|gocce#d8b62c*9"
+}

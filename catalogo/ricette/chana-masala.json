@@ -1,0 +1,383 @@
+{
+  "id": "chana-masala",
+  "nome": "Ceci speziati",
+  "nomeOriginale": {
+    "lingua": "hi",
+    "testo": "चना मसाला",
+    "traslitterazione": "canā masālā"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Ceci in una salsa densa di pomodoro, zenzero e spezie, con un finale acidulo.",
+  "portate": [
+    "secondo",
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 12,
+    "cottura": 44,
+    "attesa": 0,
+    "totale": 56
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "padella",
+    "stufatura"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "India"
+    }
+  ],
+  "cucine": [
+    "india"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "200 g di cipolla, sbucciata, tritata fine",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "tritata fine",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-di-girasole",
+          "testoOriginale": "40 ml di olio di girasole",
+          "quantita": 40,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cumino",
+          "forma": "cumino-semi",
+          "testoOriginale": "1 cucchiaino di semi di cumino",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "4 spicchi di aglio, grattugiati",
+          "quantita": 4,
+          "unita": "spicchio",
+          "preparazione": "grattugiati",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "zenzero",
+          "forma": "zenzero-fresco",
+          "testoOriginale": "20 g di zenzero fresco, grattugiato",
+          "quantita": 20,
+          "unita": "g",
+          "preparazione": "grattugiato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "semi-cor",
+          "forma": "coriandolo-macinato",
+          "testoOriginale": "2 cucchiaini di semi di coriandolo macinati",
+          "quantita": 2,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "curcuma",
+          "forma": "curcuma-macinata",
+          "testoOriginale": "½ cucchiaino di curcuma in polvere",
+          "quantita": 0.5,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "peperoncino",
+          "forma": "peperoncino-macinato",
+          "testoOriginale": "½ cucchiaino di peperoncino macinato",
+          "quantita": 0.5,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "pomodori",
+          "forma": "pomodori-pelati",
+          "testoOriginale": "400 g di pomodori pelati in scatola",
+          "quantita": 400,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "ceci",
+          "forma": "ceci-in-scatola",
+          "testoOriginale": "480 g di ceci in scatola, scolati",
+          "quantita": 480,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 480,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "200 ml di acqua",
+          "quantita": 200,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "5 g di sale fino",
+          "quantita": 5,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 5,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "garam",
+          "forma": "garam-masala",
+          "testoOriginale": "3 g di garam masala",
+          "quantita": 3,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 3,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "limone",
+          "forma": "limone-succo",
+          "testoOriginale": "15 ml di succo di limone",
+          "quantita": 15,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "coriandolo",
+          "forma": "coriandolo-fresco",
+          "testoOriginale": "10 g di coriandolo fresco",
+          "quantita": 10,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "prepara-gli-aromi",
+      "titolo": "Prepara gli aromi",
+      "fase": "preparazione",
+      "testo": "Trita {{cipolla}} di cipolla. Grattugia {{aglio}} di aglio e {{zenzero}} di zenzero.",
+      "ingredienti": [
+        "cipolla",
+        "aglio",
+        "zenzero"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Una pasta umida di aglio e zenzero."
+    },
+    {
+      "id": "rosola-la-cipolla",
+      "titolo": "Rosola la cipolla",
+      "fase": "cottura",
+      "testo": "Scalda {{olio}} di olio con {{cumino}} di semi di cumino, unisci la cipolla e cuocila con pazienza.",
+      "ingredienti": [
+        "olio",
+        "cumino",
+        "cipolla"
+      ],
+      "durata": {
+        "minuti": 14,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Casseruola larga"
+      ],
+      "risultato": "È bruno dorato: dà colore e sapore alla salsa."
+    },
+    {
+      "id": "cuoci-spezie-e",
+      "titolo": "Cuoci spezie e pomodoro",
+      "fase": "cottura",
+      "testo": "Unisci aglio, zenzero, {{semi-cor}} di coriandolo macinato, {{curcuma}} di curcuma e {{peperoncino}} di peperoncino. Dopo un minuto aggiungi {{pomodori}} di pelati.",
+      "ingredienti": [
+        "semi-cor",
+        "curcuma",
+        "peperoncino",
+        "pomodori",
+        "aglio",
+        "zenzero"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "L’olio si separa ai bordi della salsa."
+    },
+    {
+      "id": "stufa-i-ceci",
+      "titolo": "Stufa i ceci",
+      "fase": "cottura",
+      "testo": "Aggiungi {{ceci}} di ceci, {{acqua}} di acqua e {{sale}} di sale. Schiaccia qualche cece contro la parete.",
+      "ingredienti": [
+        "ceci",
+        "acqua",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": false
+      },
+      "tecnica": "stufatura",
+      "attrezzatura": [],
+      "risultato": "Salsa densa che avvolge i ceci."
+    },
+    {
+      "id": "completa",
+      "titolo": "Completa",
+      "fase": "assemblaggio",
+      "testo": "Spegni e unisci {{garam}} di garam masala, {{limone}} di succo di limone e {{coriandolo}} di coriandolo.",
+      "ingredienti": [
+        "garam",
+        "limone",
+        "coriandolo"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il profumo diventa più fresco."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Se raddoppi, rosola la cipolla in una padella larga o in due volte.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma entro 3 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/chana-masala.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Ceci speziati",
+    "autore": "Simon Law (sfllaw) from Montréal, QC, Canada",
+    "licenza": "CC BY-SA 2.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Chana_masala.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "ciotola:#8c2f39:#b9521c|salsa#c05c22|palline#e8bd6a*24@.85|cubi#c8321c*9@.45|punti#5a2412*30|foglie#3c8a3a*11"
+}

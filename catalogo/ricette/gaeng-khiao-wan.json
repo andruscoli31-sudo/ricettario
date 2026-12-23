@@ -1,0 +1,356 @@
+{
+  "id": "gaeng-khiao-wan",
+  "nome": "Curry verde di pollo",
+  "nomeOriginale": {
+    "lingua": "th",
+    "testo": "แกงเขียวหวานไก่",
+    "traslitterazione": "kaeng khiao wan kai"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Latte di cocco, pasta di curry e basilico thai: piccante, dolce e profumato.",
+  "portate": [
+    "secondo",
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 12,
+    "cottura": 37,
+    "attesa": 0,
+    "totale": 49
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "padella",
+    "bollitura"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Thailandia"
+    }
+  ],
+  "cucine": [
+    "thailandia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "latte",
+          "forma": "latte-di-cocco",
+          "testoOriginale": "400 ml di latte di cocco in scatola",
+          "quantita": 400,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pasta",
+          "forma": "pasta-di-curry-verde",
+          "testoOriginale": "50 g di pasta di curry verde",
+          "quantita": 50,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 50,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "cosce",
+          "forma": "cosce-di-pollo-disossate",
+          "testoOriginale": "500 g di sovracosce di pollo disossate, senza pelle, crude, a strisce",
+          "quantita": 500,
+          "unita": "g",
+          "preparazione": "a strisce",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 500,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "brodo",
+          "forma": "brodo-di-pollo",
+          "testoOriginale": "200 ml di brodo di pollo",
+          "quantita": 200,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "melanzane",
+          "forma": "melanzane-crude",
+          "testoOriginale": "250 g di melanzane, a pezzi",
+          "quantita": 250,
+          "unita": "g",
+          "preparazione": "a pezzi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "salsa",
+          "forma": "salsa-di-pesce",
+          "testoOriginale": "25 ml di salsa di pesce",
+          "quantita": 25,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 25,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "zucchero",
+          "forma": "zucchero-di-canna",
+          "testoOriginale": "10 g di zucchero di canna",
+          "quantita": 10,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "foglie",
+          "forma": "foglie-di-lime-kaffir",
+          "testoOriginale": "4 foglie",
+          "quantita": 4,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "quotaConsumata": {
+            "valore": 0.0,
+            "nota": "Si tolgono prima di mangiare"
+          },
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "basilico",
+          "forma": "basilico-thai",
+          "testoOriginale": "20 g di basilico thai",
+          "quantita": 20,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "peperoncino",
+          "forma": "peperoncino-fresco",
+          "testoOriginale": "15 g di peperoncino rosso fresco, affettato",
+          "quantita": 15,
+          "unita": "g",
+          "preparazione": "affettato",
+          "ruolo": "facoltativo",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "riso",
+          "forma": "riso-jasmine",
+          "testoOriginale": "280 g di riso jasmine, crudo, per servire",
+          "quantita": 280,
+          "unita": "g",
+          "preparazione": "per servire",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 280,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "420 ml di acqua, per il riso",
+          "quantita": 420,
+          "unita": "ml",
+          "preparazione": "per il riso",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 420,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "cuoci-il-riso",
+      "titolo": "Cuoci il riso",
+      "fase": "cottura",
+      "testo": "Sciacqua {{riso}} di riso. Cuocilo coperto con {{acqua}} di acqua a fuoco basso, poi lascialo riposare.",
+      "ingredienti": [
+        "riso",
+        "acqua"
+      ],
+      "durata": {
+        "minuti": 18,
+        "attesa": false
+      },
+      "tecnica": "bollitura",
+      "attrezzatura": [
+        "Pentola con coperchio"
+      ],
+      "risultato": "L’acqua è assorbita e i chicchi sono morbidi."
+    },
+    {
+      "id": "taglia-pollo-e",
+      "titolo": "Taglia pollo e melanzane",
+      "fase": "preparazione",
+      "testo": "Taglia {{cosce}} di pollo e {{melanzane}} di melanzane.",
+      "ingredienti": [
+        "cosce",
+        "melanzane"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Strisce e pezzi da un boccone."
+    },
+    {
+      "id": "friggi-la-pasta",
+      "titolo": "Friggi la pasta di curry",
+      "fase": "cottura",
+      "testo": "Scalda {{latte|0.3}} di latte di cocco finché si separa, poi unisci {{pasta}} di pasta di curry.",
+      "ingredienti": [
+        "latte",
+        "pasta"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Wok o casseruola"
+      ],
+      "risultato": "Si vede l’olio verde e il profumo è intenso."
+    },
+    {
+      "id": "cuoci-il-curry",
+      "titolo": "Cuoci il curry",
+      "fase": "cottura",
+      "testo": "Aggiungi il pollo e mescola. Versa {{latte|0.7}} di latte di cocco e {{brodo}} di brodo, poi le melanzane e {{foglie}}. Condisci con {{salsa}} di salsa di pesce e {{zucchero}} di zucchero.",
+      "ingredienti": [
+        "latte",
+        "brodo",
+        "foglie",
+        "salsa",
+        "zucchero",
+        "cosce",
+        "melanzane"
+      ],
+      "durata": {
+        "minuti": 14,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 75,
+        "dove": "cuore"
+      },
+      "attrezzatura": [],
+      "risultato": "Il pollo è cotto, almeno 75 °C al centro."
+    },
+    {
+      "id": "profuma",
+      "titolo": "Profuma",
+      "fase": "assemblaggio",
+      "testo": "Spegni e unisci {{basilico}} di basilico thai e {{peperoncino}} di peperoncino. Servi con il riso.",
+      "ingredienti": [
+        "basilico",
+        "peperoncino",
+        "riso"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Le foglie sono appena appassite."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Aumenta la pasta di curry poco alla volta: il piccante cresce più in fretta delle porzioni.",
+  "note": [],
+  "sicurezza": [
+    "Cuoci il pollo finché il centro raggiunge almeno 75 °C."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/gaeng-khiao-wan.webp",
+    "larghezza": 1200,
+    "altezza": 803,
+    "alt": "Foto del piatto: Curry verde di pollo",
+    "autore": "Takeaway",
+    "licenza": "CC BY-SA 3.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Thai_green_chicken_curry_and_roti.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "ciotola:#2c4a6e:#a9bf5c|salsa#b5c96c|pezzi#f1dcb8*9@1.3|dischi#6b3f7a/#efe6bf*8@.8|foglie#2f7d32*11@1.3|anelli#d8342a*7@.8"
+}

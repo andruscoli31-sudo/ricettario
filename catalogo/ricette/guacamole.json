@@ -1,0 +1,216 @@
+{
+  "id": "guacamole",
+  "nome": "Guacamole",
+  "nomeOriginale": {
+    "lingua": "es",
+    "testo": "Guacamole"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Avocado schiacciato grossolanamente con lime, cipolla e peperoncino.",
+  "portate": [
+    "salsa_e_condimento",
+    "antipasto"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 11,
+    "cottura": 0,
+    "attesa": 0,
+    "totale": 11
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "a_crudo"
+  ],
+  "origini": [
+    {
+      "continente": "America",
+      "paese": "Messico"
+    }
+  ],
+  "cucine": [
+    "messico"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "40 g di cipolla, sbucciata, tritata fine",
+          "quantita": 40,
+          "unita": "g",
+          "preparazione": "tritata fine",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "jalapeno",
+          "forma": "jalapeno-fresco",
+          "testoOriginale": "1 jalapeño, tritato",
+          "quantita": 1,
+          "unita": "pezzo",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "4 g di sale fino",
+          "quantita": 4,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 4,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "avocado",
+          "forma": "avocado-fresco",
+          "testoOriginale": "3 avocado",
+          "quantita": 3,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "lime",
+          "forma": "lime-succo",
+          "testoOriginale": "25 ml di succo di lime",
+          "quantita": 25,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 25,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pomodori",
+          "forma": "pomodori-freschi",
+          "testoOriginale": "100 g di pomodori maturi, a dadini",
+          "quantita": 100,
+          "unita": "g",
+          "preparazione": "a dadini",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "coriandolo",
+          "forma": "coriandolo-fresco",
+          "testoOriginale": "12 g di coriandolo fresco, tritato",
+          "quantita": 12,
+          "unita": "g",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 12,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "pesta-gli-aromi",
+      "titolo": "Pesta gli aromi",
+      "fase": "preparazione",
+      "testo": "Schiaccia {{cipolla}} di cipolla, {{jalapeno}} e {{sale}} di sale nel mortaio o in una ciotola.",
+      "ingredienti": [
+        "cipolla",
+        "jalapeno",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 6,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Mortaio o forchetta"
+      ],
+      "risultato": "Una pasta umida e profumata."
+    },
+    {
+      "id": "schiaccia-lavocado",
+      "titolo": "Schiaccia l’avocado",
+      "fase": "assemblaggio",
+      "testo": "Aggiungi la polpa di {{avocado}} e {{lime}} di succo di lime, poi schiaccia lasciando dei pezzi. Unisci {{pomodori}} di pomodori e {{coriandolo}} di coriandolo.",
+      "ingredienti": [
+        "avocado",
+        "lime",
+        "pomodori",
+        "coriandolo"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "tecnica": "a_crudo",
+      "attrezzatura": [],
+      "risultato": "Cremoso ma non liscio."
+    }
+  ],
+  "resa": {
+    "grammi": 799,
+    "origine": "somma_ingredienti"
+  },
+  "notaPorzioni": "Aggiungi il peperoncino poco alla volta: il piccante cambia molto da uno all’altro.",
+  "note": [],
+  "sicurezza": [
+    "Copri a contatto con pellicola, tieni in frigorifero e consuma in giornata. Lavati le mani dopo aver toccato il peperoncino."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/guacamole.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Guacamole",
+    "autore": "stu_spivack",
+    "licenza": "CC BY-SA 2.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:El_tango_guacamole.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "ciotola:#4a4440:#a8c65a|salsa#9cbf4e|ricciolo#c6da84|cubi#e2382c*12@.42|cubi#fff*9@.32|foglie#2f7d32*10"
+}

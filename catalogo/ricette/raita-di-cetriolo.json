@@ -1,0 +1,214 @@
+{
+  "id": "raita-di-cetriolo",
+  "nome": "Raita di cetriolo",
+  "nomeOriginale": {
+    "lingua": "hi",
+    "testo": "खीरे का रायता",
+    "traslitterazione": "khīre kā rāytā"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Yogurt e cetriolo con cumino tostato: spegne il piccante dei curry.",
+  "portate": [
+    "salsa_e_condimento",
+    "contorno"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 12,
+    "cottura": 0,
+    "attesa": 0,
+    "totale": 12
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "a_crudo"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "India"
+    }
+  ],
+  "cucine": [
+    "india"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "cumino",
+          "forma": "cumino-semi",
+          "testoOriginale": "1 cucchiaino di semi di cumino",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "cetrioli",
+          "forma": "cetrioli-crudi",
+          "testoOriginale": "200 g di cetrioli, grattugiato e strizzato",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "grattugiato e strizzato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "yogurt",
+          "forma": "yogurt-bianco",
+          "testoOriginale": "350 g di yogurt bianco intero",
+          "quantita": 350,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 350,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "3 g di sale fino",
+          "quantita": 3,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 3,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "menta",
+          "forma": "menta-fresca",
+          "testoOriginale": "8 g di menta fresca, tritata",
+          "quantita": 8,
+          "unita": "g",
+          "preparazione": "tritata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 8,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "peperoncino",
+          "forma": "peperoncino-macinato",
+          "testoOriginale": "¼ cucchiaino di peperoncino macinato",
+          "quantita": 0.25,
+          "unita": "cucchiaino",
+          "ruolo": "facoltativo",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "tosta-il-cumino",
+      "titolo": "Tosta il cumino",
+      "fase": "preparazione",
+      "testo": "Scalda {{cumino}} di semi di cumino in un padellino asciutto, poi pestali.",
+      "ingredienti": [
+        "cumino"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Padellino",
+        "Mortaio"
+      ],
+      "risultato": "Profumano e sono appena più scuri."
+    },
+    {
+      "id": "prepara-il-cetriolo",
+      "titolo": "Prepara il cetriolo",
+      "fase": "preparazione",
+      "testo": "Grattugia {{cetrioli}} di cetriolo e strizzalo.",
+      "ingredienti": [
+        "cetrioli"
+      ],
+      "durata": {
+        "minuti": 6,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Non gocciola più."
+    },
+    {
+      "id": "mescola",
+      "titolo": "Mescola",
+      "fase": "assemblaggio",
+      "testo": "Sbatti {{yogurt}} di yogurt con {{sale}} di sale. Unisci cetriolo, {{menta}} di menta, quasi tutto il cumino e {{peperoncino}} di peperoncino.",
+      "ingredienti": [
+        "yogurt",
+        "sale",
+        "menta",
+        "peperoncino",
+        "cetrioli",
+        "cumino"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "tecnica": "a_crudo",
+      "attrezzatura": [],
+      "risultato": "Fluida e cosparsa di verde."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Sala solo quando servi: il cetriolo rilascia acqua.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma entro 2 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/raita-di-cetriolo.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Raita di cetriolo",
+    "autore": "Miansari66",
+    "licenza": "CC0",
+    "urlLicenza": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "link": "https://commons.wikimedia.org/wiki/File:Kheere_Ka_Raita.JPG",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "ciotola:#c8553d:#ffffff|salsa#fbfdf6|ricciolo#e9f0dd|strisce#8cc152*16@.5|punti#8a5a2a*34|foglie#3c9a4a*8"
+}

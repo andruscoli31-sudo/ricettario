@@ -1,0 +1,311 @@
+{
+  "id": "pasta-e-fagioli",
+  "nome": "Pasta e fagioli",
+  "nomeOriginale": null,
+  "nomiAlternativi": [
+    "Pasta fasoi",
+    "Pasta e fasule"
+  ],
+  "descrizione": "Zuppa densa e contadina: metà dei fagioli si frulla e lega tutto.",
+  "portate": [
+    "primo",
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 12,
+    "cottura": 35,
+    "attesa": 0,
+    "totale": 47
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "bollitura"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Italia"
+    }
+  ],
+  "cucine": [
+    "italia"
+  ],
+  "notaOrigine": "Ne esistono versioni in quasi tutte le regioni, dal Veneto alla Campania.",
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "fagioli",
+          "forma": "fagioli-borlotti-in-scatola",
+          "testoOriginale": "480 g di fagioli borlotti in scatola, scolati",
+          "quantita": 480,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 480,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "80 g di cipolla, sbucciata, tritata",
+          "quantita": 80,
+          "unita": "g",
+          "preparazione": "tritata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 80,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "carote",
+          "forma": "carote-crude",
+          "testoOriginale": "80 g di carote, a dadini",
+          "quantita": 80,
+          "unita": "g",
+          "preparazione": "a dadini",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 80,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sedano",
+          "forma": "sedano-crudo",
+          "testoOriginale": "60 g di sedano, a dadini",
+          "quantita": 60,
+          "unita": "g",
+          "preparazione": "a dadini",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "40 ml di olio extravergine di oliva",
+          "quantita": 40,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "rosmarino",
+          "forma": "rosmarino-fresco",
+          "testoOriginale": "3 g di rosmarino fresco",
+          "quantita": 3,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 3,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "passata",
+          "forma": "passata-di-pomodoro",
+          "testoOriginale": "150 g di passata di pomodoro",
+          "quantita": 150,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "900 ml di acqua",
+          "quantita": 900,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 900,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "6 g di sale fino",
+          "quantita": 6,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 6,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "pasta",
+          "forma": "pasta-corta-secca",
+          "testoOriginale": "180 g di pasta corta secca",
+          "quantita": 180,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 180,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pepe",
+          "forma": "pepe-nero",
+          "testoOriginale": "pepe nero q.b.",
+          "quantita": null,
+          "unita": "qb",
+          "ruolo": "facoltativo",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "prepara-le-verdure",
+      "titolo": "Prepara le verdure",
+      "fase": "preparazione",
+      "testo": "Trita {{cipolla}} di cipolla, taglia a dadini {{carote}} di carote e {{sedano}} di sedano. Frulla metà di {{fagioli}} di fagioli con un po’ dell’acqua.",
+      "ingredienti": [
+        "cipolla",
+        "carote",
+        "sedano",
+        "fagioli"
+      ],
+      "durata": {
+        "minuti": 12,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Una crema liscia e una parte di fagioli interi."
+    },
+    {
+      "id": "fai-il-fondo",
+      "titolo": "Fai il fondo",
+      "fase": "cottura",
+      "testo": "Cuoci le verdure in {{olio}} di olio con {{rosmarino}} di rosmarino, a fuoco medio-basso.",
+      "ingredienti": [
+        "olio",
+        "rosmarino",
+        "cipolla",
+        "carote",
+        "sedano"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Pentola"
+      ],
+      "risultato": "Le verdure sono morbide e la cipolla è trasparente."
+    },
+    {
+      "id": "cuoci-la-zuppa",
+      "titolo": "Cuoci la zuppa",
+      "fase": "cottura",
+      "testo": "Unisci {{passata}} di passata, la crema di fagioli, i fagioli interi, {{acqua}} di acqua e {{sale}} di sale. Fai sobbollire.",
+      "ingredienti": [
+        "passata",
+        "acqua",
+        "sale",
+        "fagioli"
+      ],
+      "durata": {
+        "minuti": 15,
+        "attesa": false
+      },
+      "tecnica": "bollitura",
+      "attrezzatura": [],
+      "risultato": "Il sapore è amalgamato."
+    },
+    {
+      "id": "aggiungi-la-pasta",
+      "titolo": "Aggiungi la pasta",
+      "fase": "cottura",
+      "testo": "Versa {{pasta}} di pasta e mescola spesso: la crema tende ad attaccarsi. Servi con olio crudo e pepe.",
+      "ingredienti": [
+        "pasta",
+        "pepe"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "La pasta è al dente e la zuppa densa."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Con dosi doppie aggiungi l’acqua poco alla volta: in una pentola larga ne evapora di più.",
+  "note": [],
+  "sicurezza": [
+    "Conserva gli avanzi in frigorifero entro 2 ore e riscaldali finché bollono."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/pasta-e-fagioli.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Pasta e fagioli",
+    "autore": "Spinoziano",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Pasta_e_fagioli_cannellini.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "ciotola:#7a4a2b:#c9793f|salsa#b8622c|fagioli#8a3a24/#a85238*18|anelli#f2d79a*14|foglie#4a7a35*6"
+}

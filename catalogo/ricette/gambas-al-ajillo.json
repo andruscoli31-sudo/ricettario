@@ -1,0 +1,278 @@
+{
+  "id": "gambas-al-ajillo",
+  "nome": "Gamberi all’aglio",
+  "nomeOriginale": {
+    "lingua": "es",
+    "testo": "Gambas al ajillo"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Gamberi in olio profumato di aglio e peperoncino: pronti in pochi minuti, da mangiare con il pane.",
+  "portate": [
+    "antipasto",
+    "secondo"
+  ],
+  "sottocategorie": [
+    "Tapas"
+  ],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 10,
+    "cottura": 8,
+    "attesa": 0,
+    "totale": 18
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Spagna"
+    }
+  ],
+  "cucine": [
+    "spagna"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "gamberi",
+          "forma": "gamberi-sgusciati",
+          "testoOriginale": "500 g di gamberi sgusciati, crudi",
+          "quantita": 500,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 500,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "4 g di sale fino",
+          "quantita": 4,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 4,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "80 ml di olio extravergine di oliva",
+          "quantita": 80,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 80,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "6 spicchi di aglio, a fettine",
+          "quantita": 6,
+          "unita": "spicchio",
+          "preparazione": "a fettine",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "peperoncino",
+          "forma": "peperoncino-secco",
+          "testoOriginale": "2 peperoncini secchi",
+          "quantita": 2,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "paprica",
+          "forma": "paprica-dolce",
+          "testoOriginale": "1 cucchiaino di paprica dolce",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "limone",
+          "forma": "limone-succo",
+          "testoOriginale": "15 ml di succo di limone",
+          "quantita": 15,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "prezzemolo",
+          "forma": "prezzemolo-fresco",
+          "testoOriginale": "8 g di prezzemolo fresco, tritato",
+          "quantita": 8,
+          "unita": "g",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 8,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pane",
+          "forma": "pane-casereccio",
+          "testoOriginale": "160 g di pane casereccio, per accompagnare",
+          "quantita": 160,
+          "unita": "g",
+          "preparazione": "per accompagnare",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 160,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "asciuga-i-gamberi",
+      "titolo": "Asciuga i gamberi",
+      "fase": "preparazione",
+      "testo": "Tampona {{gamberi}} di gamberi con carta da cucina e condiscili con {{sale}} di sale. Affetta {{aglio}} di aglio.",
+      "ingredienti": [
+        "gamberi",
+        "sale",
+        "aglio"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "I gamberi sono asciutti: così non lessano."
+    },
+    {
+      "id": "profuma-lolio",
+      "titolo": "Profuma l’olio",
+      "fase": "cottura",
+      "testo": "Scalda {{olio}} di olio con l’aglio e {{peperoncino}} a fuoco medio-basso.",
+      "ingredienti": [
+        "olio",
+        "peperoncino",
+        "aglio"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella larga"
+      ],
+      "risultato": "L’aglio è biondo e l’olio profuma."
+    },
+    {
+      "id": "cuoci-i-gamberi",
+      "titolo": "Cuoci i gamberi",
+      "fase": "cottura",
+      "testo": "Alza il fuoco e cuoci i gamberi in un solo strato, girandoli una volta. Aggiungi {{paprica}} di paprica negli ultimi secondi.",
+      "ingredienti": [
+        "paprica",
+        "gamberi"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 63,
+        "dove": "cuore"
+      },
+      "attrezzatura": [],
+      "risultato": "Sono rosa e opachi fino al centro."
+    },
+    {
+      "id": "completa",
+      "titolo": "Completa",
+      "fase": "assemblaggio",
+      "testo": "Togli dal fuoco, unisci {{limone}} di succo di limone e {{prezzemolo}} di prezzemolo. Servi subito con {{pane}} di pane.",
+      "ingredienti": [
+        "limone",
+        "prezzemolo",
+        "pane"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "L’olio sfrigola ancora."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Cuoci non più di 500 g di gamberi per volta, altrimenti rilasciano acqua.",
+  "note": [],
+  "sicurezza": [
+    "Cuoci i gamberi finché sono opachi al centro, ad almeno 63 °C."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/gambas-al-ajillo.webp",
+    "larghezza": 1200,
+    "altezza": 1168,
+    "alt": "Foto del piatto: Gamberi all’aglio",
+    "autore": "Miguel Discart",
+    "licenza": "CC BY-SA 2.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:2014-07-11_23-57-48_-_Benidorm_-_50711441746.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "padella:#8a4a2c:#d98a35|salsa#e0a046|gamberi#ec5f3f/#ffd2bd*8@1.25|fette#fff3cf*10@.5|punti#b5281c*14|foglie#3c8a3a*8"
+}

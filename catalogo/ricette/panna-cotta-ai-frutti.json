@@ -1,0 +1,241 @@
+{
+  "id": "panna-cotta-ai-frutti",
+  "nome": "Panna cotta con fragole",
+  "nomeOriginale": {
+    "lingua": "it",
+    "testo": "Panna cotta"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Panna appena rappresa, che trema quando muovi il piatto, con fragole crude e limone.",
+  "portate": [
+    "dolce"
+  ],
+  "sottocategorie": [],
+  "porzioni": 6,
+  "tempi": {
+    "preparazione": 18,
+    "cottura": 6,
+    "attesa": 300,
+    "totale": 324
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "bollitura"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Italia",
+      "regione": "Piemonte"
+    }
+  ],
+  "cucine": [
+    "italia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "gelatina",
+          "forma": "gelatina-fogli",
+          "testoOriginale": "8 g di gelatina in fogli",
+          "quantita": 8,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 8,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "panna",
+          "forma": "panna-fresca",
+          "testoOriginale": "500 ml di panna fresca",
+          "quantita": 500,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 500,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "latte",
+          "forma": "latte-intero",
+          "testoOriginale": "200 ml di latte intero",
+          "quantita": 200,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "zucchero",
+          "forma": "zucchero-semolato",
+          "testoOriginale": "90 g di zucchero semolato",
+          "quantita": 90,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 90,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "estratto",
+          "forma": "estratto-di-vaniglia",
+          "testoOriginale": "1 cucchiaino di estratto di vaniglia",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "fragole",
+          "forma": "fragole-fresche",
+          "testoOriginale": "300 g di fragole",
+          "quantita": 300,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 300,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "limone",
+          "forma": "limone-succo",
+          "testoOriginale": "15 ml di succo di limone",
+          "quantita": 15,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "ammolla-la-gelatina",
+      "titolo": "Ammolla la gelatina",
+      "fase": "preparazione",
+      "testo": "Copri {{gelatina}} di gelatina con acqua fredda.",
+      "ingredienti": [
+        "gelatina"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "I fogli sono morbidi e si strizzano facilmente."
+    },
+    {
+      "id": "scalda-la-panna",
+      "titolo": "Scalda la panna",
+      "fase": "cottura",
+      "testo": "Scalda {{panna}} di panna con {{latte}} di latte, {{zucchero|0.8}} di zucchero e {{estratto}} di vaniglia, senza far bollire. Spegni e sciogli la gelatina strizzata.",
+      "ingredienti": [
+        "panna",
+        "latte",
+        "zucchero",
+        "estratto",
+        "gelatina"
+      ],
+      "durata": {
+        "minuti": 6,
+        "attesa": false
+      },
+      "tecnica": "bollitura",
+      "attrezzatura": [
+        "Pentolino"
+      ],
+      "risultato": "Lo zucchero è sciolto e non ci sono grumi."
+    },
+    {
+      "id": "fai-rassodare",
+      "titolo": "Fai rassodare",
+      "fase": "assemblaggio",
+      "testo": "Versa in 6 stampini e metti in frigorifero.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 300,
+        "attesa": true
+      },
+      "attrezzatura": [
+        "6 stampini"
+      ],
+      "risultato": "Al tocco è elastica e trema appena."
+    },
+    {
+      "id": "servi-con-le",
+      "titolo": "Servi con le fragole",
+      "fase": "assemblaggio",
+      "testo": "Taglia {{fragole}} di fragole e condiscile con {{limone}} di succo di limone e {{zucchero|0.2}} di zucchero. Sforma e completa.",
+      "ingredienti": [
+        "fragole",
+        "limone",
+        "zucchero"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Le fragole hanno fatto un po’ di sciroppo."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "La gelatina va pesata con precisione anche quando cambi le porzioni.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma entro 2 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/panna-cotta-ai-frutti.webp",
+    "larghezza": 1200,
+    "altezza": 896,
+    "alt": "Foto del piatto: Panna cotta con fragole",
+    "autore": "Kippelboy",
+    "licenza": "CC BY-SA 3.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Panacota_Il_Buco_Sabadell.JPG",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "piatto:#b7c9d3:#ffffff|cerchio#fff6e6@.62|ricciolo#fffdf7@.6|fette#e23b43/#f7848a*12@.9|foglie#4d9a48*4"
+}

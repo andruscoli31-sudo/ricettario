@@ -42,6 +42,9 @@ function conFrazione(n: number): string {
   return intero ? `${intero}${f}` : f
 }
 
+/** Come si scrive l'unità accanto a una casella: "g", "cucchiai". */
+export const simbolo = (u: Unita): string => NOMI[u]?.[1] ?? u
+
 /** "1,2 kg", "½ cucchiaino", "6 uova", "q.b." */
 export function formattaQuantita(
   valore: number | null, unita: Unita, pezzo?: { singolare: string; plurale: string },

@@ -1,0 +1,261 @@
+{
+  "id": "crepes-dolci",
+  "nome": "Crêpes",
+  "nomeOriginale": {
+    "lingua": "fr",
+    "testo": "Crêpes"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Sottili e morbide. La pastella va fatta riposare, la prima crêpe serve sempre a scaldare la padella.",
+  "portate": [
+    "dolce",
+    "preparazione_intermedia"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 12,
+    "cottura": 20,
+    "attesa": 30,
+    "totale": 62
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Francia",
+      "regione": "Bretagna"
+    }
+  ],
+  "cucine": [
+    "francia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "farina",
+          "forma": "farina-00",
+          "testoOriginale": "200 g di farina di frumento tipo 00",
+          "quantita": 200,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "3 uova",
+          "quantita": 3,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "zucchero",
+          "forma": "zucchero-semolato",
+          "testoOriginale": "20 g di zucchero semolato",
+          "quantita": 20,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "1 g di sale fino",
+          "quantita": 1,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 1,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "latte",
+          "forma": "latte-intero",
+          "testoOriginale": "450 ml di latte intero",
+          "quantita": 450,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 450,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "burro",
+          "forma": "burro-dolce",
+          "testoOriginale": "40 g di burro, fuso",
+          "quantita": 40,
+          "unita": "g",
+          "preparazione": "fuso",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "limone",
+          "forma": "limone-succo",
+          "testoOriginale": "30 ml di succo di limone, per servire",
+          "quantita": 30,
+          "unita": "ml",
+          "preparazione": "per servire",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "zucchero-velo",
+          "forma": "zucchero-a-velo",
+          "testoOriginale": "20 g di zucchero a velo, per servire",
+          "quantita": 20,
+          "unita": "g",
+          "preparazione": "per servire",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "fai-la-pastella",
+      "titolo": "Fai la pastella",
+      "fase": "preparazione",
+      "testo": "Mescola {{farina}} di farina, {{zucchero}} di zucchero e {{sale}} di sale. Aggiungi {{uova}}, poi {{latte}} di latte poco alla volta e metà di {{burro}} di burro.",
+      "ingredienti": [
+        "farina",
+        "zucchero",
+        "sale",
+        "uova",
+        "latte",
+        "burro"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Ciotola e frusta"
+      ],
+      "risultato": "La pastella è liscia e fluida come panna."
+    },
+    {
+      "id": "fai-riposare",
+      "titolo": "Fai riposare",
+      "fase": "preparazione",
+      "testo": "Copri e lascia in frigorifero.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 30,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "Le bollicine sono sparite."
+    },
+    {
+      "id": "cuoci-le-crepes",
+      "titolo": "Cuoci le crêpes",
+      "fase": "cottura",
+      "testo": "Ungi una padella calda con poco burro. Versa un mestolino di pastella, ruota per distribuirla e gira quando i bordi si staccano.",
+      "ingredienti": [
+        "burro"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella antiaderente da 24 cm"
+      ],
+      "risultato": "Macchie dorate su entrambi i lati."
+    },
+    {
+      "id": "servi",
+      "titolo": "Servi",
+      "fase": "assemblaggio",
+      "testo": "Condisci con {{zucchero-velo}} di zucchero a velo e {{limone}} di succo di limone, poi piega.",
+      "ingredienti": [
+        "zucchero-velo",
+        "limone"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Calde e flessibili."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Per molte persone usa due padelle e tieni le crêpes impilate sotto un canovaccio.",
+  "note": [],
+  "sicurezza": [
+    "La pastella contiene uova crude: tienila in frigorifero e usala in giornata."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/crepes-dolci.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Crêpes",
+    "autore": "Nicolas Ray",
+    "licenza": "CC BY-SA 3.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "link": "https://commons.wikimedia.org/wiki/File:Crepe_au_beurre.JPG",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "piatto:#e4d5c0:#ffffff|triangoli#f0c572/#d99a3e*4@1.9|punti#fff*30|spicchi#ffe45c*3|foglie#4d9a48*3"
+}

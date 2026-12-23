@@ -1,0 +1,189 @@
+{
+  "id": "te-alla-menta",
+  "nome": "Tè verde alla menta",
+  "nomeOriginale": {
+    "lingua": "ar",
+    "testo": "أتاي بالنعناع",
+    "traslitterazione": "atāy bi-n-naʿnāʿ"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Tè verde forte, molta menta fresca e zucchero, versato dall’alto per fare schiuma.",
+  "portate": [
+    "bevanda"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 5,
+    "cottura": 5,
+    "attesa": 0,
+    "totale": 10
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "bollitura"
+  ],
+  "origini": [
+    {
+      "continente": "Africa",
+      "paese": "Marocco"
+    }
+  ],
+  "cucine": [
+    "maghreb"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "te",
+          "forma": "te-verde-foglie",
+          "testoOriginale": "8 g di tè verde in foglie, tipo gunpowder",
+          "quantita": 8,
+          "unita": "g",
+          "preparazione": "tipo gunpowder",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "quotaConsumata": {
+            "valore": 0.0,
+            "nota": "Si filtra prima di servire"
+          },
+          "normalizzata": {
+            "valore": 8,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "800 ml di acqua",
+          "quantita": 800,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 800,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "menta",
+          "forma": "menta-fresca",
+          "testoOriginale": "40 g di menta fresca, a rametti",
+          "quantita": 40,
+          "unita": "g",
+          "preparazione": "a rametti",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "quotaConsumata": {
+            "valore": 0.0,
+            "nota": "Si toglie prima di servire"
+          },
+          "normalizzata": {
+            "valore": 40,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "zucchero",
+          "forma": "zucchero-semolato",
+          "testoOriginale": "50 g di zucchero semolato",
+          "quantita": 50,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 50,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "sciacqua-il-te",
+      "titolo": "Sciacqua il tè",
+      "fase": "preparazione",
+      "testo": "Porta a bollore {{acqua}} di acqua. Versane un bicchiere su {{te}} di tè, agita e butta via il liquido.",
+      "ingredienti": [
+        "acqua",
+        "te"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Teiera che va sul fuoco"
+      ],
+      "risultato": "Le foglie sono umide e meno amare."
+    },
+    {
+      "id": "infondi",
+      "titolo": "Infondi",
+      "fase": "cottura",
+      "testo": "Aggiungi il resto dell’acqua, {{menta}} di menta e {{zucchero}} di zucchero. Riporta al limite del bollore.",
+      "ingredienti": [
+        "menta",
+        "zucchero",
+        "acqua"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "tecnica": "bollitura",
+      "attrezzatura": [],
+      "risultato": "Il tè è ambrato e profuma di menta."
+    },
+    {
+      "id": "versa-dallalto",
+      "titolo": "Versa dall’alto",
+      "fase": "assemblaggio",
+      "testo": "Riempi un bicchiere e rimettilo nella teiera due volte, poi servi versando dall’alto.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Schiuma leggera in superficie."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Se raddoppi, usa una teiera più grande e aumenta il tè poco alla volta: diventa amaro.",
+  "note": [],
+  "sicurezza": [
+    "Il liquido è bollente: versa piano e lontano dai bambini."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/te-alla-menta.webp",
+    "larghezza": 1200,
+    "altezza": 800,
+    "alt": "Foto del piatto: Tè verde alla menta",
+    "autore": "Adam Harangozó",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Mint_tea,_Marrakesh.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "bicchiere:#e7d9b0:#c98a2a|ricciolo#e8bf6a@.5|foglie#3c9a4a*12@1.3|gocce#fff0c0*8"
+}

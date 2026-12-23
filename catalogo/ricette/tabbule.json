@@ -1,0 +1,258 @@
+{
+  "id": "tabbule",
+  "nome": "Tabbulè",
+  "nomeOriginale": {
+    "lingua": "ar",
+    "testo": "تبولة",
+    "traslitterazione": "tabbūla"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Un’insalata di prezzemolo con un po’ di bulgur, non il contrario.",
+  "portate": [
+    "insalata",
+    "antipasto"
+  ],
+  "sottocategorie": [
+    "Meze"
+  ],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 23,
+    "cottura": 0,
+    "attesa": 15,
+    "totale": 38
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "a_crudo"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Libano",
+      "areaCulturale": "Levante"
+    }
+  ],
+  "cucine": [
+    "levante"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "bulgur",
+          "forma": "bulgur-secco",
+          "testoOriginale": "40 g di bulgur fine",
+          "quantita": 40,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "limone",
+          "forma": "limone-succo",
+          "testoOriginale": "60 ml di succo di limone",
+          "quantita": 60,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pomodori",
+          "forma": "pomodori-freschi",
+          "testoOriginale": "250 g di pomodori maturi, a dadini piccoli",
+          "quantita": 250,
+          "unita": "g",
+          "preparazione": "a dadini piccoli",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "prezzemolo",
+          "forma": "prezzemolo-fresco",
+          "testoOriginale": "150 g di prezzemolo fresco, solo foglie",
+          "quantita": 150,
+          "unita": "g",
+          "preparazione": "solo foglie",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "menta",
+          "forma": "menta-fresca",
+          "testoOriginale": "20 g di menta fresca, solo foglie",
+          "quantita": 20,
+          "unita": "g",
+          "preparazione": "solo foglie",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipollotto",
+          "forma": "cipollotto-fresco",
+          "testoOriginale": "40 g di cipollotti, tritati",
+          "quantita": 40,
+          "unita": "g",
+          "preparazione": "tritati",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "60 ml di olio extravergine di oliva",
+          "quantita": 60,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "5 g di sale fino",
+          "quantita": 5,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 5,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "ammorbidisci-il-bulgur",
+      "titolo": "Ammorbidisci il bulgur",
+      "fase": "preparazione",
+      "testo": "Sciacqua {{bulgur}} di bulgur fine e mescolalo con {{limone}} di succo di limone e {{pomodori}} di pomodori.",
+      "ingredienti": [
+        "bulgur",
+        "limone",
+        "pomodori"
+      ],
+      "durata": {
+        "minuti": 15,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "I chicchi diventano teneri assorbendo il succo."
+    },
+    {
+      "id": "trita-le-erbe",
+      "titolo": "Trita le erbe",
+      "fase": "preparazione",
+      "testo": "Asciuga molto bene {{prezzemolo}} di prezzemolo e {{menta}} di menta, poi tritali con un coltello affilato. Trita {{cipollotto}} di cipollotti.",
+      "ingredienti": [
+        "prezzemolo",
+        "menta",
+        "cipollotto"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Coltello ben affilato"
+      ],
+      "risultato": "Foglie tagliate nette, non schiacciate né bagnate."
+    },
+    {
+      "id": "condisci",
+      "titolo": "Condisci",
+      "fase": "assemblaggio",
+      "testo": "Mescola tutto con {{olio}} di olio e {{sale}} di sale. Servi subito.",
+      "ingredienti": [
+        "olio",
+        "sale",
+        "prezzemolo",
+        "menta",
+        "bulgur"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "tecnica": "a_crudo",
+      "attrezzatura": [],
+      "risultato": "Le erbe sono lucide ma ancora gonfie."
+    }
+  ],
+  "resa": {
+    "grammi": 622,
+    "origine": "somma_ingredienti"
+  },
+  "notaPorzioni": "Per molte persone trita le erbe in anticipo, ma condiscile solo alla fine.",
+  "note": [
+    "Serve il bulgur fine: quello grosso va prima cotto."
+  ],
+  "sicurezza": [],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/tabbule.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Tabbulè",
+    "autore": "cyclonebill",
+    "licenza": "CC BY-SA 2.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Tabbouleh.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "ciotola:#e9dcc3:#dcedc4|salsa#5aa845|foglie#2f8a3b/#8fd07a*70@1.15|cubi#e2382c*18@.5|cubi#fff*9@.35|punti#e9c98a*30"
+}

@@ -1,0 +1,243 @@
+{
+  "id": "pai-huanggua",
+  "nome": "Cetrioli schiacciati",
+  "nomeOriginale": {
+    "lingua": "zh",
+    "testo": "拍黄瓜",
+    "traslitterazione": "pāi huángguā"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Schiacciare i cetrioli invece di affettarli crea crepe che trattengono aglio, aceto e sesamo.",
+  "portate": [
+    "contorno",
+    "antipasto"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 10,
+    "cottura": 0,
+    "attesa": 15,
+    "totale": 25
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "a_crudo"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Cina"
+    }
+  ],
+  "cucine": [
+    "cina"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "cetrioli",
+          "forma": "cetrioli-crudi",
+          "testoOriginale": "500 g di cetrioli",
+          "quantita": 500,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 500,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "4 g di sale fino",
+          "quantita": 4,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 4,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "3 spicchi di aglio, tritati",
+          "quantita": 3,
+          "unita": "spicchio",
+          "preparazione": "tritati",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "salsa",
+          "forma": "salsa-di-soia-chiara",
+          "testoOriginale": "15 ml di salsa di soia chiara",
+          "quantita": 15,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aceto",
+          "forma": "aceto-di-riso",
+          "testoOriginale": "20 ml di aceto di riso",
+          "quantita": 20,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "zucchero",
+          "forma": "zucchero-semolato",
+          "testoOriginale": "5 g di zucchero semolato",
+          "quantita": 5,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 5,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-di-sesamo",
+          "testoOriginale": "10 ml di olio di sesamo tostato",
+          "quantita": 10,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "peperoncino",
+          "forma": "peperoncino-macinato",
+          "testoOriginale": "½ cucchiaino di peperoncino macinato",
+          "quantita": 0.5,
+          "unita": "cucchiaino",
+          "ruolo": "facoltativo",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "schiaccia-i-cetrioli",
+      "titolo": "Schiaccia i cetrioli",
+      "fase": "preparazione",
+      "testo": "Appoggia la lama larga sui {{cetrioli}} di cetrioli e dai un colpo con il palmo. Taglia a bocconi.",
+      "ingredienti": [
+        "cetrioli"
+      ],
+      "durata": {
+        "minuti": 6,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Pezzi irregolari e crepati."
+    },
+    {
+      "id": "salali",
+      "titolo": "Salali",
+      "fase": "preparazione",
+      "testo": "Mescola con {{sale}} di sale e lascia scolare in un colino.",
+      "ingredienti": [
+        "sale",
+        "cetrioli"
+      ],
+      "durata": {
+        "minuti": 15,
+        "attesa": true
+      },
+      "attrezzatura": [
+        "Colino"
+      ],
+      "risultato": "Hanno rilasciato acqua e sono più croccanti."
+    },
+    {
+      "id": "condisci",
+      "titolo": "Condisci",
+      "fase": "assemblaggio",
+      "testo": "Mescola {{aglio}} di aglio, {{salsa}} di salsa di soia, {{aceto}} di aceto di riso, {{zucchero}} di zucchero, {{olio}} di olio di sesamo e {{peperoncino}} di peperoncino. Unisci i cetrioli.",
+      "ingredienti": [
+        "aglio",
+        "salsa",
+        "aceto",
+        "zucchero",
+        "olio",
+        "peperoncino",
+        "cetrioli"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "tecnica": "a_crudo",
+      "attrezzatura": [],
+      "risultato": "Lucidi e ben coperti dal condimento."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Condisci poco prima di servire, qualunque sia la quantità.",
+  "note": [],
+  "sicurezza": [
+    "Schiaccia tenendo le dita lontane dal filo della lama. Consuma in giornata."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/pai-huanggua.webp",
+    "larghezza": 1200,
+    "altezza": 800,
+    "alt": "Foto del piatto: Cetrioli schiacciati",
+    "autore": "Daniela Eftimova",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B8%D0%BD%D0%B5%D1%81%D0%BA%D0%B0_%D1%81%D0%B0%D0%BB%D0%B0%D1%82%D0%B0_%D1%81%D0%BE_%D0%BA%D1%80%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%86%D0%B0_%D0%B8_%D0%BB%D1%83%D0%BA.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "piatto:#30434f:#f3f6f1|pezzi#6fae45/#cfe8a8*17@1.2|punti#fff3cf*26|punti#c5281c*18|gocce#7a3f14*8"
+}

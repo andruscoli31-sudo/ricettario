@@ -1,0 +1,206 @@
+{
+  "id": "pico-de-gallo",
+  "nome": "Pico de gallo",
+  "nomeOriginale": {
+    "lingua": "es",
+    "testo": "Pico de gallo"
+  },
+  "nomiAlternativi": [
+    "Salsa mexicana"
+  ],
+  "descrizione": "Pomodoro, cipolla, coriandolo e lime tagliati piccoli: fresca, non frullata.",
+  "portate": [
+    "salsa_e_condimento"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 12,
+    "cottura": 0,
+    "attesa": 0,
+    "totale": 12
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "a_crudo"
+  ],
+  "origini": [
+    {
+      "continente": "America",
+      "paese": "Messico"
+    }
+  ],
+  "cucine": [
+    "messico"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "pomodori",
+          "forma": "pomodori-freschi",
+          "testoOriginale": "400 g di pomodori maturi, a dadini",
+          "quantita": 400,
+          "unita": "g",
+          "preparazione": "a dadini",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "80 g di cipolla, sbucciata, tritata",
+          "quantita": 80,
+          "unita": "g",
+          "preparazione": "tritata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 80,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "jalapeno",
+          "forma": "jalapeno-fresco",
+          "testoOriginale": "1 jalapeño, tritato",
+          "quantita": 1,
+          "unita": "pezzo",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "coriandolo",
+          "forma": "coriandolo-fresco",
+          "testoOriginale": "15 g di coriandolo fresco, tritato",
+          "quantita": 15,
+          "unita": "g",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "lime",
+          "forma": "lime-succo",
+          "testoOriginale": "25 ml di succo di lime",
+          "quantita": 25,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 25,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "4 g di sale fino",
+          "quantita": 4,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 4,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "taglia-tutto-piccolo",
+      "titolo": "Taglia tutto piccolo",
+      "fase": "preparazione",
+      "testo": "Taglia {{pomodori}} di pomodori, {{cipolla}} di cipolla, {{jalapeno}} e {{coriandolo}} di coriandolo.",
+      "ingredienti": [
+        "pomodori",
+        "cipolla",
+        "jalapeno",
+        "coriandolo"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Dadini di mezzo centimetro."
+    },
+    {
+      "id": "condisci",
+      "titolo": "Condisci",
+      "fase": "assemblaggio",
+      "testo": "Mescola con {{lime}} di succo di lime e {{sale}} di sale. Aspetta qualche minuto prima di servire.",
+      "ingredienti": [
+        "lime",
+        "sale",
+        "pomodori",
+        "cipolla",
+        "jalapeno",
+        "coriandolo"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "tecnica": "a_crudo",
+      "attrezzatura": [],
+      "risultato": "Si forma un po’ di succo sul fondo."
+    }
+  ],
+  "resa": {
+    "grammi": 539,
+    "origine": "somma_ingredienti"
+  },
+  "notaPorzioni": "Con molte porzioni scola il succo in eccesso prima di servire.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma entro un giorno."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/pico-de-gallo.webp",
+    "larghezza": 1200,
+    "altezza": 831,
+    "alt": "Foto del piatto: Pico de gallo",
+    "autore": "jeffreyw",
+    "licenza": "CC BY 2.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Mmm..._Pico_de_Gallo_(5923456035).jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "ciotola:#e9dcc3:#d8482c|cubi#e2382c*30@.6|cubi#fff*20@.42|cubi#5aa845*13@.36|foglie#2f7d32*13"
+}

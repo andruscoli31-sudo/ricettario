@@ -1,0 +1,298 @@
+{
+  "id": "quinoa-con-verdure",
+  "nome": "Insalata di quinoa",
+  "nomeOriginale": {
+    "lingua": "es",
+    "testo": "Ensalada de quinua"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Quinoa ben sgranata con mais, avocado, lime e coriandolo.",
+  "portate": [
+    "insalata",
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 11,
+    "cottura": 16,
+    "attesa": 20,
+    "totale": 47
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "bollitura"
+  ],
+  "origini": [
+    {
+      "continente": "America",
+      "paese": "Perù"
+    }
+  ],
+  "cucine": [
+    "peru"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "quinoa",
+          "forma": "quinoa-cruda",
+          "testoOriginale": "200 g di quinoa",
+          "quantita": 200,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "380 ml di acqua",
+          "quantita": 380,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 380,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "5 g di sale fino",
+          "quantita": 5,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 5,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "mais",
+          "forma": "mais-in-scatola",
+          "testoOriginale": "150 g di mais in scatola, scolato",
+          "quantita": 150,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pomodorini",
+          "forma": "pomodorini",
+          "testoOriginale": "200 g di pomodorini, a metà",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "a metà",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-rossa",
+          "testoOriginale": "60 g di cipolla rossa, sbucciata, tritata",
+          "quantita": 60,
+          "unita": "g",
+          "preparazione": "tritata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "avocado",
+          "forma": "avocado-fresco",
+          "testoOriginale": "1 avocado, a cubi",
+          "quantita": 1,
+          "unita": "pezzo",
+          "preparazione": "a cubi",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "coriandolo",
+          "forma": "coriandolo-fresco",
+          "testoOriginale": "15 g di coriandolo fresco",
+          "quantita": 15,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "lime",
+          "forma": "lime-succo",
+          "testoOriginale": "40 ml di succo di lime",
+          "quantita": 40,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "35 ml di olio extravergine di oliva",
+          "quantita": 35,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 35,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "cuoci-la-quinoa",
+      "titolo": "Cuoci la quinoa",
+      "fase": "cottura",
+      "testo": "Sciacqua a lungo {{quinoa}} di quinoa. Cuocila coperta con {{acqua}} di acqua e {{sale|0.5}} di sale.",
+      "ingredienti": [
+        "quinoa",
+        "acqua",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 16,
+        "attesa": false
+      },
+      "tecnica": "bollitura",
+      "attrezzatura": [
+        "Colino fine",
+        "Pentola"
+      ],
+      "risultato": "I semi sono trasparenti e si vede il germe a spirale."
+    },
+    {
+      "id": "fai-raffreddare",
+      "titolo": "Fai raffreddare",
+      "fase": "assemblaggio",
+      "testo": "Stendi la quinoa su un vassoio.",
+      "ingredienti": [
+        "quinoa"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "È fredda e sgranata."
+    },
+    {
+      "id": "taglia-le-verdure",
+      "titolo": "Taglia le verdure",
+      "fase": "preparazione",
+      "testo": "Taglia {{pomodorini}} di pomodorini, {{cipolla}} di cipolla e {{avocado}}. Trita {{coriandolo}} di coriandolo.",
+      "ingredienti": [
+        "pomodorini",
+        "cipolla",
+        "avocado",
+        "coriandolo"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Pezzi piccoli."
+    },
+    {
+      "id": "condisci",
+      "titolo": "Condisci",
+      "fase": "assemblaggio",
+      "testo": "Mescola quinoa, verdure e {{mais}} di mais con {{lime}} di succo di lime, {{olio}} di olio e {{sale|0.5}} di sale.",
+      "ingredienti": [
+        "mais",
+        "lime",
+        "olio",
+        "sale",
+        "quinoa",
+        "pomodorini",
+        "cipolla",
+        "avocado",
+        "coriandolo"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Lucida e profumata di lime."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "L’avocado annerisce: con molte porzioni aggiungilo all’ultimo.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma entro 2 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/quinoa-con-verdure.webp",
+    "larghezza": 1200,
+    "altezza": 810,
+    "alt": "Foto del piatto: Insalata di quinoa",
+    "autore": "Jennifer from Vancouver, Canada",
+    "licenza": "CC BY 2.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Summer_Quinoa_Salad_(Vegan)_(7475479352).jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "ciotola:#a8336a:#f4ead2|riso#ead9ae/#d9bf86*150@.6|palline#ffcf3a*20@.5|pezzi#e2382c*10@.7|cubi#9cc152*10@.75|foglie#2f7d32*10"
+}

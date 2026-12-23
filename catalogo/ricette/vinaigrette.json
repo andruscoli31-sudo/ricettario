@@ -1,0 +1,173 @@
+{
+  "id": "vinaigrette",
+  "nome": "Vinaigrette alla senape",
+  "nomeOriginale": {
+    "lingua": "fr",
+    "testo": "Vinaigrette"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Il condimento di base per le insalate: tre parti di olio e una di aceto.",
+  "portate": [
+    "salsa_e_condimento"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 5,
+    "cottura": 0,
+    "attesa": 0,
+    "totale": 5
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "a_crudo"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Francia"
+    }
+  ],
+  "cucine": [
+    "francia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "aceto",
+          "forma": "aceto-di-vino-rosso",
+          "testoOriginale": "20 ml di aceto di vino rosso",
+          "quantita": 20,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "2 g di sale fino",
+          "quantita": 2,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 2,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "senape",
+          "forma": "senape-di-digione",
+          "testoOriginale": "10 g di senape di Digione",
+          "quantita": 10,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "60 ml di olio extravergine di oliva",
+          "quantita": 60,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pepe",
+          "forma": "pepe-nero",
+          "testoOriginale": "pepe nero q.b.",
+          "quantita": null,
+          "unita": "qb",
+          "ruolo": "facoltativo",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "sciogli-il-sale",
+      "titolo": "Sciogli il sale",
+      "fase": "preparazione",
+      "testo": "Mescola {{aceto}} di aceto con {{sale}} di sale, poi unisci {{senape}} di senape.",
+      "ingredienti": [
+        "aceto",
+        "sale",
+        "senape"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il sale non si sente più sotto la frusta."
+    },
+    {
+      "id": "emulsiona",
+      "titolo": "Emulsiona",
+      "fase": "assemblaggio",
+      "testo": "Versa {{olio}} di olio a filo mescolando con energia. Finisci con il pepe.",
+      "ingredienti": [
+        "olio",
+        "pepe"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "tecnica": "a_crudo",
+      "attrezzatura": [
+        "Ciotola e frusta",
+        "Oppure barattolo da agitare"
+      ],
+      "risultato": "La salsa è opaca e leggermente densa."
+    }
+  ],
+  "resa": {
+    "grammi": 87,
+    "origine": "somma_ingredienti"
+  },
+  "notaPorzioni": "Il rapporto tra olio e aceto resta uguale: assaggia prima di aggiungere altro sale.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma entro una settimana."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "ciotola:#ffffff:#e4c04a|salsa#dcb63e|ricciolo#f3dd88|gocce#b98a1c*12|punti#5a4320*30"
+}

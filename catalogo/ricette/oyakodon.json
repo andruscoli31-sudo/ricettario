@@ -1,0 +1,316 @@
+{
+  "id": "oyakodon",
+  "nome": "Riso con pollo e uova",
+  "nomeOriginale": {
+    "lingua": "ja",
+    "testo": "親子丼",
+    "traslitterazione": "oyakodon"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Pollo e uova in un brodo dolce e salato, sopra il riso caldo. Il nome significa \"genitore e figlio\".",
+  "portate": [
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 2,
+  "tempi": {
+    "preparazione": 9,
+    "cottura": 37,
+    "attesa": 0,
+    "totale": 46
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "padella",
+    "bollitura"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Giappone"
+    }
+  ],
+  "cucine": [
+    "giappone"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "riso",
+          "forma": "riso-giapponese",
+          "testoOriginale": "160 g di riso giapponese a chicco corto, crudo",
+          "quantita": 160,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 160,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "210 ml di acqua, per il riso",
+          "quantita": 210,
+          "unita": "ml",
+          "preparazione": "per il riso",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 210,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cosce",
+          "forma": "cosce-di-pollo-disossate",
+          "testoOriginale": "250 g di sovracosce di pollo disossate, senza pelle, crude, a bocconi",
+          "quantita": 250,
+          "unita": "g",
+          "preparazione": "a bocconi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "100 g di cipolla, sbucciata, a fette sottili",
+          "quantita": 100,
+          "unita": "g",
+          "preparazione": "a fette sottili",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "brodo",
+          "forma": "brodo-di-pollo",
+          "testoOriginale": "150 ml di brodo di pollo",
+          "quantita": 150,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "salsa",
+          "forma": "salsa-di-soia-chiara",
+          "testoOriginale": "30 ml di salsa di soia chiara",
+          "quantita": 30,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "mirin",
+          "forma": "mirin",
+          "testoOriginale": "30 ml di mirin",
+          "quantita": 30,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "zucchero",
+          "forma": "zucchero-semolato",
+          "testoOriginale": "5 g di zucchero semolato",
+          "quantita": 5,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 5,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "4 uova",
+          "quantita": 4,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "cipollotto",
+          "forma": "cipollotto-fresco",
+          "testoOriginale": "15 g di cipollotti, a rondelle",
+          "quantita": 15,
+          "unita": "g",
+          "preparazione": "a rondelle",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "cuoci-il-riso",
+      "titolo": "Cuoci il riso",
+      "fase": "cottura",
+      "testo": "Sciacqua {{riso}} di riso e cuocilo coperto con {{acqua}} di acqua a fuoco basso. Fallo riposare 10 minuti.",
+      "ingredienti": [
+        "riso",
+        "acqua"
+      ],
+      "durata": {
+        "minuti": 25,
+        "attesa": false
+      },
+      "tecnica": "bollitura",
+      "attrezzatura": [
+        "Pentola con coperchio"
+      ],
+      "risultato": "È lucido e leggermente appiccicoso."
+    },
+    {
+      "id": "taglia",
+      "titolo": "Taglia",
+      "fase": "preparazione",
+      "testo": "Taglia {{cosce}} di pollo a bocconi e {{cipolla}} di cipolla a fette. Sbatti appena {{uova}}.",
+      "ingredienti": [
+        "cosce",
+        "cipolla",
+        "uova"
+      ],
+      "durata": {
+        "minuti": 7,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Si vedono ancora albume e tuorlo separati."
+    },
+    {
+      "id": "cuoci-il-pollo",
+      "titolo": "Cuoci il pollo",
+      "fase": "cottura",
+      "testo": "Scalda {{brodo}} di brodo con {{salsa}} di salsa di soia, {{mirin}} di mirin e {{zucchero}} di zucchero. Aggiungi cipolla e pollo.",
+      "ingredienti": [
+        "brodo",
+        "salsa",
+        "mirin",
+        "zucchero",
+        "cosce",
+        "cipolla"
+      ],
+      "durata": {
+        "minuti": 9,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 75,
+        "dove": "cuore"
+      },
+      "attrezzatura": [
+        "Padella"
+      ],
+      "risultato": "Il pollo è cotto, almeno 75 °C al centro."
+    },
+    {
+      "id": "lega-con-le",
+      "titolo": "Lega con le uova",
+      "fase": "cottura",
+      "testo": "Versa le uova in due volte, copri e cuoci piano.",
+      "ingredienti": [
+        "uova"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [],
+      "risultato": "Uova rapprese e ancora morbide."
+    },
+    {
+      "id": "servi",
+      "titolo": "Servi",
+      "fase": "assemblaggio",
+      "testo": "Fai scivolare tutto sul riso e completa con {{cipollotto}} di cipollotti.",
+      "ingredienti": [
+        "cipollotto",
+        "riso"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il riso assorbe il brodo."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Cuoci due porzioni per padella, così le uova si rapprendono in modo uniforme.",
+  "note": [],
+  "sicurezza": [
+    "Cuoci il pollo ad almeno 75 °C. In Giappone le uova restano quasi crude: per persone fragili cuocile del tutto (71 °C)."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/oyakodon.webp",
+    "larghezza": 1200,
+    "altezza": 801,
+    "alt": "Foto del piatto: Riso con pollo e uova",
+    "autore": "Ocdp",
+    "licenza": "CC0",
+    "urlLicenza": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "link": "https://commons.wikimedia.org/wiki/File:Oyakodon_003.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "ciotola:#23395b:#fff5dc|riso#fffaf0*90|macchie#ffcf4a*13@1.4|pezzi#e2b57c*9@1.1|strisce#f6ead0*7|anelli#4f9a3c*12@.55"
+}

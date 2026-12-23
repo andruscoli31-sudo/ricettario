@@ -1,0 +1,51 @@
+/* Tinte per cucina, generate una volta e controllate: testo --tinta su --velo e bianco su --tinta almeno 5:1. */
+[data-cucina='levante'] { --g1: #0c4450; --g2: #17808d; --g3: #eeb34a; --g4: #f8ebc9; --tinta: #126572; --velo: #dae7e7; }
+[data-cucina='cina'] { --g1: #6d0f1c; --g2: #c0262d; --g3: #f0805c; --g4: #ffe2d2; --tinta: #ae2129; --velo: #f0dcdb; }
+[data-cucina='italia'] { --g1: #2c451c; --g2: #5d8130; --g3: #bccb5c; --g4: #f3f2c8; --tinta: #476627; --velo: #e3e8db; }
+[data-cucina='spagna'] { --g1: #84370a; --g2: #dc6d06; --g3: #fbb034; --g4: #ffeab9; --tinta: #9b4509; --velo: #f3e5d6; }
+[data-cucina='thailandia'] { --g1: #48195a; --g2: #912f88; --g3: #f393b3; --g4: #ffe2e8; --tinta: #912f88; --velo: #eadde7; }
+[data-cucina='francia'] { --g1: #1c2f63; --g2: #3c62b8; --g3: #f2a7a0; --g4: #fbeae4; --tinta: #3557a5; --velo: #dfe3ed; }
+[data-cucina='grecia'] { --g1: #0b3f7a; --g2: #2175c4; --g3: #8fcbf0; --g4: #f2f8fc; --tinta: #175da3; --velo: #dbe6ee; }
+[data-cucina='turchia'] { --g1: #0d4a4f; --g2: #128a86; --g3: #f07f5a; --g4: #fdebd6; --tinta: #0f6869; --velo: #d9e9e6; }
+[data-cucina='maghreb'] { --g1: #7a2e1a; --g2: #c65a2e; --g3: #f2b05e; --g4: #fdeccb; --tinta: #9b4123; --velo: #f0e2db; }
+[data-cucina='india'] { --g1: #7d2412; --g2: #d6521c; --g3: #f9b233; --g4: #fff0c9; --tinta: #a43816; --velo: #f3e1d9; }
+[data-cucina='giappone'] { --g1: #1d2a4d; --g2: #3f5591; --g3: #e8604c; --g4: #f6efe4; --tinta: #3f5591; --velo: #dfe2e8; }
+[data-cucina='corea'] { --g1: #3a1f5c; --g2: #b83268; --g3: #f5c242; --g4: #f4ecdf; --tinta: #9c2e65; --velo: #efdde2; }
+[data-cucina='vietnam'] { --g1: #1c4d2e; --g2: #3b8a4a; --g3: #f4c95d; --g4: #f8f3d4; --tinta: #2b6a3b; --velo: #dee9df; }
+[data-cucina='messico'] { --g1: #5c1340; --g2: #c2246e; --g3: #f7a823; --g4: #ffeccf; --tinta: #a51f61; --velo: #f0dbe3; }
+[data-cucina='peru'] { --g1: #4a1d3f; --g2: #a0304f; --g3: #f29a4a; --g4: #fbe6cf; --tinta: #a0304f; --velo: #ecdddf; }
+[data-cucina='brasile'] { --g1: #0f4d33; --g2: #1f8a4c; --g3: #f4cc3a; --g4: #f6f7d2; --tinta: #176a3f; --velo: #dbe9df; }
+[data-cucina='africa-occidentale'] { --g1: #3b2a14; --g2: #a8431c; --g3: #f0b429; --g4: #f8ecc8; --tinta: #973f1b; --velo: #eddfd9; }
+[data-cucina='etiopia'] { --g1: #2f3d1a; --g2: #6f7f1f; --g3: #e8a33d; --g4: #f8efcf; --tinta: #53621d; --velo: #e5e7d9; }
+[data-cucina='ungheria'] { --g1: #6a1420; --g2: #b52d35; --g3: #7fae5a; --g4: #fbefe3; --tinta: #a92932; --velo: #eedddc; }
+[data-cucina='regno-unito'] { --g1: #3a1a2e; --g2: #7a3350; --g3: #e0a85c; --g4: #f5e6da; --tinta: #7a3350; --velo: #e7dddf; }
+[data-cucina='stati-uniti'] { --g1: #1f3350; --g2: #3f6a96; --g3: #e2714b; --g4: #faeedd; --tinta: #385e87; --velo: #dfe5e8; }
+[data-cucina='scandinavia'] { --g1: #143c4e; --g2: #2f7d95; --g3: #f2c14e; --g4: #eef6f5; --tinta: #246379; --velo: #dde7e8; }
+[data-cucina='caraibi'] { --g1: #0c4a52; --g2: #0f8f8a; --g3: #ffa64d; --g4: #fff1d0; --tinta: #0d686a; --velo: #d9e9e7; }
+[data-cucina='indonesia'] { --g1: #4d2412; --g2: #a4511e; --g3: #e3b04b; --g4: #f7ead0; --tinta: #91471b; --velo: #ece1d9; }
+[data-cucina='iran'] { --g1: #123a5a; --g2: #1f7a94; --g3: #e89aa6; --g4: #f7ebe6; --tinta: #1a617d; --velo: #dbe7e8; }
+[data-tema='scuro'] [data-cucina='levante'] { --tinta: #f2c677; --velo: #122c32; }
+[data-tema='scuro'] [data-cucina='cina'] { --tinta: #f4a085; --velo: #3e141b; }
+[data-tema='scuro'] [data-cucina='italia'] { --tinta: #cdd885; --velo: #202d1b; }
+[data-tema='scuro'] [data-cucina='spagna'] { --tinta: #fcc467; --velo: #482613; }
+[data-tema='scuro'] [data-cucina='thailandia'] { --tinta: #f6aec6; --velo: #2d1937; }
+[data-tema='scuro'] [data-cucina='francia'] { --tinta: #f5bdb8; --velo: #19233b; }
+[data-tema='scuro'] [data-cucina='grecia'] { --tinta: #abd8f4; --velo: #122a45; }
+[data-tema='scuro'] [data-cucina='turchia'] { --tinta: #f5a990; --velo: #122f32; }
+[data-tema='scuro'] [data-cucina='maghreb'] { --tinta: #f5c486; --velo: #44221a; }
+[data-tema='scuro'] [data-cucina='india'] { --tinta: #fac566; --velo: #451e16; }
+[data-tema='scuro'] [data-cucina='giappone'] { --tinta: #ef9486; --velo: #1a2131; }
+[data-tema='scuro'] [data-cucina='corea'] { --tinta: #f8d171; --velo: #271c37; }
+[data-tema='scuro'] [data-cucina='vietnam'] { --tinta: #f7d685; --velo: #193023; }
+[data-tema='scuro'] [data-cucina='messico'] { --tinta: #f9be5a; --velo: #36162b; }
+[data-tema='scuro'] [data-cucina='peru'] { --tinta: #f5b377; --velo: #2e1b2a; }
+[data-tema='scuro'] [data-cucina='brasile'] { --tinta: #f7d96b; --velo: #133025; }
+[data-tema='scuro'] [data-cucina='africa-occidentale'] { --tinta: #f4c75e; --velo: #272117; }
+[data-tema='scuro'] [data-cucina='etiopia'] { --tinta: #eeba6e; --velo: #22291a; }
+[data-tema='scuro'] [data-cucina='ungheria'] { --tinta: #9fc283; --velo: #3c171c; }
+[data-tema='scuro'] [data-cucina='regno-unito'] { --tinta: #e8be85; --velo: #271923; }
+[data-tema='scuro'] [data-cucina='stati-uniti'] { --tinta: #eb9f86; --velo: #1b2532; }
+[data-tema='scuro'] [data-cucina='scandinavia'] { --tinta: #f5d07a; --velo: #162931; }
+[data-tema='scuro'] [data-cucina='caraibi'] { --tinta: #ffbc7a; --velo: #122f33; }
+[data-tema='scuro'] [data-cucina='indonesia'] { --tinta: #eac478; --velo: #2f1e16; }
+[data-tema='scuro'] [data-cucina='iran'] { --tinta: #eeb3bc; --velo: #152837; }

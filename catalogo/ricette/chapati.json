@@ -1,0 +1,214 @@
+{
+  "id": "chapati",
+  "nome": "Chapati",
+  "nomeOriginale": {
+    "lingua": "hi",
+    "testo": "चपाती",
+    "traslitterazione": "capātī"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Pane piatto di sola farina integrale e acqua, che si gonfia sulla piastra.",
+  "portate": [
+    "pane_e_forno"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 22,
+    "cottura": 14,
+    "attesa": 30,
+    "totale": 66
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "India"
+    }
+  ],
+  "cucine": [
+    "india"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "farina",
+          "forma": "farina-integrale",
+          "testoOriginale": "250 g di farina integrale di frumento",
+          "quantita": 250,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "4 g di sale fino",
+          "quantita": 4,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 4,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "160 ml di acqua, tiepida",
+          "quantita": 160,
+          "unita": "ml",
+          "preparazione": "tiepida",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 160,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "farina-stendere",
+          "forma": "farina-integrale",
+          "testoOriginale": "30 g di farina integrale di frumento, per stendere",
+          "quantita": 30,
+          "unita": "g",
+          "preparazione": "per stendere",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "ghi",
+          "forma": "ghi",
+          "testoOriginale": "20 g di ghi, per spennellare",
+          "quantita": 20,
+          "unita": "g",
+          "preparazione": "per spennellare",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "impasta",
+      "titolo": "Impasta",
+      "fase": "preparazione",
+      "testo": "Mescola {{farina}} di farina con {{sale}} di sale. Aggiungi {{acqua}} di acqua e lavora l’impasto.",
+      "ingredienti": [
+        "farina",
+        "sale",
+        "acqua"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Ciotola"
+      ],
+      "risultato": "È morbido, liscio e non appiccica."
+    },
+    {
+      "id": "fai-riposare",
+      "titolo": "Fai riposare",
+      "fase": "preparazione",
+      "testo": "Copri con un panno umido.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 30,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "L’impasto si stende senza ritirarsi."
+    },
+    {
+      "id": "stendi",
+      "titolo": "Stendi",
+      "fase": "preparazione",
+      "testo": "Dividi in 8 palline e stendile sottili con {{farina-stendere}} di farina.",
+      "ingredienti": [
+        "farina-stendere"
+      ],
+      "durata": {
+        "minuti": 12,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Mattarello"
+      ],
+      "risultato": "Dischi regolari di circa 16 cm."
+    },
+    {
+      "id": "cuoci",
+      "titolo": "Cuoci",
+      "fase": "cottura",
+      "testo": "Scalda bene una padella asciutta. Cuoci ogni disco finché fa le bolle, giralo e premi piano con un panno. Spennella con {{ghi}} di ghi.",
+      "ingredienti": [
+        "ghi"
+      ],
+      "durata": {
+        "minuti": 14,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella di ferro o piastra"
+      ],
+      "risultato": "Si gonfia e ha macchie brune."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "L’acqua dipende dalla farina: con dosi diverse tienine sempre un po’ da parte.",
+  "note": [],
+  "sicurezza": [],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/chapati.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Chapati",
+    "autore": "കാക്കര",
+    "licenza": "CC BY-SA 3.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Chappathi_-_%E0%B4%9A%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B4%BE%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B4%BF.JPG",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "piatto:#6b4a2f:#f5ead6|dischi#e2b878/#d2a25e*3@4.6|macchie#a86a2a*12@.45|punti#8a4f1c*26"
+}

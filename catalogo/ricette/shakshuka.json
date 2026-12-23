@@ -1,0 +1,304 @@
+{
+  "id": "shakshuka",
+  "nome": "Shakshuka",
+  "nomeOriginale": {
+    "lingua": "ar",
+    "testo": "شكشوكة",
+    "traslitterazione": "šakšūka"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Uova cotte direttamente nel sugo di pomodoro e peperoni, speziato con cumino e paprica.",
+  "portate": [
+    "secondo",
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 10,
+    "cottura": 37,
+    "attesa": 0,
+    "totale": 47
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Africa",
+      "paese": "Tunisia"
+    }
+  ],
+  "cucine": [
+    "maghreb",
+    "levante"
+  ],
+  "notaOrigine": "Nata nel Nord Africa, oggi è comune anche nel Levante.",
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "150 g di cipolla, sbucciata, affettata",
+          "quantita": 150,
+          "unita": "g",
+          "preparazione": "affettata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "peperone",
+          "forma": "peperone-rosso",
+          "testoOriginale": "300 g di peperone rosso, a strisce",
+          "quantita": 300,
+          "unita": "g",
+          "preparazione": "a strisce",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 300,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "40 ml di olio extravergine di oliva",
+          "quantita": 40,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "3 spicchi di aglio, a fettine",
+          "quantita": 3,
+          "unita": "spicchio",
+          "preparazione": "a fettine",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "cumino",
+          "forma": "cumino-macinato",
+          "testoOriginale": "1½ cucchiaini di cumino macinato",
+          "quantita": 1.5,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "paprica",
+          "forma": "paprica-dolce",
+          "testoOriginale": "2 cucchiaini di paprica dolce",
+          "quantita": 2,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "peperoncino",
+          "forma": "peperoncino-macinato",
+          "testoOriginale": "½ cucchiaino di peperoncino macinato",
+          "quantita": 0.5,
+          "unita": "cucchiaino",
+          "ruolo": "facoltativo",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "pomodori",
+          "forma": "pomodori-pelati",
+          "testoOriginale": "800 g di pomodori pelati in scatola, schiacciati",
+          "quantita": 800,
+          "unita": "g",
+          "preparazione": "schiacciati",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 800,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "6 g di sale fino",
+          "quantita": 6,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 6,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "6 uova",
+          "quantita": 6,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "coriandolo",
+          "forma": "coriandolo-fresco",
+          "testoOriginale": "10 g di coriandolo fresco",
+          "quantita": 10,
+          "unita": "g",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "taglia-le-verdure",
+      "titolo": "Taglia le verdure",
+      "fase": "preparazione",
+      "testo": "Affetta {{cipolla}} di cipolla e {{peperone}} di peperone. Taglia {{aglio}} di aglio.",
+      "ingredienti": [
+        "cipolla",
+        "peperone",
+        "aglio"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Strisce sottili, così cuociono in fretta."
+    },
+    {
+      "id": "cuoci-la-base",
+      "titolo": "Cuoci la base",
+      "fase": "cottura",
+      "testo": "Scalda {{olio}} di olio e cuoci cipolla e peperone. Aggiungi aglio, {{cumino}} di cumino, {{paprica}} di paprica e {{peperoncino}} di peperoncino.",
+      "ingredienti": [
+        "olio",
+        "cumino",
+        "paprica",
+        "peperoncino",
+        "cipolla",
+        "peperone",
+        "aglio"
+      ],
+      "durata": {
+        "minuti": 14,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella larga con coperchio"
+      ],
+      "risultato": "Le verdure sono morbide e le spezie profumano."
+    },
+    {
+      "id": "riduci-il-sugo",
+      "titolo": "Riduci il sugo",
+      "fase": "cottura",
+      "testo": "Versa {{pomodori}} di pelati e {{sale}} di sale, poi fai sobbollire.",
+      "ingredienti": [
+        "pomodori",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 15,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Se passi il cucchiaio, il solco resta aperto per un attimo."
+    },
+    {
+      "id": "cuoci-le-uova",
+      "titolo": "Cuoci le uova",
+      "fase": "cottura",
+      "testo": "Fai delle conche nel sugo e rompi un uovo in ciascuna, {{uova}} in tutto. Copri. Completa con {{coriandolo}} di coriandolo.",
+      "ingredienti": [
+        "uova",
+        "coriandolo"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "L’albume è bianco e compatto."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Le uova devono stare in un solo strato: per più persone usa due padelle.",
+  "note": [],
+  "sicurezza": [
+    "Per persone fragili cuoci anche il tuorlo finché è sodo."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/shakshuka.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Shakshuka",
+    "autore": "Calliopejen1",
+    "licenza": "CC BY-SA 3.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Shakshuka_by_Calliopejen1.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "padella:#2f3437:#c93c1c|salsa#d24a24|strisce#a8281a*12|uova#ffffff/#ffb81f*6@1.15|foglie#3c8a3a*10"
+}

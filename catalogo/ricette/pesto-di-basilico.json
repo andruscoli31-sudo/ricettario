@@ -1,0 +1,232 @@
+{
+  "id": "pesto-di-basilico",
+  "nome": "Pesto di basilico",
+  "nomeOriginale": {
+    "lingua": "it",
+    "testo": "Pesto alla genovese"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Basilico, pinoli e formaggio pestati a freddo, perché il calore spegne il verde.",
+  "portate": [
+    "salsa_e_condimento"
+  ],
+  "sottocategorie": [],
+  "porzioni": 6,
+  "tempi": {
+    "preparazione": 20,
+    "cottura": 0,
+    "attesa": 0,
+    "totale": 20
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "a_crudo"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Italia",
+      "regione": "Liguria",
+      "localita": "Genova"
+    }
+  ],
+  "cucine": [
+    "italia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "basilico",
+          "forma": "basilico-fresco",
+          "testoOriginale": "60 g di basilico fresco, solo foglie, asciutte",
+          "quantita": 60,
+          "unita": "g",
+          "preparazione": "solo foglie, asciutte",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pinoli",
+          "forma": "pinoli",
+          "testoOriginale": "30 g di pinoli",
+          "quantita": 30,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "1 spicchio di aglio",
+          "quantita": 1,
+          "unita": "spicchio",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "sale",
+          "forma": "sale-grosso",
+          "testoOriginale": "3 g di sale grosso",
+          "quantita": 3,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 3,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "parmigiano",
+          "forma": "parmigiano-grattugiato",
+          "testoOriginale": "60 g di Parmigiano Reggiano, grattugiato",
+          "quantita": 60,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 60,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pecorino",
+          "forma": "pecorino-romano",
+          "testoOriginale": "25 g di Pecorino romano, grattugiato",
+          "quantita": 25,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 25,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "100 ml di olio extravergine di oliva",
+          "quantita": 100,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "pesta-aglio-e",
+      "titolo": "Pesta aglio e pinoli",
+      "fase": "preparazione",
+      "testo": "Pesta {{aglio}} di aglio con {{sale}} di sale, poi aggiungi {{pinoli}} di pinoli.",
+      "ingredienti": [
+        "aglio",
+        "sale",
+        "pinoli"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Mortaio",
+        "Oppure frullatore con lame fredde"
+      ],
+      "risultato": "Una pasta chiara, ancora un po’ granulosa."
+    },
+    {
+      "id": "unisci-il-basilico",
+      "titolo": "Unisci il basilico",
+      "fase": "preparazione",
+      "testo": "Aggiungi {{basilico}} di basilico poco alla volta, ruotando il pestello. Con il frullatore procedi a brevi impulsi.",
+      "ingredienti": [
+        "basilico"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Le foglie sono ridotte in crema e restano verde vivo."
+    },
+    {
+      "id": "lega-con-formaggio",
+      "titolo": "Lega con formaggio e olio",
+      "fase": "assemblaggio",
+      "testo": "Incorpora {{parmigiano}} di Parmigiano e {{pecorino}} di pecorino, poi {{olio}} di olio a filo.",
+      "ingredienti": [
+        "parmigiano",
+        "pecorino",
+        "olio"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "La salsa è cremosa e l’olio non si separa subito."
+    }
+  ],
+  "resa": {
+    "grammi": 272,
+    "origine": "somma_ingredienti"
+  },
+  "notaPorzioni": "Con grandi quantità lavora a piccole dosi: il frullatore scaldandosi annerisce il basilico.",
+  "note": [
+    "La ricetta ligure usa un pecorino sardo più dolce: il romano è più salato."
+  ],
+  "sicurezza": [
+    "Conserva in frigorifero, coperto di olio, e consuma entro 3 giorni. Non tenerlo a temperatura ambiente."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/pesto-di-basilico.webp",
+    "larghezza": 1200,
+    "altezza": 800,
+    "alt": "Foto del piatto: Pesto di basilico",
+    "autore": "AlfonsoLucifredi",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Pesto_alla_genovese.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "ciotola:#e9e4d6:#5f9a35|salsa#5b9632|ricciolo#8fbf4d|punti#f3e2a8*24|foglie#2f7d32*7@1.4"
+}

@@ -1,0 +1,299 @@
+{
+  "id": "parmigiana-di-melanzane",
+  "nome": "Parmigiana di melanzane",
+  "nomeOriginale": null,
+  "nomiAlternativi": [],
+  "descrizione": "Melanzane al forno invece che fritte, a strati con pomodoro, mozzarella e basilico.",
+  "portate": [
+    "secondo",
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 6,
+  "tempi": {
+    "preparazione": 32,
+    "cottura": 75,
+    "attesa": 20,
+    "totale": 127
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "forno"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Italia"
+    }
+  ],
+  "cucine": [
+    "italia"
+  ],
+  "notaOrigine": "Sicilia, Campania ed Emilia ne rivendicano l’origine: la questione è aperta.",
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "melanzane",
+          "forma": "melanzane-crude",
+          "testoOriginale": "1200 g di melanzane, a fette di 1 cm",
+          "quantita": 1200,
+          "unita": "g",
+          "preparazione": "a fette di 1 cm",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 1200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "70 ml di olio extravergine di oliva",
+          "quantita": 70,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 70,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "8 g di sale fino",
+          "quantita": 8,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 8,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "1 spicchio di aglio",
+          "quantita": 1,
+          "unita": "spicchio",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "passata",
+          "forma": "passata-di-pomodoro",
+          "testoOriginale": "700 g di passata di pomodoro",
+          "quantita": 700,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 700,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "basilico",
+          "forma": "basilico-fresco",
+          "testoOriginale": "15 g di basilico fresco",
+          "quantita": 15,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "mozzarella",
+          "forma": "mozzarella-fresca",
+          "testoOriginale": "300 g di mozzarella, a fette, scolata",
+          "quantita": 300,
+          "unita": "g",
+          "preparazione": "a fette, scolata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 300,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "parmigiano",
+          "forma": "parmigiano-grattugiato",
+          "testoOriginale": "90 g di Parmigiano Reggiano, grattugiato",
+          "quantita": 90,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 90,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "prepara-le-melanzane",
+      "titolo": "Prepara le melanzane",
+      "fase": "preparazione",
+      "testo": "Disponi {{melanzane}} di melanzane su due teglie con carta da forno. Spennellale con {{olio|0.7}} di olio e cospargi {{sale|0.6}} di sale.",
+      "ingredienti": [
+        "melanzane",
+        "olio",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Fette in un solo strato, unte da entrambi i lati."
+    },
+    {
+      "id": "cuoci-le-melanzane",
+      "titolo": "Cuoci le melanzane",
+      "fase": "cottura",
+      "testo": "Infornale e girale a metà cottura.",
+      "ingredienti": [
+        "melanzane"
+      ],
+      "durata": {
+        "minuti": 30,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 210,
+        "dove": "forno"
+      },
+      "tecnica": "forno",
+      "attrezzatura": [
+        "Due teglie"
+      ],
+      "risultato": "Sono dorate e molto morbide."
+    },
+    {
+      "id": "fai-il-sugo",
+      "titolo": "Fai il sugo",
+      "fase": "cottura",
+      "testo": "Intanto scalda {{aglio}} di aglio con {{olio|0.3}} di olio. Unisci {{passata}} di passata e {{sale|0.4}} di sale, fai sobbollire e togli l’aglio.",
+      "ingredienti": [
+        "aglio",
+        "olio",
+        "passata",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 15,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Pentolino"
+      ],
+      "risultato": "Il sugo vela il cucchiaio."
+    },
+    {
+      "id": "componi-gli-strati",
+      "titolo": "Componi gli strati",
+      "fase": "assemblaggio",
+      "testo": "In una teglia alterna sugo, melanzane, {{mozzarella}} di mozzarella, {{basilico}} di basilico e {{parmigiano}} di Parmigiano. Chiudi con sugo e Parmigiano.",
+      "ingredienti": [
+        "mozzarella",
+        "basilico",
+        "parmigiano",
+        "melanzane",
+        "passata"
+      ],
+      "durata": {
+        "minuti": 12,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Teglia da 20 × 30 cm"
+      ],
+      "risultato": "Tre o quattro strati regolari."
+    },
+    {
+      "id": "inforna",
+      "titolo": "Inforna",
+      "fase": "cottura",
+      "testo": "Cuoci nella parte centrale del forno.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 30,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 190,
+        "dove": "forno"
+      },
+      "tecnica": "forno",
+      "attrezzatura": [],
+      "risultato": "La superficie è gratinata e i bordi sobbollono."
+    },
+    {
+      "id": "fai-riposare",
+      "titolo": "Fai riposare",
+      "fase": "assemblaggio",
+      "testo": "Lascia intiepidire prima di tagliare.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 20,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "Le porzioni restano intere."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Se raddoppi, usa due teglie: in una sola più alta il centro resta acquoso.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma entro 3 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/parmigiana-di-melanzane.webp",
+    "larghezza": 1200,
+    "altezza": 800,
+    "alt": "Foto del piatto: Parmigiana di melanzane",
+    "autore": "Schellenberg",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Parmigiana_di_melanzane.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "teglia:#8d3b2a:#c43d20|salsa#cf4a26|dischi#5a2a55/#e6c78a*16@1.15|scaglie#fff4d6*14|foglie#2f8a3b*9"
+}

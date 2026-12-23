@@ -1,0 +1,438 @@
+{
+  "id": "couscous-alle-verdure",
+  "nome": "Couscous alle sette verdure",
+  "nomeOriginale": {
+    "lingua": "ar",
+    "testo": "كسكس بسبع خضار",
+    "traslitterazione": "kuskus bi-sabʿ ḫuḍār"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Verdure grandi cotte in un brodo speziato, servite sopra una montagna di semola.",
+  "portate": [
+    "piatto_unico"
+  ],
+  "sottocategorie": [],
+  "porzioni": 6,
+  "tempi": {
+    "preparazione": 24,
+    "cottura": 50,
+    "attesa": 8,
+    "totale": 82
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "stufatura",
+    "vapore"
+  ],
+  "origini": [
+    {
+      "continente": "Africa",
+      "paese": "Marocco"
+    }
+  ],
+  "cucine": [
+    "maghreb"
+  ],
+  "notaOrigine": "Il couscous è condiviso da Marocco, Algeria, Tunisia e Mauritania.",
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "200 g di cipolla, sbucciata, affettata",
+          "quantita": 200,
+          "unita": "g",
+          "preparazione": "affettata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "50 ml di olio extravergine di oliva",
+          "quantita": 50,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 50,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "curcuma",
+          "forma": "curcuma-macinata",
+          "testoOriginale": "1 cucchiaino di curcuma in polvere",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "zenzero",
+          "forma": "zenzero-macinato",
+          "testoOriginale": "1 cucchiaino di zenzero in polvere",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "cannella",
+          "forma": "cannella-macinata",
+          "testoOriginale": "½ cucchiaino di cannella in polvere",
+          "quantita": 0.5,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "concentrato",
+          "forma": "concentrato-di-pomodoro",
+          "testoOriginale": "30 g di concentrato di pomodoro",
+          "quantita": 30,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "carote",
+          "forma": "carote-crude",
+          "testoOriginale": "300 g di carote, a bastoncini grossi",
+          "quantita": 300,
+          "unita": "g",
+          "preparazione": "a bastoncini grossi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 300,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cavolo",
+          "forma": "cavolo-cappuccio",
+          "testoOriginale": "300 g di cavolo cappuccio, a spicchi",
+          "quantita": 300,
+          "unita": "g",
+          "preparazione": "a spicchi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 300,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "1,2 l di acqua",
+          "quantita": 1.2,
+          "unita": "l",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 1200,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "12 g di sale fino",
+          "quantita": 12,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 12,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "zucca",
+          "forma": "zucca-cruda",
+          "testoOriginale": "400 g di zucca, polpa, a pezzi grandi",
+          "quantita": 400,
+          "unita": "g",
+          "preparazione": "a pezzi grandi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "zucchine",
+          "forma": "zucchine-crude",
+          "testoOriginale": "300 g di zucchine, a bastoncini grossi",
+          "quantita": 300,
+          "unita": "g",
+          "preparazione": "a bastoncini grossi",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 300,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "ceci",
+          "forma": "ceci-in-scatola",
+          "testoOriginale": "240 g di ceci in scatola, scolati",
+          "quantita": 240,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 240,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "couscous",
+          "forma": "couscous-secco",
+          "testoOriginale": "400 g di couscous secco",
+          "quantita": 400,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 400,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua-couscous",
+          "forma": "acqua-potabile",
+          "testoOriginale": "450 ml di acqua, bollente",
+          "quantita": 450,
+          "unita": "ml",
+          "preparazione": "bollente",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 450,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "burro",
+          "forma": "burro-dolce",
+          "testoOriginale": "30 g di burro",
+          "quantita": 30,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "coriandolo",
+          "forma": "coriandolo-fresco",
+          "testoOriginale": "10 g di coriandolo fresco",
+          "quantita": 10,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "taglia-le-verdure",
+      "titolo": "Taglia le verdure",
+      "fase": "preparazione",
+      "testo": "Taglia {{cipolla}} di cipolla, {{carote}} di carote, {{cavolo}} di cavolo, {{zucca}} di zucca e {{zucchine}} di zucchine. Lascia i pezzi grandi.",
+      "ingredienti": [
+        "cipolla",
+        "carote",
+        "cavolo",
+        "zucca",
+        "zucchine"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Pezzi lunghi circa 6 cm."
+    },
+    {
+      "id": "fai-il-fondo",
+      "titolo": "Fai il fondo speziato",
+      "fase": "cottura",
+      "testo": "Cuoci la cipolla in {{olio}} di olio con {{curcuma}} di curcuma, {{zenzero}} di zenzero e {{cannella}} di cannella. Unisci {{concentrato}} di concentrato.",
+      "ingredienti": [
+        "olio",
+        "curcuma",
+        "zenzero",
+        "cannella",
+        "concentrato",
+        "cipolla"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Pentola capiente"
+      ],
+      "risultato": "La cipolla è gialla e morbida."
+    },
+    {
+      "id": "cuoci-le-verdure",
+      "titolo": "Cuoci le verdure sode",
+      "fase": "cottura",
+      "testo": "Aggiungi carote, cavolo, {{acqua}} di acqua e {{sale}} di sale. Copri.",
+      "ingredienti": [
+        "acqua",
+        "sale",
+        "carote",
+        "cavolo"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": false
+      },
+      "tecnica": "stufatura",
+      "attrezzatura": [],
+      "risultato": "Le carote iniziano a cedere."
+    },
+    {
+      "id": "aggiungi-le-altre",
+      "titolo": "Aggiungi le altre",
+      "fase": "cottura",
+      "testo": "Unisci zucca, zucchine e {{ceci}} di ceci.",
+      "ingredienti": [
+        "ceci",
+        "zucca",
+        "zucchine"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Le verdure sono tenere ma intere."
+    },
+    {
+      "id": "gonfia-il-couscous",
+      "titolo": "Gonfia il couscous",
+      "fase": "assemblaggio",
+      "testo": "Versa {{acqua-couscous}} di acqua bollente su {{couscous}} di couscous, copri e aspetta. Sgrana con {{burro}} di burro.",
+      "ingredienti": [
+        "acqua-couscous",
+        "couscous",
+        "burro"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": true
+      },
+      "attrezzatura": [
+        "Ciotola larga"
+      ],
+      "risultato": "I grani sono leggeri e separati."
+    },
+    {
+      "id": "componi",
+      "titolo": "Componi",
+      "fase": "assemblaggio",
+      "testo": "Fai una montagna di couscous, disponi sopra le verdure e bagna con il brodo. Completa con {{coriandolo}} di coriandolo.",
+      "ingredienti": [
+        "coriandolo"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il couscous è umido, non annegato."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Per il couscous mantieni sempre la stessa proporzione con l’acqua, anche se cambi le porzioni.",
+  "note": [
+    "La cottura tradizionale è a vapore, in più passaggi, con la couscoussiera: qui si usa il metodo rapido."
+  ],
+  "sicurezza": [],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/couscous-alle-verdure.webp",
+    "larghezza": 900,
+    "altezza": 1200,
+    "alt": "Foto del piatto: Couscous alle sette verdure",
+    "autore": "HaJunkiyada",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Algerian_Couscous_with_Vegetables.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "piatto:#b5562c:#f3dfae|riso#e9c469/#f3d88c*170@.7|strisce#f08a24*8@1.5|strisce#6fae45*7@1.5|cubi#eb7a1c*5@1.2|palline#e0b566*12@.55|foglie#3c8a3a*7"
+}

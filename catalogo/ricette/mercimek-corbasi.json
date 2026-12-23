@@ -1,0 +1,307 @@
+{
+  "id": "mercimek-corbasi",
+  "nome": "Zuppa di lenticchie rosse",
+  "nomeOriginale": {
+    "lingua": "tr",
+    "testo": "Mercimek çorbası"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Vellutata di lenticchie rosse, con burro alla paprica e una spruzzata di limone.",
+  "portate": [
+    "primo"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 15,
+    "cottura": 30,
+    "attesa": 0,
+    "totale": 45
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "bollitura"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Turchia"
+    }
+  ],
+  "cucine": [
+    "turchia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "120 g di cipolla, sbucciata, tritata",
+          "quantita": 120,
+          "unita": "g",
+          "preparazione": "tritata",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 120,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "carote",
+          "forma": "carote-crude",
+          "testoOriginale": "100 g di carote, a rondelle",
+          "quantita": 100,
+          "unita": "g",
+          "preparazione": "a rondelle",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "25 ml di olio extravergine di oliva",
+          "quantita": 25,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 25,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "concentrato",
+          "forma": "concentrato-di-pomodoro",
+          "testoOriginale": "20 g di concentrato di pomodoro",
+          "quantita": 20,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "lenticchie",
+          "forma": "lenticchie-rosse-secche",
+          "testoOriginale": "220 g di lenticchie rosse decorticate, sciacquate",
+          "quantita": 220,
+          "unita": "g",
+          "preparazione": "sciacquate",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 220,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cumino",
+          "forma": "cumino-macinato",
+          "testoOriginale": "1 cucchiaino di cumino macinato",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "1,3 l di acqua",
+          "quantita": 1.3,
+          "unita": "l",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 1300,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "8 g di sale fino",
+          "quantita": 8,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 8,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "burro",
+          "forma": "burro-dolce",
+          "testoOriginale": "25 g di burro",
+          "quantita": 25,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 25,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "paprica",
+          "forma": "paprica-dolce",
+          "testoOriginale": "1 cucchiaino di paprica dolce",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie non crescono in proporzione: parti da meno e assaggia."
+        },
+        {
+          "id": "limone",
+          "forma": "limone-fresco",
+          "testoOriginale": "1 limone, a spicchi",
+          "quantita": 1,
+          "unita": "pezzo",
+          "preparazione": "a spicchi",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "prepara",
+      "titolo": "Prepara",
+      "fase": "preparazione",
+      "testo": "Trita {{cipolla}} di cipolla, affetta {{carote}} di carote e sciacqua {{lenticchie}} di lenticchie.",
+      "ingredienti": [
+        "cipolla",
+        "carote",
+        "lenticchie"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "L’acqua delle lenticchie non è più torbida."
+    },
+    {
+      "id": "fai-il-fondo",
+      "titolo": "Fai il fondo",
+      "fase": "cottura",
+      "testo": "Cuoci cipolla e carote in {{olio}} di olio. Unisci {{concentrato}} di concentrato e {{cumino}} di cumino.",
+      "ingredienti": [
+        "olio",
+        "concentrato",
+        "cumino",
+        "cipolla",
+        "carote"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Pentola"
+      ],
+      "risultato": "Il concentrato è diventato più scuro."
+    },
+    {
+      "id": "cuoci-le-lenticchie",
+      "titolo": "Cuoci le lenticchie",
+      "fase": "cottura",
+      "testo": "Aggiungi le lenticchie, {{acqua}} di acqua e {{sale}} di sale. Fai sobbollire e togli la schiuma.",
+      "ingredienti": [
+        "acqua",
+        "sale",
+        "lenticchie"
+      ],
+      "durata": {
+        "minuti": 22,
+        "attesa": false
+      },
+      "tecnica": "bollitura",
+      "attrezzatura": [],
+      "risultato": "Le lenticchie si disfano."
+    },
+    {
+      "id": "frulla-e-condisci",
+      "titolo": "Frulla e condisci",
+      "fase": "assemblaggio",
+      "testo": "Frulla la zuppa. Sciogli {{burro}} di burro con {{paprica}} di paprica e versalo sopra. Servi con {{limone}}.",
+      "ingredienti": [
+        "burro",
+        "paprica",
+        "limone"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Frullatore a immersione"
+      ],
+      "risultato": "Vellutata, con macchie rosse di burro."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Raffreddandosi si addensa: allungala con acqua calda.",
+  "note": [],
+  "sicurezza": [
+    "Conserva in frigorifero e consuma entro 3 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/mercimek-corbasi.webp",
+    "larghezza": 1200,
+    "altezza": 900,
+    "alt": "Foto del piatto: Zuppa di lenticchie rosse",
+    "autore": "E4024",
+    "licenza": "CC BY-SA 4.0",
+    "urlLicenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Mercimek_in_%C3%A7anak.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "ciotola:#1f7a8c:#e79a35|salsa#eba240|ricciolo#c93a1c|punti#7a2a14*18|foglie#3c8a3a*5|spicchi#ffe45c*2"
+}

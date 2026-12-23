@@ -1,0 +1,187 @@
+{
+  "id": "omelette-alle-erbe",
+  "nome": "Omelette alle erbe",
+  "nomeOriginale": {
+    "lingua": "fr",
+    "testo": "Omelette aux fines herbes"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Uova appena rapprese, senza doratura, arrotolate attorno alle erbe.",
+  "portate": [
+    "secondo"
+  ],
+  "sottocategorie": [],
+  "porzioni": 1,
+  "tempi": {
+    "preparazione": 4,
+    "cottura": 5,
+    "attesa": 0,
+    "totale": 9
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Francia"
+    }
+  ],
+  "cucine": [
+    "francia"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "3 uova",
+          "quantita": 3,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "1 g di sale fino",
+          "quantita": 1,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 1,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "erba",
+          "forma": "erba-cipollina",
+          "testoOriginale": "1 cucchiaio di erba cipollina, tagliata fine",
+          "quantita": 1,
+          "unita": "cucchiaio",
+          "preparazione": "tagliata fine",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "prezzemolo",
+          "forma": "prezzemolo-fresco",
+          "testoOriginale": "3 g di prezzemolo fresco, tritato",
+          "quantita": 3,
+          "unita": "g",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 3,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "burro",
+          "forma": "burro-dolce",
+          "testoOriginale": "15 g di burro",
+          "quantita": 15,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "sbatti-le-uova",
+      "titolo": "Sbatti le uova",
+      "fase": "preparazione",
+      "testo": "Rompi {{uova}} in una ciotola, aggiungi {{sale}} di sale, {{erba}} di erba cipollina e {{prezzemolo}} di prezzemolo. Sbatti con la forchetta.",
+      "ingredienti": [
+        "uova",
+        "sale",
+        "erba",
+        "prezzemolo"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Tuorli e albumi sono uniti, senza schiuma."
+    },
+    {
+      "id": "cuoci-mescolando",
+      "titolo": "Cuoci mescolando",
+      "fase": "cottura",
+      "testo": "Sciogli {{burro}} di burro a fuoco medio finché smette di schiumare. Versa le uova e mescola con una spatola, scuotendo la padella.",
+      "ingredienti": [
+        "burro",
+        "uova"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella antiaderente da 20 cm"
+      ],
+      "risultato": "Le uova formano una crema a piccoli grumi."
+    },
+    {
+      "id": "arrotola",
+      "titolo": "Arrotola",
+      "fase": "cottura",
+      "testo": "Livella, aspetta che il fondo si rapprenda, poi arrotola verso il bordo e rovescia nel piatto.",
+      "ingredienti": [
+        "uova"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 71,
+        "dove": "cuore"
+      },
+      "attrezzatura": [],
+      "risultato": "Fuori è liscia e gialla. Dentro non resta uovo liquido."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Fai un’omelette per volta: con più uova in padella il fondo si asciuga prima che il centro sia pronto.",
+  "note": [],
+  "sicurezza": [
+    "Per bambini piccoli, donne in gravidanza e persone fragili cuoci le uova finché sono del tutto rapprese (71 °C al centro)."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "disegno": "piatto:#d6e2e8:#ffffff|rotolo#f7ce46/#ffe48c|punti#3f8f3b*26|foglie#3f8f3b*4"
+}

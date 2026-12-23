@@ -1,0 +1,319 @@
+{
+  "id": "goi-cuon",
+  "nome": "Involtini freschi con gamberi",
+  "nomeOriginale": {
+    "lingua": "vi",
+    "testo": "Gỏi cuốn"
+  },
+  "nomiAlternativi": [],
+  "descrizione": "Fogli di riso ammorbiditi, vermicelli, erbe e gamberi cotti: si vedono i colori in trasparenza.",
+  "portate": [
+    "antipasto"
+  ],
+  "sottocategorie": [],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 34,
+    "cottura": 6,
+    "attesa": 0,
+    "totale": 40
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "bollitura",
+    "a_crudo"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Vietnam"
+    }
+  ],
+  "cucine": [
+    "vietnam"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "gamberi",
+          "forma": "gamberi-sgusciati",
+          "testoOriginale": "250 g di gamberi sgusciati, crudi",
+          "quantita": 250,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "vermicelli",
+          "forma": "vermicelli-di-riso",
+          "testoOriginale": "100 g di vermicelli di riso secchi",
+          "quantita": 100,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "lattuga",
+          "forma": "lattuga-cruda",
+          "testoOriginale": "80 g di lattuga, a strisce",
+          "quantita": 80,
+          "unita": "g",
+          "preparazione": "a strisce",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 80,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "carote",
+          "forma": "carote-crude",
+          "testoOriginale": "100 g di carote, a fiammifero",
+          "quantita": 100,
+          "unita": "g",
+          "preparazione": "a fiammifero",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "menta",
+          "forma": "menta-fresca",
+          "testoOriginale": "15 g di menta fresca",
+          "quantita": 15,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "coriandolo",
+          "forma": "coriandolo-fresco",
+          "testoOriginale": "15 g di coriandolo fresco",
+          "quantita": 15,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "carta",
+          "forma": "carta-di-riso",
+          "testoOriginale": "12 fogli",
+          "quantita": 12,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "burro",
+          "forma": "burro-di-arachidi",
+          "testoOriginale": "50 g di burro di arachidi",
+          "quantita": 50,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 50,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "salsa",
+          "forma": "salsa-di-soia-chiara",
+          "testoOriginale": "15 ml di salsa di soia chiara",
+          "quantita": 15,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "lime",
+          "forma": "lime-succo",
+          "testoOriginale": "20 ml di succo di lime",
+          "quantita": 20,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "40 ml di acqua, tiepida",
+          "quantita": 40,
+          "unita": "ml",
+          "preparazione": "tiepida",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "cuoci-gamberi-e",
+      "titolo": "Cuoci gamberi e vermicelli",
+      "fase": "cottura",
+      "testo": "Lessa {{gamberi}} di gamberi finché sono opachi. Cuoci {{vermicelli}} di vermicelli secondo la confezione, poi sciacquali in acqua fredda.",
+      "ingredienti": [
+        "gamberi",
+        "vermicelli"
+      ],
+      "durata": {
+        "minuti": 6,
+        "attesa": false
+      },
+      "tecnica": "bollitura",
+      "temperatura": {
+        "gradi": 63,
+        "dove": "cuore"
+      },
+      "attrezzatura": [
+        "Pentola"
+      ],
+      "risultato": "Gamberi rosa e sodi, vermicelli elastici."
+    },
+    {
+      "id": "prepara-le-verdure",
+      "titolo": "Prepara le verdure",
+      "fase": "preparazione",
+      "testo": "Taglia {{lattuga}} di lattuga e {{carote}} di carote. Sfoglia {{menta}} di menta e {{coriandolo}} di coriandolo. Dividi i gamberi a metà.",
+      "ingredienti": [
+        "lattuga",
+        "carote",
+        "menta",
+        "coriandolo",
+        "gamberi"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Tutto asciutto e in ordine sul tavolo."
+    },
+    {
+      "id": "arrotola",
+      "titolo": "Arrotola",
+      "fase": "assemblaggio",
+      "testo": "Bagna un foglio di riso per volta, {{carta}} in tutto. Disponi il ripieno, piega i lati e arrotola stretto.",
+      "ingredienti": [
+        "carta",
+        "gamberi",
+        "vermicelli",
+        "lattuga",
+        "carote",
+        "menta",
+        "coriandolo"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": false
+      },
+      "tecnica": "a_crudo",
+      "attrezzatura": [
+        "Piatto fondo con acqua tiepida"
+      ],
+      "risultato": "Rotolo teso, senza strappi."
+    },
+    {
+      "id": "fai-la-salsa",
+      "titolo": "Fai la salsa",
+      "fase": "assemblaggio",
+      "testo": "Mescola {{burro}} di burro di arachidi, {{salsa}} di salsa di soia, {{lime}} di succo di lime e {{acqua}} di acqua.",
+      "ingredienti": [
+        "burro",
+        "salsa",
+        "lime",
+        "acqua"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Cremosa, scende dal cucchiaio."
+    }
+  ],
+  "resa": null,
+  "notaPorzioni": "Arrotola pochi fogli per volta: bagnati in anticipo si incollano.",
+  "note": [],
+  "sicurezza": [
+    "Cuoci i gamberi ad almeno 63 °C. Servi subito o tieni in frigorifero, coperti, per non più di 4 ore."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": {
+    "file": "foto/goi-cuon.webp",
+    "larghezza": 1200,
+    "altezza": 675,
+    "alt": "Foto del piatto: Involtini freschi con gamberi",
+    "autore": "Tran Hai Duong",
+    "licenza": "CC0",
+    "urlLicenza": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "link": "https://commons.wikimedia.org/wiki/File:G%E1%BB%8Fi_cu%E1%BB%91n.jpg",
+    "modifiche": "Ridimensionata e convertita in WebP; miniatura ritagliata."
+  },
+  "disegno": "piatto:#2f6f73:#f4f7f2|rotolini#f3f7ee/#f28a6a*5@1.4|foglie#3c9a4a*10|strisce#f08a24*8|cerchio#a8642c@.2"
+}
