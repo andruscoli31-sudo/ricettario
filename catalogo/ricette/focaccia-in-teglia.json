@@ -1,0 +1,383 @@
+{
+  "id": "focaccia-in-teglia",
+  "nome": "Focaccia morbida in teglia",
+  "nomeOriginale": null,
+  "nomiAlternativi": [
+    "Focaccia all’olio"
+  ],
+  "descrizione": "Alta, soffice e lucida di olio, con la salamoia che si raccoglie nelle fossette. Si impasta senza macchina.",
+  "portate": [
+    "pane_e_forno",
+    "snack"
+  ],
+  "sottocategorie": [
+    "Lievitati"
+  ],
+  "porzioni": 8,
+  "tempi": {
+    "preparazione": 25,
+    "cottura": 25,
+    "attesa": 195,
+    "totale": 245
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "forno"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Italia",
+      "regione": "Liguria"
+    }
+  ],
+  "notaOrigine": "Si ispira alle focacce liguri con la salamoia, ma non è la ricetta tradizionale genovese.",
+  "cucine": [
+    "italia"
+  ],
+  "gruppi": [
+    {
+      "nome": "Per l’impasto",
+      "righe": [
+        {
+          "id": "farina",
+          "forma": "farina-0",
+          "testoOriginale": "500 g di farina tipo 0",
+          "quantita": 500,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 500,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "370 ml di acqua tiepida",
+          "quantita": 370,
+          "unita": "ml",
+          "preparazione": "tiepida",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 370,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "lievito",
+          "forma": "lievito-di-birra-secco",
+          "testoOriginale": "4 g di lievito di birra secco",
+          "quantita": 4,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 4,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Per grandi quantità ne serve in proporzione un po’ meno: guarda l’impasto, non solo l’orologio."
+        },
+        {
+          "id": "olio-impasto",
+          "forma": "olio-evo",
+          "testoOriginale": "20 ml di olio extravergine di oliva",
+          "quantita": 20,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "10 g di sale fino",
+          "quantita": 10,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Resta vicino a 20 g per ogni kg di farina."
+        }
+      ]
+    },
+    {
+      "nome": "Per la teglia e la salamoia",
+      "righe": [
+        {
+          "id": "olio-teglia",
+          "forma": "olio-evo",
+          "testoOriginale": "20 ml di olio per la teglia",
+          "quantita": 20,
+          "unita": "ml",
+          "preparazione": "per la teglia",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio-salamoia",
+          "forma": "olio-evo",
+          "testoOriginale": "20 ml di olio per la salamoia",
+          "quantita": 20,
+          "unita": "ml",
+          "preparazione": "per la salamoia",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 20,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua-salamoia",
+          "forma": "acqua-potabile",
+          "testoOriginale": "40 ml di acqua per la salamoia",
+          "quantita": 40,
+          "unita": "ml",
+          "preparazione": "per la salamoia",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale-grosso",
+          "forma": "sale-grosso",
+          "testoOriginale": "4 g di sale grosso",
+          "quantita": 4,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 4,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Dosa secondo la superficie della teglia."
+        },
+        {
+          "id": "rosmarino",
+          "forma": "rosmarino-fresco",
+          "testoOriginale": "4 g di aghi di rosmarino, circa 2 rametti",
+          "quantita": 4,
+          "unita": "g",
+          "preparazione": "aghi di circa 2 rametti",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 4,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "impasta",
+      "titolo": "Mescola l’impasto",
+      "fase": "preparazione",
+      "testo": "Sciogli {{lievito}} di lievito in {{acqua}} di acqua tiepida. Unisci {{farina}} di farina e mescola con un cucchiaio. Aggiungi {{sale}} di sale e {{olio-impasto}} di olio e lavora finché non resta farina asciutta.",
+      "ingredienti": [
+        "lievito",
+        "acqua",
+        "farina",
+        "sale",
+        "olio-impasto"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Ciotola capiente"
+      ],
+      "risultato": "Impasto grezzo e appiccicoso: è giusto così."
+    },
+    {
+      "id": "riposo",
+      "titolo": "Lascia riposare",
+      "fase": "preparazione",
+      "testo": "Copri la ciotola e aspetta: la farina assorbe l’acqua da sola.",
+      "ingredienti": [
+        "farina"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "L’impasto si allunga senza strapparsi."
+    },
+    {
+      "id": "pieghe",
+      "titolo": "Fai le pieghe",
+      "fase": "preparazione",
+      "testo": "Con le mani bagnate prendi un lembo di impasto, tiralo in alto e ripiegalo al centro. Gira la ciotola e ripeti per otto volte.",
+      "ingredienti": [
+        "farina"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Una palla più liscia e tesa."
+    },
+    {
+      "id": "lievita",
+      "titolo": "Prima lievitazione",
+      "fase": "preparazione",
+      "testo": "Copri e lascia in un luogo tiepido, intorno a 25 °C.",
+      "ingredienti": [
+        "lievito"
+      ],
+      "durata": {
+        "minuti": 120,
+        "attesa": true
+      },
+      "temperatura": {
+        "gradi": 25,
+        "dove": "ambiente"
+      },
+      "attrezzatura": [],
+      "risultato": "L’impasto è raddoppiato e pieno di bolle."
+    },
+    {
+      "id": "stendi",
+      "titolo": "Stendi in teglia",
+      "fase": "preparazione",
+      "testo": "Ungi una teglia di 30 × 40 cm con {{olio-teglia}} di olio. Rovescia l’impasto e allargalo con i polpastrelli. Se si ritira, aspetta 10 minuti e riprova.",
+      "ingredienti": [
+        "olio-teglia"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Teglia 30 × 40 cm"
+      ],
+      "risultato": "L’impasto arriva quasi ai bordi."
+    },
+    {
+      "id": "seconda",
+      "titolo": "Seconda lievitazione",
+      "fase": "preparazione",
+      "testo": "Copri la teglia e lascia gonfiare. Dopo 25 minuti accendi il forno a 220 °C, statico.",
+      "ingredienti": [
+        "lievito"
+      ],
+      "durata": {
+        "minuti": 45,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "Se premi piano, il segno torna su lentamente."
+    },
+    {
+      "id": "fossette",
+      "titolo": "Fossette e salamoia",
+      "fase": "preparazione",
+      "testo": "Mescola {{acqua-salamoia}} di acqua con {{olio-salamoia}} di olio. Affonda le dita nell’impasto fino alla teglia, versa la salamoia nelle fossette, poi aggiungi {{sale-grosso}} di sale grosso e {{rosmarino}} di rosmarino.",
+      "ingredienti": [
+        "acqua-salamoia",
+        "olio-salamoia",
+        "sale-grosso",
+        "rosmarino"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Fossette profonde e piene."
+    },
+    {
+      "id": "inforna",
+      "titolo": "Inforna",
+      "fase": "cottura",
+      "testo": "Cuoci nella parte medio-bassa del forno. Se colora troppo in fretta, coprila con un foglio di alluminio.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 22,
+        "finoA": 26,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 220,
+        "dove": "forno"
+      },
+      "tecnica": "forno",
+      "attrezzatura": [
+        "Forno"
+      ],
+      "risultato": "Dorata sopra e sotto, con i bordi staccati dalla teglia."
+    },
+    {
+      "id": "raffredda",
+      "titolo": "Falla respirare",
+      "fase": "assemblaggio",
+      "testo": "Togli subito la focaccia dalla teglia e appoggiala su una gratella.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 10,
+        "attesa": true
+      },
+      "attrezzatura": [
+        "Gratella"
+      ],
+      "risultato": "La base resta asciutta e croccante."
+    }
+  ],
+  "notaPorzioni": "Le quantità sono per una teglia di 30 × 40 cm. Se le cambi, cambia anche la superficie: con uno spessore diverso cambiano i tempi di cottura.",
+  "note": [
+    "Il giorno dopo si riprende con 5 minuti in forno a 180 °C."
+  ],
+  "sicurezza": [
+    "Non assaggiare l’impasto crudo: la farina cruda va sempre cotta."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "resa": null
+}

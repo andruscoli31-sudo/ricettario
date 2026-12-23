@@ -1,0 +1,273 @@
+/** Parti usate da tutte le proposte: stesso contenuto e stesse regole, aspetto deciso dai fogli di stile. */
+import { allergeniRicetta } from '../logica/allergeni.ts'
+import { calcolaNutrienti, saleDaSodio, type Totale } from '../logica/nutrienti.ts'
+import { cambioGrande, fattorePorzioni, scala } from '../logica/porzioni.ts'
+import { componiPassaggio, righeRicetta } from '../logica/testo.ts'
+import { formattaMinuti, formattaQuantita, numero } from '../logica/unita.ts'
+import type { Forma, Immagine, Passaggio, RigaIngrediente, SchedaRicetta, VoceIndice } from '../modello/schema.ts'
+import { ALLERGENE, DOVE, NUTRIENTE, elenco } from './etichette.ts'
+import { IconaAvviso, IconaChiudi, IconaMeno, IconaOrologio, IconaPausa, IconaPiu, IconaTermometro, IconaVia } from './icone.tsx'
+import { sostituisci, urlRicetta } from './rotta.ts'
+import { orologio, restante, useTimer } from './timer.tsx'
+
+type ConNome = Pick<VoceIndice, 'nomeOriginale'>
+export function NomeOriginale({ ricetta }: { ricetta: ConNome }) {
+  const n = ricetta.nomeOriginale
+  if (!n) return null
+  return (
+    <p className="nome-originale">
+      <span lang={n.lingua} dir={n.lingua === 'ar' ? 'rtl' : undefined}>{n.testo}</span>
+      {n.traslitterazione && <> <span className="traslitterazione">{n.traslitterazione}</span></>}
+    </p>
+  )
+}
+
+export function StatoVerifica({ stato }: { stato: VoceIndice['stato'] }) {
+  return stato === 'provata'
+    ? <span className="stato provata">Provata in cucina</span>
+    : <span className="stato da-provare">Da provare</span>
+}
+
+export function Porzioni({ id, porzioni }: { id: string; porzioni: number }) {
+  const cambia = (n: number) => sostituisci(urlRicetta(id, n))
+  return (
+    <div className="porzioni" role="group" aria-label="Porzioni">
+      <button type="button" onClick={() => cambia(porzioni - 1)} disabled={porzioni <= 1} aria-label="Una porzione in meno"><IconaMeno /></button>
+      <output aria-live="polite"><strong>{porzioni}</strong> {porzioni === 1 ? 'porzione' : 'porzioni'}</output>
+      <button type="button" onClick={() => cambia(porzioni + 1)} disabled={porzioni >= 99} aria-label="Una porzione in più"><IconaPiu /></button>
+    </div>
+  )
+}
+
+/** Avviso su teglia, padella e tempi quando le porzioni cambiano molto. */
+export function AvvisoPorzioni({ scheda, porzioni }: { scheda: SchedaRicetta; porzioni: number }) {
+  const { ricetta } = scheda
+  if (!cambioGrande(fattorePorzioni(ricetta.porzioni, porzioni))) return null
+  return (
+    <p className="avviso" role="status">
+      <IconaAvviso /><span><strong>Tempi e temperature non cambiano da soli.</strong> {ricetta.notaPorzioni}</span>
+    </p>
+  )
+}
+
+/** "1 uovo" ma "6 uova"; negli altri casi il nome della forma. */
+function nomeRiga(riga: RigaIngrediente, forma: Forma, valore: number | null) {
+  if (riga.unita !== 'pezzo' || !forma.pezzo || valore === null) return forma.nome
+  return valore <= 1 ? forma.pezzo.singolare : forma.pezzo.plurale
+}
+
+function Riga({ riga, scheda, fattore }: { riga: RigaIngrediente; scheda: SchedaRicetta; fattore: number }) {
+  const forma = scheda.forme[riga.forma]!
+  const q = scala(riga, fattore)
+  const cambiata = fattore !== 1 && riga.quantita !== null
+  return (
+    <li className="riga">
+      <span className="quantita">{formattaQuantita(q.valore, riga.unita)}</span>
+      <span className="ingrediente">
+        <span className="nome-ingrediente">{nomeRiga(riga, forma, q.valore)}</span>
+        {riga.preparazione && <span className="dettaglio"> {riga.preparazione}</span>}
+        {riga.ruolo === 'facoltativo' && <span className="facoltativo"> facoltativo</span>}
+        {cambiata && riga.avviso && (
+          <span className="avviso-riga"><IconaAvviso width={16} height={16} />{riga.avviso}</span>
+        )}
+        {q.arrotondataMolto && q.esatta !== null && (
+          <span className="avviso-riga"><IconaAvviso width={16} height={16} />Arrotondato: il calcolo esatto è {numero(q.esatta)}.</span>
+        )}
+        {cambiata && <span className="originale">Ricetta originale: {riga.testoOriginale}</span>}
+      </span>
+    </li>
+  )
+}
+
+export function Ingredienti({ scheda, porzioni }: { scheda: SchedaRicetta; porzioni: number }) {
+  const fattore = fattorePorzioni(scheda.ricetta.porzioni, porzioni)
+  return (
+    <div className="ingredienti">
+      {scheda.ricetta.gruppi.map((g, i) => (
+        <section key={g.nome ?? i}>
+          {g.nome && <h3>{g.nome}</h3>}
+          <ul>{g.righe.map((r) => <Riga key={r.id} riga={r} scheda={scheda} fattore={fattore} />)}</ul>
+        </section>
+      ))}
+    </div>
+  )
+}
+
+export function TestoPassaggio({ passaggio, scheda, fattore }: { passaggio: Passaggio; scheda: Pick<SchedaRicetta, 'ricetta' | 'forme'>; fattore: number }) {
+  return componiPassaggio(passaggio, righeRicetta(scheda.ricetta), scheda.forme, fattore)
+    .map((p, i) => (p.tipo === 'testo' ? p.testo : <strong key={i} className="q">{p.testo}</strong>))
+}
+
+/** In cucina: che cosa prendere in mano per questo passaggio. */
+export function IngredientiPassaggio({ passaggio, scheda, fattore }: { passaggio: Passaggio; scheda: SchedaRicetta; fattore: number }) {
+  const righe = righeRicetta(scheda.ricetta).filter((r) => passaggio.ingredienti.includes(r.id))
+  if (!righe.length) return null
+  return (
+    <ul className="ingredienti-passaggio" aria-label="Ingredienti di questo passaggio">
+      {righe.map((r) => {
+        const forma = scheda.forme[r.forma]!
+        const { valore } = scala(r, fattore)
+        return <li key={r.id}>{nomeRiga(r, forma, valore)} <strong>{formattaQuantita(valore, r.unita)}</strong></li>
+      })}
+    </ul>
+  )
+}
+
+export function durataPassaggio(p: Passaggio): string {
+  const { minuti, finoA } = p.durata
+  return finoA ? `${minuti}–${finoA} min` : formattaMinuti(minuti)
+}
+
+export function DettagliPassaggio({ passaggio: p }: { passaggio: Passaggio }) {
+  return (
+    <ul className="dettagli-passaggio">
+      <li><IconaOrologio width={18} height={18} />{durataPassaggio(p)}{p.durata.attesa && ' di attesa'}</li>
+      {p.temperatura && <li><IconaTermometro width={18} height={18} />{p.temperatura.gradi} °C {DOVE[p.temperatura.dove]}</li>}
+    </ul>
+  )
+}
+
+/* ---------- Valori nutrizionali ---------- */
+
+const AFFIDABILITA = { buona: 'Affidabilità buona', stimata: 'Valori stimati', incompleta: 'Valori incompleti' } as const
+
+function mostra(t: Totale, unita: string, decimali = 1): string {
+  if (t.valore === null) return 'dato assente'
+  if (t.valore === 0 && t.tracce) return 'tracce'
+  return `${numero(t.valore, t.valore >= 10 ? 0 : decimali)} ${unita}`
+}
+
+export function Nutrizione({ scheda }: { scheda: SchedaRicetta }) {
+  const r = calcolaNutrienti(scheda.ricetta, scheda.forme)
+  const p = r.porzione
+  if (p.energia_kcal.valore === null) {
+    return <p className="nota">Valori nutrizionali non disponibili: gli ingredienti non sono ancora collegati a una fonte.</p>
+  }
+  const sale: Totale = { ...p.sodio, valore: p.sodio.valore === null ? null : saleDaSodio(p.sodio.valore) }
+  const copertura = (t: Totale) => (t.copertura < 0.995 ? `dati per il ${Math.floor(t.copertura * 100)}% del peso` : '')
+  const righe: [string, Totale, string, boolean][] = [
+    ...(['grassi', 'saturi', 'monoinsaturi', 'polinsaturi', 'carboidrati', 'zuccheri', 'fibre', 'proteine'] as const)
+      .map((n): [string, Totale, string, boolean] => [NUTRIENTE[n]!.nome, p[n], NUTRIENTE[n]!.unita, !!NUTRIENTE[n]!.rientro]),
+    ['Sale', sale, 'g', false],
+  ]
+  return (
+    <div className={`nutrizione ${r.affidabilita}`}>
+      <dl className="sintesi">
+        <div className="energia"><dt>Energia</dt><dd>{mostra(p.energia_kcal, 'kcal', 0)}</dd></div>
+        <div><dt>Proteine</dt><dd>{mostra(p.proteine, 'g')}</dd></div>
+        <div><dt>Carboidrati</dt><dd>{mostra(p.carboidrati, 'g')}</dd></div>
+        <div><dt>Grassi</dt><dd>{mostra(p.grassi, 'g')}</dd></div>
+      </dl>
+      <details>
+        <summary><span className={`affidabilita ${r.affidabilita}`}>{AFFIDABILITA[r.affidabilita]}</span> Perché?</summary>
+        <ul>{r.motivi.map((m) => <li key={m}>{m}.</li>)}</ul>
+      </details>
+      <details>
+        <summary>Tutti i valori per porzione</summary>
+        <table>
+          <thead className="solo-lettori"><tr><th>Nutriente</th><th>Quantità</th><th>Copertura</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Energia</th><td>{mostra(p.energia_kcal, 'kcal', 0)}<br />{mostra(p.energia_kj, 'kJ', 0)}</td><td>{copertura(p.energia_kcal)}</td></tr>
+            {righe.map(([nome, t, u, rientro]) => (
+              <tr key={nome} className={rientro ? 'rientro' : undefined}><th scope="row">{nome}</th><td>{mostra(t, u)}</td><td>{copertura(t)}</td></tr>
+            ))}
+          </tbody>
+        </table>
+        <p className="nota">Calcolati dagli ingredienti con i dati USDA FoodData Central. {r.per100g === null && 'I valori per 100 g mancano perché nessuno ha ancora pesato il piatto finito.'}</p>
+      </details>
+    </div>
+  )
+}
+
+/* ---------- Allergeni, origine, fonti ---------- */
+
+export function Allergeni({ scheda }: { scheda: SchedaRicetta }) {
+  const a = allergeniRicetta(scheda.ricetta, scheda.forme)
+  return (
+    <div className="allergeni">
+      {a.contiene.length > 0
+        ? <p>Tra gli ingredienti: <strong>{elenco(a.contiene.map((x) => ALLERGENE[x]))}</strong>.</p>
+        : <p>Dagli ingredienti non risultano allergeni tra i 14 dell’elenco UE.</p>}
+      {a.nonVerificati.length > 0 && <p className="avviso"><IconaAvviso /><span><strong>Allergeni non verificati</strong> per {elenco(a.nonVerificati)}: la composizione cambia secondo la marca.</span></p>}
+      <p className="nota">Controlla sempre le etichette dei prodotti che usi.</p>
+    </div>
+  )
+}
+
+export function Origine({ scheda }: { scheda: SchedaRicetta }) {
+  const { origini, notaOrigine } = scheda.ricetta
+  return (
+    <>
+      <p>{origini.map((o) => [o.localita, o.regione, o.paese, o.areaCulturale, o.continente].filter(Boolean).join(', ')).join(' · ')}</p>
+      {notaOrigine && <p>{notaOrigine}</p>}
+    </>
+  )
+}
+
+export function CreditoFoto({ immagine }: { immagine: Immagine }) {
+  return (
+    <p className="credito">
+      Foto: <a href={immagine.link} target="_blank" rel="noreferrer">{immagine.autore}</a>,{' '}
+      <a href={immagine.urlLicenza} target="_blank" rel="noreferrer">{immagine.licenza}</a>. {immagine.modifiche}
+    </p>
+  )
+}
+
+export function Fonte({ scheda, conFoto }: { scheda: SchedaRicetta; conFoto: boolean }) {
+  const { fonte, autore, licenza, immagine } = scheda.ricetta
+  return (
+    <>
+      <p>{fonte.descrizione}. {fonte.link && <a href={fonte.link} target="_blank" rel="noreferrer">Fonte</a>}</p>
+      <p>{autore}. Testo con licenza {licenza}.</p>
+      {conFoto && immagine ? <CreditoFoto immagine={immagine} /> : <p>Illustrazione originale del progetto.</p>}
+    </>
+  )
+}
+
+export function Elenco({ voci }: { voci: string[] }) {
+  return <ul className="elenco-note">{voci.map((v) => <li key={v}>{v}</li>)}</ul>
+}
+
+/* ---------- Timer ---------- */
+
+/** Oltre le 3 ore un timer del browser non è affidabile: non si propone. */
+const MASSIMO_TIMER = 180
+
+export function TimerPassaggio({ ricetta, passaggio }: { ricetta: SchedaRicetta['ricetta']; passaggio: Passaggio }) {
+  const { timer, avvia } = useTimer()
+  const id = `${ricetta.id}:${passaggio.id}`
+  const { minuti } = passaggio.durata
+  if (minuti > MASSIMO_TIMER) return <p className="nota">Puoi chiudere l’app: ritroverai questo passaggio quando torni.</p>
+  if (minuti < 1 || timer.some((t) => t.id === id)) return null
+  return (
+    <button type="button" className="avvia-timer" onClick={() => avvia({ id, ricetta: ricetta.nome, nome: passaggio.titolo, durata: minuti * 60_000 })}>
+      <IconaOrologio /> Avvia timer, {formattaMinuti(minuti)}
+    </button>
+  )
+}
+
+export function BarraTimer() {
+  const { timer, ora, pausa, riprendi, togli } = useTimer()
+  if (!timer.length) return null
+  return (
+    <section className="barra-timer" aria-label="Timer">
+      <ul>
+        {timer.map((t) => {
+          const ms = restante(t, ora)
+          const finito = ms === 0
+          return (
+            <li key={t.id} className={finito ? 'finito' : undefined}>
+              <span className="timer-nome">{t.nome}</span>
+              <span className="timer-ora" role={finito ? 'alert' : undefined}>{finito ? 'Finito' : orologio(ms)}</span>
+              {!finito && (t.fine === null
+                ? <button type="button" onClick={() => riprendi(t.id)} aria-label={`Riprendi il timer ${t.nome}`}><IconaVia /></button>
+                : <button type="button" onClick={() => pausa(t.id)} aria-label={`Metti in pausa il timer ${t.nome}`}><IconaPausa /></button>)}
+              <button type="button" onClick={() => togli(t.id)} aria-label={`Togli il timer ${t.nome}`}><IconaChiudi /></button>
+            </li>
+          )
+        })}
+      </ul>
+      <p className="nota">I timer suonano solo con l’app aperta e lo schermo acceso.</p>
+    </section>
+  )
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "levante",
+    "nome": "Levante",
+    "continente": "Asia",
+    "paesi": [
+      "Giordania",
+      "Israele",
+      "Libano",
+      "Palestina",
+      "Siria"
+    ],
+    "descrizione": "Legumi, sesamo, limone ed erbe fresche, spesso in piccoli piatti da dividere.",
+    "provenienza": "dal Levante"
+  },
+  {
+    "id": "cina",
+    "nome": "Cina",
+    "continente": "Asia",
+    "paesi": [
+      "Cina"
+    ],
+    "descrizione": "Tante cucine regionali diverse. Quella del Sichuan è nota per il piccante che intorpidisce le labbra.",
+    "provenienza": "dalla Cina"
+  },
+  {
+    "id": "italia",
+    "nome": "Italia",
+    "continente": "Europa",
+    "paesi": [
+      "Italia"
+    ],
+    "descrizione": "Cucina di regioni e di stagioni, costruita su pochi ingredienti riconoscibili.",
+    "provenienza": "dall’Italia"
+  },
+  {
+    "id": "spagna",
+    "nome": "Spagna",
+    "continente": "Europa",
+    "paesi": [
+      "Spagna"
+    ],
+    "descrizione": "Olio di oliva, uova, patate e l’abitudine di mangiare insieme, a piccoli assaggi.",
+    "provenienza": "dalla Spagna"
+  },
+  {
+    "id": "thailandia",
+    "nome": "Thailandia",
+    "continente": "Asia",
+    "paesi": [
+      "Thailandia"
+    ],
+    "descrizione": "Dolce, salato, acido e piccante cercano l’equilibrio nello stesso pasto.",
+    "provenienza": "dalla Thailandia"
+  }
+]

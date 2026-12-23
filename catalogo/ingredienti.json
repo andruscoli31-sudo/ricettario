@@ -1,0 +1,472 @@
+[
+  {
+    "id": "ceci",
+    "nome": "Ceci",
+    "nomi": {
+      "inglese": "chickpeas",
+      "regionali": []
+    },
+    "sinonimi": [
+      "cece"
+    ],
+    "categoria": "legumi",
+    "descrizione": "Legume tondo dal sapore di nocciola. Secchi vanno ammollati e lessati.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "sesamo",
+    "nome": "Sesamo",
+    "nomi": {
+      "inglese": "sesame",
+      "regionali": []
+    },
+    "sinonimi": [
+      "tahin",
+      "tahini",
+      "crema di sesamo"
+    ],
+    "categoria": "frutta-secca-semi",
+    "descrizione": "Semi piccoli e oleosi. Macinati diventano tahina.",
+    "conservazione": "Semi e tahina al fresco e al buio; la tahina va mescolata prima dell’uso.",
+    "stagionalita": null
+  },
+  {
+    "id": "limone",
+    "nome": "Limone",
+    "nomi": {
+      "inglese": "lemon",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "frutta",
+    "descrizione": "Agrume dal succo acido, usato per dare freschezza.",
+    "conservazione": "In frigorifero, una o due settimane.",
+    "stagionalita": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "aglio",
+    "nome": "Aglio",
+    "nomi": {
+      "inglese": "garlic",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "verdure",
+    "descrizione": "Bulbo aromatico a spicchi.",
+    "conservazione": "In un luogo fresco, asciutto e arieggiato, non in frigorifero.",
+    "stagionalita": [
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "cumino",
+    "nome": "Cumino",
+    "nomi": {
+      "inglese": "cumin",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "spezie",
+    "descrizione": "Semi dal profumo caldo e terroso, interi o macinati.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "oliva-olio",
+    "nome": "Olio di oliva",
+    "nomi": {
+      "inglese": "olive oil",
+      "regionali": []
+    },
+    "sinonimi": [
+      "olio evo",
+      "extravergine"
+    ],
+    "categoria": "oli-grassi",
+    "descrizione": "Grasso ricavato dalle olive; l’extravergine si ottiene solo con mezzi meccanici.",
+    "conservazione": "Al buio, lontano dai fornelli, ben chiuso.",
+    "stagionalita": null
+  },
+  {
+    "id": "prezzemolo",
+    "nome": "Prezzemolo",
+    "nomi": {
+      "inglese": "parsley",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "erbe",
+    "descrizione": "Erba fresca dal gusto pulito.",
+    "conservazione": "In frigorifero, avvolto in carta umida, pochi giorni.",
+    "stagionalita": null
+  },
+  {
+    "id": "acqua",
+    "nome": "Acqua",
+    "nomi": {
+      "inglese": "water",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "acqua-sale-lieviti",
+    "descrizione": "Acqua potabile.",
+    "conservazione": "Nessuna indicazione particolare.",
+    "stagionalita": null
+  },
+  {
+    "id": "sale",
+    "nome": "Sale",
+    "nomi": {
+      "inglese": "salt",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "acqua-sale-lieviti",
+    "descrizione": "Fino per dosare con precisione, grosso per l’acqua o per finire.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "bicarbonato",
+    "nome": "Bicarbonato",
+    "nomi": {
+      "inglese": "baking soda",
+      "regionali": []
+    },
+    "sinonimi": [
+      "bicarbonato di sodio"
+    ],
+    "categoria": "acqua-sale-lieviti",
+    "descrizione": "Polvere alcalina: ammorbidisce la buccia dei legumi.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "tofu",
+    "nome": "Tofu",
+    "nomi": {
+      "inglese": "tofu",
+      "originale": "豆腐",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "legumi",
+    "descrizione": "Cagliata di latte di soia, dal vellutato al compatto.",
+    "conservazione": "In frigorifero; aperto, coperto d’acqua fresca, per due o tre giorni.",
+    "stagionalita": null
+  },
+  {
+    "id": "manzo",
+    "nome": "Manzo",
+    "nomi": {
+      "inglese": "beef",
+      "regionali": []
+    },
+    "sinonimi": [
+      "bovino",
+      "carne macinata"
+    ],
+    "categoria": "carne",
+    "descrizione": "Carne bovina.",
+    "conservazione": "In frigorifero a 4 °C al massimo; macinata, da cuocere entro il giorno dopo.",
+    "stagionalita": null
+  },
+  {
+    "id": "doubanjiang",
+    "nome": "Doubanjiang",
+    "nomi": {
+      "inglese": "Sichuan chilli bean paste",
+      "originale": "豆瓣酱",
+      "regionali": []
+    },
+    "sinonimi": [
+      "toban djan",
+      "pasta di fave piccante"
+    ],
+    "categoria": "fermentati",
+    "descrizione": "Pasta fermentata di fave e peperoncino, salata e profonda.",
+    "conservazione": "Dopo l’apertura in frigorifero, ben chiusa.",
+    "stagionalita": null
+  },
+  {
+    "id": "douchi",
+    "nome": "Douchi",
+    "nomi": {
+      "inglese": "fermented black beans",
+      "originale": "豆豉",
+      "regionali": []
+    },
+    "sinonimi": [
+      "fagioli neri fermentati"
+    ],
+    "categoria": "fermentati",
+    "descrizione": "Fagioli di soia neri fermentati e salati.",
+    "conservazione": "Al fresco, in un contenitore chiuso.",
+    "stagionalita": null
+  },
+  {
+    "id": "pepe-di-sichuan",
+    "nome": "Pepe di Sichuan",
+    "nomi": {
+      "inglese": "Sichuan pepper",
+      "originale": "花椒",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "spezie",
+    "descrizione": "Bucce di bacche agrumate che danno un leggero formicolio.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "girasole-olio",
+    "nome": "Olio di girasole",
+    "nomi": {
+      "inglese": "sunflower oil",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "oli-grassi",
+    "descrizione": "Olio dal gusto neutro.",
+    "conservazione": "Al buio, ben chiuso.",
+    "stagionalita": null
+  },
+  {
+    "id": "zenzero",
+    "nome": "Zenzero",
+    "nomi": {
+      "inglese": "ginger",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "verdure",
+    "descrizione": "Radice fresca, piccante e agrumata.",
+    "conservazione": "In frigorifero, due o tre settimane.",
+    "stagionalita": null
+  },
+  {
+    "id": "cipollotto",
+    "nome": "Cipollotto",
+    "nomi": {
+      "inglese": "spring onion",
+      "regionali": []
+    },
+    "sinonimi": [
+      "cipolla fresca",
+      "erba cipollina cinese"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Cipolla giovane: si usano sia il bianco sia il verde.",
+    "conservazione": "In frigorifero, pochi giorni.",
+    "stagionalita": [
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "id": "peperoncino",
+    "nome": "Peperoncino",
+    "nomi": {
+      "inglese": "chilli",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "spezie",
+    "descrizione": "Piccante in misura molto diversa secondo la varietà.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "mais-amido",
+    "nome": "Amido di mais",
+    "nomi": {
+      "inglese": "cornstarch",
+      "regionali": []
+    },
+    "sinonimi": [
+      "maizena"
+    ],
+    "categoria": "farine-amidi",
+    "descrizione": "Addensa le salse: va sciolto prima in un liquido freddo.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "soia-salsa",
+    "nome": "Salsa di soia",
+    "nomi": {
+      "inglese": "soy sauce",
+      "originale": "酱油",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "fermentati",
+    "descrizione": "Condimento fermentato, salato e saporito.",
+    "conservazione": "Dopo l’apertura in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "frumento",
+    "nome": "Frumento",
+    "nomi": {
+      "inglese": "wheat",
+      "regionali": []
+    },
+    "sinonimi": [
+      "grano"
+    ],
+    "categoria": "cereali",
+    "descrizione": "Cereale della pasta e del pane.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "lievito-di-birra",
+    "nome": "Lievito di birra",
+    "nomi": {
+      "inglese": "yeast",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "acqua-sale-lieviti",
+    "descrizione": "Microrganismo che fa gonfiare gli impasti.",
+    "conservazione": "Secco in dispensa; aperto, in frigorifero.",
+    "stagionalita": null
+  },
+  {
+    "id": "rosmarino",
+    "nome": "Rosmarino",
+    "nomi": {
+      "inglese": "rosemary",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "erbe",
+    "descrizione": "Arbusto aromatico dal profumo resinoso.",
+    "conservazione": "In frigorifero, avvolto in carta, una o due settimane.",
+    "stagionalita": null
+  },
+  {
+    "id": "patate",
+    "nome": "Patate",
+    "nomi": {
+      "inglese": "potatoes",
+      "regionali": []
+    },
+    "sinonimi": [
+      "patata"
+    ],
+    "categoria": "verdure",
+    "descrizione": "Tubero ricco di amido.",
+    "conservazione": "Al buio e al fresco, non in frigorifero. Elimina le parti verdi e i germogli.",
+    "stagionalita": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "id": "cipolla",
+    "nome": "Cipolla",
+    "nomi": {
+      "inglese": "onion",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "verdure",
+    "descrizione": "Bulbo che diventa dolce con la cottura lenta.",
+    "conservazione": "In un luogo fresco, asciutto e arieggiato.",
+    "stagionalita": [
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "uova-di-gallina",
+    "nome": "Uova",
+    "nomi": {
+      "inglese": "eggs",
+      "regionali": []
+    },
+    "sinonimi": [
+      "uovo"
+    ],
+    "categoria": "uova",
+    "descrizione": "Uova di gallina.",
+    "conservazione": "In frigorifero, nella loro confezione.",
+    "stagionalita": null
+  },
+  {
+    "id": "riso",
+    "nome": "Riso",
+    "nomi": {
+      "inglese": "rice",
+      "regionali": []
+    },
+    "sinonimi": [
+      "riso appiccicoso",
+      "sticky rice"
+    ],
+    "categoria": "cereali",
+    "descrizione": "Cereale in molte varietà, con chicchi più o meno ricchi di amido.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "cocco",
+    "nome": "Cocco",
+    "nomi": {
+      "inglese": "coconut",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "frutta",
+    "descrizione": "La polpa grattugiata e spremuta dà il latte di cocco.",
+    "conservazione": "Il latte aperto in frigorifero, due o tre giorni.",
+    "stagionalita": null
+  },
+  {
+    "id": "canna-barbabietola-zucchero",
+    "nome": "Zucchero",
+    "nomi": {
+      "inglese": "sugar",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "dolcificanti",
+    "descrizione": "Zucchero bianco da canna o barbabietola.",
+    "conservazione": "In dispensa, in un contenitore chiuso, all’asciutto e al buio.",
+    "stagionalita": null
+  },
+  {
+    "id": "mango",
+    "nome": "Mango",
+    "nomi": {
+      "inglese": "mango",
+      "regionali": []
+    },
+    "sinonimi": [],
+    "categoria": "frutta",
+    "descrizione": "Frutto tropicale dalla polpa dolce e succosa.",
+    "conservazione": "A temperatura ambiente fino a maturazione, poi in frigorifero.",
+    "stagionalita": null
+  }
+]

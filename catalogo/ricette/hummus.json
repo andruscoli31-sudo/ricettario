@@ -1,0 +1,364 @@
+{
+  "id": "hummus",
+  "nome": "Hummus di ceci",
+  "nomeOriginale": {
+    "testo": "حمص بطحينة",
+    "lingua": "ar",
+    "traslitterazione": "ḥummuṣ bi-ṭaḥīna"
+  },
+  "nomiAlternativi": [
+    "Crema di ceci e tahina",
+    "Humus"
+  ],
+  "descrizione": "Crema vellutata di ceci e sesamo, accesa dal limone. Il segreto è cuocere i ceci finché si disfano.",
+  "portate": [
+    "antipasto",
+    "salsa_e_condimento"
+  ],
+  "sottocategorie": [
+    "Meze"
+  ],
+  "porzioni": 6,
+  "tempi": {
+    "preparazione": 25,
+    "cottura": 70,
+    "attesa": 720,
+    "totale": 815
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "lessatura",
+    "a_crudo"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "areaCulturale": "Levante"
+    }
+  ],
+  "notaOrigine": "L’origine è contesa: più Paesi del Levante e l’Egitto lo considerano proprio, e nessuna attribuzione è condivisa da tutti.",
+  "cucine": [
+    "levante"
+  ],
+  "gruppi": [
+    {
+      "nome": "Per i ceci",
+      "righe": [
+        {
+          "id": "ceci",
+          "forma": "ceci-secchi",
+          "testoOriginale": "250 g di ceci secchi",
+          "quantita": 250,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua-ammollo",
+          "forma": "acqua-potabile",
+          "testoOriginale": "1,5 l di acqua per l’ammollo",
+          "quantita": 1.5,
+          "unita": "l",
+          "preparazione": "per l’ammollo",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "quotaConsumata": {
+            "valore": 0,
+            "nota": "Si scarta dopo l’ammollo"
+          },
+          "normalizzata": {
+            "valore": 1500,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "bicarbonato",
+          "forma": "bicarbonato-di-sodio",
+          "testoOriginale": "1 cucchiaino di bicarbonato",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "quotaConsumata": {
+            "valore": 0,
+            "nota": "Si scarta con l’acqua di ammollo"
+          },
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Non superare 1 cucchiaino per litro d’acqua: darebbe un gusto saponoso."
+        },
+        {
+          "id": "acqua-cottura",
+          "forma": "acqua-potabile",
+          "testoOriginale": "2 l di acqua per la cottura",
+          "quantita": 2,
+          "unita": "l",
+          "preparazione": "per la cottura",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "quotaConsumata": {
+            "valore": 0,
+            "nota": "Si scola dopo la cottura"
+          },
+          "normalizzata": {
+            "valore": 2000,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    },
+    {
+      "nome": "Per la crema",
+      "righe": [
+        {
+          "id": "tahina",
+          "forma": "tahina",
+          "testoOriginale": "150 g di tahina",
+          "quantita": 150,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "limone",
+          "forma": "limone-succo",
+          "testoOriginale": "50 ml di succo di limone",
+          "quantita": 50,
+          "unita": "ml",
+          "preparazione": "appena spremuto",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 50,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "1 spicchio di aglio",
+          "quantita": 1,
+          "unita": "spicchio",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "acqua-fredda",
+          "forma": "acqua-potabile",
+          "testoOriginale": "80 ml di acqua molto fredda",
+          "quantita": 80,
+          "unita": "ml",
+          "preparazione": "molto fredda",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 80,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "6 g di sale fino",
+          "quantita": 6,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 6,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "cumino",
+          "forma": "cumino-macinato",
+          "testoOriginale": "½ cucchiaino di cumino macinato",
+          "quantita": 0.5,
+          "unita": "cucchiaino",
+          "ruolo": "facoltativo",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Le spezie forti non crescono in proporzione: parti da meno e assaggia."
+        }
+      ]
+    },
+    {
+      "nome": "Per servire",
+      "righe": [
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "30 ml di olio extravergine di oliva",
+          "quantita": 30,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 30,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "prezzemolo",
+          "forma": "prezzemolo-fresco",
+          "testoOriginale": "prezzemolo fresco q.b.",
+          "quantita": null,
+          "unita": "qb",
+          "preparazione": "tritato",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "ammollo",
+      "titolo": "Metti in ammollo i ceci",
+      "fase": "preparazione",
+      "testo": "Sciacqua {{ceci}} di ceci e coprili con {{acqua-ammollo}} di acqua. Sciogli nell’acqua {{bicarbonato}} di bicarbonato e lascia riposare tutta la notte. Se in casa fa caldo, tienili in frigorifero.",
+      "ingredienti": [
+        "ceci",
+        "acqua-ammollo",
+        "bicarbonato"
+      ],
+      "durata": {
+        "minuti": 720,
+        "attesa": true
+      },
+      "attrezzatura": [
+        "Ciotola capiente"
+      ],
+      "risultato": "I ceci sono circa raddoppiati e si tagliano con l’unghia."
+    },
+    {
+      "id": "lessa",
+      "titolo": "Lessa finché si disfano",
+      "fase": "cottura",
+      "testo": "Scola i ceci e sciacquali bene. Mettili in pentola con {{acqua-cottura}} di acqua, porta a ebollizione, togli la schiuma e cuoci a fuoco medio-basso con il coperchio socchiuso.",
+      "ingredienti": [
+        "ceci",
+        "acqua-cottura"
+      ],
+      "durata": {
+        "minuti": 60,
+        "finoA": 80,
+        "attesa": false
+      },
+      "tecnica": "lessatura",
+      "attrezzatura": [
+        "Pentola",
+        "Schiumarola"
+      ],
+      "risultato": "Un cece schiacciato tra due dita diventa subito crema."
+    },
+    {
+      "id": "salsa-tahina",
+      "titolo": "Prepara la salsa di tahina",
+      "fase": "preparazione",
+      "testo": "Frulla {{limone}} di succo di limone con {{aglio}} di aglio e {{sale}} di sale. Aspetta 5 minuti, poi aggiungi {{tahina}} di tahina e, a filo, {{acqua-fredda}} di acqua molto fredda.",
+      "ingredienti": [
+        "limone",
+        "aglio",
+        "sale",
+        "tahina",
+        "acqua-fredda"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": false
+      },
+      "tecnica": "a_crudo",
+      "attrezzatura": [
+        "Frullatore o robot da cucina"
+      ],
+      "risultato": "La salsa prima si addensa, poi diventa chiara e soffice."
+    },
+    {
+      "id": "frulla",
+      "titolo": "Frulla i ceci",
+      "fase": "assemblaggio",
+      "testo": "Scola i ceci e tienine da parte una cucchiaiata. Frulla gli altri ancora tiepidi con la salsa e {{cumino}} di cumino per almeno 3 minuti. Se la crema è troppo soda, aggiungi un cucchiaio di acqua fredda alla volta.",
+      "ingredienti": [
+        "ceci",
+        "cumino"
+      ],
+      "durata": {
+        "minuti": 8,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Frullatore o robot da cucina"
+      ],
+      "risultato": "Crema liscia, che scende lentamente dal cucchiaio."
+    },
+    {
+      "id": "servi",
+      "titolo": "Stendi e condisci",
+      "fase": "assemblaggio",
+      "testo": "Allarga l’hummus in un piatto creando un solco con il dorso del cucchiaio. Versa {{olio}} di olio, poi completa con i ceci interi e il prezzemolo tritato.",
+      "ingredienti": [
+        "olio",
+        "prezzemolo"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Tiepido o a temperatura ambiente è più cremoso."
+    }
+  ],
+  "notaPorzioni": "Con grandi quantità frulla in più riprese e usa una pentola più larga: i ceci devono restare coperti d’acqua.",
+  "note": [
+    "Con i ceci in scatola il risultato e le quantità cambiano: non sono intercambiabili a parità di peso."
+  ],
+  "sicurezza": [
+    "Conserva l’hummus in frigorifero, coperto, e consumalo entro 3 giorni.",
+    "Non lasciarlo fuori dal frigorifero per più di 2 ore."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "resa": null
+}

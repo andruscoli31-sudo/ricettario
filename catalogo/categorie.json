@@ -1,0 +1,78 @@
+[
+  {
+    "id": "cereali",
+    "nome": "Cereali e pseudocereali"
+  },
+  {
+    "id": "legumi",
+    "nome": "Legumi"
+  },
+  {
+    "id": "verdure",
+    "nome": "Verdure e ortaggi"
+  },
+  {
+    "id": "frutta",
+    "nome": "Frutta"
+  },
+  {
+    "id": "frutta-secca-semi",
+    "nome": "Frutta secca e semi"
+  },
+  {
+    "id": "funghi",
+    "nome": "Funghi"
+  },
+  {
+    "id": "carne",
+    "nome": "Carne"
+  },
+  {
+    "id": "pesce",
+    "nome": "Pesce e prodotti ittici"
+  },
+  {
+    "id": "uova",
+    "nome": "Uova"
+  },
+  {
+    "id": "latticini",
+    "nome": "Latte e derivati"
+  },
+  {
+    "id": "bevande-vegetali",
+    "nome": "Bevande vegetali"
+  },
+  {
+    "id": "oli-grassi",
+    "nome": "Oli e grassi"
+  },
+  {
+    "id": "spezie",
+    "nome": "Spezie"
+  },
+  {
+    "id": "erbe",
+    "nome": "Erbe aromatiche"
+  },
+  {
+    "id": "farine-amidi",
+    "nome": "Farine e amidi"
+  },
+  {
+    "id": "dolcificanti",
+    "nome": "Dolcificanti"
+  },
+  {
+    "id": "condimenti",
+    "nome": "Condimenti e salse"
+  },
+  {
+    "id": "fermentati",
+    "nome": "Ingredienti fermentati"
+  },
+  {
+    "id": "acqua-sale-lieviti",
+    "nome": "Acqua, sale e lievitanti"
+  }
+]

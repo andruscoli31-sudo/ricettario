@@ -1,0 +1,133 @@
+/* B. Rivista gastronomica: Bodoni enorme, fotografie grandi, bianco e un solo blu oltremare. */
+[data-proposta='rivista'] {
+  --titoli: 'Bodoni Moda Variable', 'Bodoni MT', Didot, serif; --corpo: 'Source Serif 4 Variable', Georgia, serif; --servizio: 'Instrument Sans Variable', system-ui, sans-serif;
+  --blu: #1a2fd0; --su-blu: #fff; --fondo: #fff; --testo: #11131a; --tenue: #575c69; --linea: #d3d6dd; --allerta: #a3200d; --fuoco: #1a2fd0; --accento: var(--blu); --raggio: 0;
+}
+[data-proposta='rivista'][data-tema='scuro'] { --fondo: #0e1017; --testo: #f0f1f5; --tenue: #a8adbb; --linea: #323643; --allerta: #ff9f8a; --fuoco: #a9b5ff; --accento: #a9b5ff; }
+[data-proposta='rivista'] {
+  & :is(h1, h2, .voce, .cifra, .logo, .testata-rivista, .frase) { font-family: var(--titoli); font-weight: 500; line-height: 1.04; letter-spacing: -.015em; font-optical-sizing: auto; }
+  & h2 { font-size: 2rem; margin-bottom: 18px; }
+  & h3 { font: 700 1.0625rem/1.3 var(--servizio); }
+  & :is(.nav, .porzioni, .pulsante, .cerca, .conteggio, .dati, .tempo, .dettagli-passaggio, .stato, .etichette, .avviso-riga, .originale, .facoltativo, .sintesi, .nutrizione table, summary, .comandi, .fase, .barra-timer, .avvia-timer, .esci, .riprendi, .scelta) { font-family: var(--servizio); }
+
+  & .testata { display: flex; align-items: center; justify-content: space-between; min-height: 60px; }
+  & .logo { font-size: 1.75rem; text-decoration: none; }
+  & .nav { background: var(--fondo); }
+  & .nav a { color: var(--tenue); }
+  & .nav a[aria-current] { color: var(--accento); }
+  @media (max-width: 799px) { & .nav { border-top: 1px solid var(--testo); } & .pagina-home .testata { min-height: 0; } & .pagina-home .logo { display: none; } }
+
+  & .copertina { display: block; background: var(--blu); color: #fff; text-decoration: none; --fuoco: #fff; outline-offset: -6px; }
+  & .testata-rivista { font-size: clamp(4.25rem, 21.2vw, 21rem); line-height: .9; letter-spacing: -.045em; text-align: center; white-space: nowrap; padding: 14px 0 .06em; }
+  & .copertina .figura { margin-inline: 20px; aspect-ratio: 4 / 4.3; }
+  & .strillo { padding: 20px 20px 34px; display: grid; gap: 10px; }
+  & .strillo h1 { font-size: clamp(2.625rem, 1.8rem + 4vw, 5rem); }
+  & .strillo p { font-size: 1.187rem; max-width: 32em; }
+  @media (min-width: 800px) {
+    & .copertina { display: grid; grid-template-columns: 1.5fr 1fr; padding: 0 40px 40px; gap: 0 40px; }
+    & .testata-rivista { grid-column: 1 / -1; }
+    & .copertina .figura { margin: 0; aspect-ratio: 16 / 10; }
+    & .strillo { align-content: end; padding: 0; }
+  }
+  & .figura { overflow: hidden; background: #dfe3f7; }
+  & .figura img { width: 100%; height: 100%; object-fit: cover; }
+  & .figura svg { width: 100%; height: 100%; padding: 8%; }
+
+  & .home { display: grid; gap: 56px; padding-block: 36px 72px; }
+  & .home > * { min-width: 0; }
+  & .riprendi { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 0; border-block: 1px solid var(--testo); text-decoration: none; }
+  & .cerca { display: flex; align-items: center; gap: 12px; border-bottom: 1.5px solid var(--testo); }
+  & .cerca input { flex: 1; min-width: 0; min-height: 54px; font-size: 1.187rem; background: none; border: 0; outline: 0; }
+  & .cerca:focus-within { border-color: var(--accento); box-shadow: 0 2px 0 var(--accento); }
+  & .cerca ::placeholder { color: var(--tenue); opacity: 1; }
+
+  & .sommario a { display: grid; grid-template-columns: 1fr auto; gap: 6px 20px; align-items: baseline; padding: 20px 0; border-top: 1px solid var(--linea); text-decoration: none; }
+  & .voce { font-size: clamp(1.875rem, 1.3rem + 2.8vw, 3.5rem); }
+  & .occhiello { color: var(--tenue); max-width: 34em; }
+  @media (hover: hover) { & .sommario a:hover .voce, & .servizio:hover h2 { color: var(--accento); font-style: italic; } }
+  & .geografia p { font: italic 500 clamp(1.625rem, 1.2rem + 2vw, 2.75rem)/1.45 var(--titoli); text-wrap: balance; }
+  & .geografia p + h2 { margin-top: 44px; }
+  & .geografia a { text-decoration-thickness: 1px; text-underline-offset: .18em; text-decoration-color: var(--accento); }
+
+  & .elenco { display: grid; gap: 22px; padding-block: 22px 64px; }
+  & .elenco > * { min-width: 0; }
+  & .frase { font-size: clamp(1.875rem, 1.4rem + 2.3vw, 3.5rem); line-height: 1.36; text-wrap: wrap; }
+  & .frase select { font: italic 500 1em/1.2 var(--titoli); letter-spacing: inherit; color: var(--accento); background: none; border: 0; border-bottom: 2px solid currentColor; border-radius: 0; padding: 0; max-width: 100%; appearance: none; field-sizing: content; cursor: pointer; }
+  & .frase option { font: 1rem system-ui; color: #11131a; background: #fff; }
+  & .conteggio { display: flex; gap: 18px; align-items: center; min-height: 44px; color: var(--tenue); }
+  & .conteggio button { color: var(--testo); text-decoration: underline; text-underline-offset: 4px; }
+  & .nessuno { display: grid; gap: 18px; justify-items: start; }
+  & .servizi { display: grid; gap: 52px; }
+  & .servizio { display: grid; gap: 10px; text-decoration: none; align-content: start; }
+  & .servizio h2 { font-size: clamp(2.25rem, 1.8rem + 1.8vw, 3.25rem); margin: 8px 0 0; }
+  & .servizio .dati { color: var(--tenue); font-size: .9375rem; }
+  & .servizio .figura { aspect-ratio: 5 / 4; }
+  @media (max-width: 799px) { & .servizio:nth-child(odd) .figura { margin-inline: -20px; } & .servizio:nth-child(even) .figura { aspect-ratio: 1; margin-left: 22%; margin-right: -20px; } }
+  @media (min-width: 800px) {
+    & .servizi { grid-template-columns: repeat(12, 1fr); gap: 72px 32px; }
+    & .servizio { grid-column: span 5; } & .servizio:nth-child(4n + 1) { grid-column: span 7; } & .servizio:nth-child(4n) { grid-column: span 7; }
+  }
+
+  & .pulsante { background: var(--blu); color: #fff; }
+  & .apertura .figura { aspect-ratio: 4 / 4.4; }
+  & .apertura-testo { padding: 24px 20px 26px; display: grid; gap: 12px; }
+  & .apertura h1 { font-size: clamp(3.125rem, 2rem + 5vw, 6.25rem); overflow-wrap: break-word; hyphens: auto; }
+  & .nome-originale { font-size: 1.312rem; color: var(--accento); }
+  & .descrizione { font-size: 1.312rem; line-height: 1.42; max-width: 30em; }
+  & .etichette { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; }
+  & .etichette a { min-height: 44px; display: inline-flex; align-items: center; text-underline-offset: 4px; font-weight: 600; }
+  & .stato { border: 1px solid currentColor; padding: 3px 12px; font-size: .9375rem; }
+  @media (min-width: 800px) {
+    & .apertura { display: grid; grid-template-columns: 1fr 1fr; align-items: end; }
+    & .apertura .figura { aspect-ratio: auto; height: min(78vh, 760px); }
+    & .apertura-testo { padding: 40px; }
+  }
+  & .colophon { display: grid; gap: 18px; padding-block: 20px; border-block: 1px solid var(--testo); }
+  @media (min-width: 800px) { & .colophon { grid-template-columns: 1fr auto auto; align-items: center; gap: 32px; } & .scheda > .contenitore { margin-top: 32px; } }
+  & .porzioni { justify-content: space-between; border: 1px solid var(--testo); }
+  & .porzioni strong { font-size: 1.25rem; }
+  & .avviso { border-left: 1px solid var(--allerta); padding-left: 14px; color: var(--testo); }
+  & .avviso svg { color: var(--allerta); }
+  & .scheda .contenitore > .avviso { margin-top: 22px; }
+  & .due { display: grid; gap: 52px; margin-top: 44px; }
+  & .due > * { min-width: 0; }
+  @media (min-width: 900px) { & .due { grid-template-columns: 4fr 7fr; gap: 72px; align-items: start; } & .colonna { position: sticky; top: 24px; max-height: calc(100vh - 48px); overflow: auto; } }
+  & .ingredienti { gap: 26px; }
+  & .ingredienti h3 { padding-bottom: 6px; }
+  & .riga { display: grid; grid-template-columns: 1fr auto; gap: 14px; padding: 10px 0; border-top: 1px solid var(--linea); }
+  & .riga .quantita { order: 2; font: 700 1.0625rem/1.5 var(--servizio); text-align: right; white-space: nowrap; }
+  & .passaggi ol { display: grid; gap: 40px; }
+  & .passaggi ol > li { display: grid; gap: 8px; max-width: 38em; }
+  & .passaggi .cifra { font-size: 4.5rem; line-height: .8; color: var(--accento); }
+  & .passaggi h3 { font-size: 1.187rem; }
+  & .passaggi p { font-size: 1.187rem; line-height: 1.55; }
+  & .passaggi em { color: var(--tenue); }
+  @media (min-width: 560px) { & .passaggi ol > li { grid-template-columns: 84px 1fr; column-gap: 20px; } & .passaggi .cifra { grid-row: 1 / 4; } & .passaggi ol > li > :not(.cifra) { grid-column: 2; } }
+  & .dettagli-passaggio { color: var(--tenue); }
+  & .q { font-weight: 700; white-space: nowrap; }
+  & .valori { margin-top: 60px; padding-top: 24px; border-top: 1px solid var(--testo); }
+  & .appendice { display: grid; gap: 38px; margin-top: 44px; padding-bottom: 64px; }
+  & .appendice h2 { font-size: 1.625rem; margin-bottom: 10px; }
+  & .appendice p + :is(p, ul) { margin-top: 8px; }
+  @media (min-width: 760px) { & .appendice { grid-template-columns: 1fr 1fr; gap: 44px 56px; } }
+
+  & .filo { height: 6px; background: var(--linea); }
+  & .filo i { display: block; height: 100%; background: var(--accento); transition: width .3s; }
+  & .cottura header { display: flex; justify-content: space-between; align-items: center; gap: 16px; font-family: var(--servizio); }
+  & .esci { display: inline-flex; align-items: center; gap: 10px; min-height: 52px; text-decoration: none; font-weight: 600; }
+  & .corpo { flex: 1; display: grid; gap: 14px; padding-block: 18px 36px; align-content: center; }
+  & .corpo .cifra { font-size: clamp(8rem, 34vw, 26rem); line-height: .74; color: var(--accento); padding: .06em 0; }
+  & .colonna-testo { display: grid; gap: 18px; justify-items: start; }
+  & .colonna-testo h1 { font-size: clamp(2.5rem, 1.9rem + 3vw, 4.25rem); }
+  & .corpo .risultato { font-style: italic; font-size: 1.187rem; color: var(--tenue); }
+  & .corpo .dettagli-passaggio { font-size: 1.0625rem; }
+  @media (min-width: 900px) { & .corpo { grid-template-columns: 1fr 2fr; gap: 48px; align-items: center; } }
+  & .ingredienti-passaggio { font-family: var(--servizio); }
+  & .ingredienti-passaggio li { border-bottom: 1px solid var(--linea); }
+  & .avvia-timer { border: 1.5px solid var(--accento); color: var(--accento); }
+  & .barra-timer { width: 100%; max-width: 480px; border-block: 1px solid var(--testo); padding-block: 8px 12px; }
+  & .comandi { background: var(--fondo); border-top: 1px solid var(--testo); }
+  & .comandi > :last-child { background: var(--blu); color: #fff; --fuoco: #fff; }
+  & .comandi :focus-visible { outline-offset: -6px; }
+  & .pagina-altro h1 { font-size: 3.25rem; }
+}

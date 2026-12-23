@@ -1,0 +1,7 @@
+node_modules/
+dist/
+public/dati/
+test-results/
+playwright-report/
+.scarico/
+*.tsbuildinfo

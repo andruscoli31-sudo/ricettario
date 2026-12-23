@@ -1,0 +1,357 @@
+{
+  "id": "riso-mango-e-cocco",
+  "nome": "Riso glutinoso al mango e cocco",
+  "nomeOriginale": {
+    "testo": "ข้าวเหนียวมะม่วง",
+    "lingua": "th",
+    "traslitterazione": "khao niao mamuang"
+  },
+  "nomiAlternativi": [
+    "Mango sticky rice"
+  ],
+  "descrizione": "Riso cotto a vapore che beve latte di cocco dolce e salato, accanto a mango maturo e freddo.",
+  "portate": [
+    "dolce"
+  ],
+  "sottocategorie": [
+    "Dolci al cucchiaio"
+  ],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 15,
+    "cottura": 35,
+    "attesa": 260,
+    "totale": 310
+  },
+  "difficolta": "facile",
+  "tecniche": [
+    "vapore"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Thailandia"
+    }
+  ],
+  "cucine": [
+    "thailandia"
+  ],
+  "gruppi": [
+    {
+      "nome": "Per il riso",
+      "righe": [
+        {
+          "id": "riso",
+          "forma": "riso-glutinoso-crudo",
+          "testoOriginale": "250 g di riso glutinoso",
+          "quantita": 250,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "1 l di acqua per l’ammollo",
+          "quantita": 1,
+          "unita": "l",
+          "preparazione": "per l’ammollo",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "quotaConsumata": {
+            "valore": 0,
+            "nota": "Si scarta dopo l’ammollo"
+          },
+          "normalizzata": {
+            "valore": 1000,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cocco-riso",
+          "forma": "latte-di-cocco",
+          "testoOriginale": "200 ml di latte di cocco",
+          "quantita": 200,
+          "unita": "ml",
+          "preparazione": "per il riso",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 200,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "zucchero-riso",
+          "forma": "zucchero-semolato",
+          "testoOriginale": "50 g di zucchero",
+          "quantita": 50,
+          "unita": "g",
+          "preparazione": "per il riso",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 50,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale-riso",
+          "forma": "sale-fino",
+          "testoOriginale": "2 g di sale fino",
+          "quantita": 2,
+          "unita": "g",
+          "preparazione": "per il riso",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 2,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        }
+      ]
+    },
+    {
+      "nome": "Per la salsa e il piatto",
+      "righe": [
+        {
+          "id": "cocco-salsa",
+          "forma": "latte-di-cocco",
+          "testoOriginale": "100 ml di latte di cocco",
+          "quantita": 100,
+          "unita": "ml",
+          "preparazione": "per la salsa",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 100,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "zucchero-salsa",
+          "forma": "zucchero-semolato",
+          "testoOriginale": "10 g di zucchero",
+          "quantita": 10,
+          "unita": "g",
+          "preparazione": "per la salsa",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "sale-salsa",
+          "forma": "sale-fino",
+          "testoOriginale": "1 g di sale fino",
+          "quantita": 1,
+          "unita": "g",
+          "preparazione": "per la salsa",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 1,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        },
+        {
+          "id": "amido",
+          "forma": "amido-di-mais",
+          "testoOriginale": "3 g di amido di mais",
+          "quantita": 3,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 3,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "mango",
+          "forma": "mango-fresco",
+          "testoOriginale": "2 manghi maturi",
+          "quantita": 2,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "sesamo",
+          "forma": "sesamo-semi",
+          "testoOriginale": "8 g di semi di sesamo",
+          "quantita": 8,
+          "unita": "g",
+          "preparazione": "tostati",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 8,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "ammollo",
+      "titolo": "Ammolla il riso",
+      "fase": "preparazione",
+      "testo": "Sciacqua {{riso}} di riso finché l’acqua è quasi limpida, poi coprilo con {{acqua}} di acqua fredda. Se in casa fa caldo, tienilo in frigorifero.",
+      "ingredienti": [
+        "riso",
+        "acqua"
+      ],
+      "durata": {
+        "minuti": 240,
+        "attesa": true
+      },
+      "attrezzatura": [
+        "Ciotola"
+      ],
+      "risultato": "Un chicco si spezza facilmente tra le dita."
+    },
+    {
+      "id": "vapore",
+      "titolo": "Cuoci a vapore",
+      "fase": "cottura",
+      "testo": "Scola il riso e distribuiscilo su un telo umido nel cestello. Copri e cuoci sopra acqua in pieno bollore. A metà cottura giralo con una spatola.",
+      "ingredienti": [
+        "riso"
+      ],
+      "durata": {
+        "minuti": 25,
+        "attesa": false
+      },
+      "tecnica": "vapore",
+      "attrezzatura": [
+        "Cestello per il vapore",
+        "Telo di cotone"
+      ],
+      "risultato": "Chicchi lucidi, teneri e appiccicosi, senza cuore duro."
+    },
+    {
+      "id": "cocco",
+      "titolo": "Scalda il cocco per il riso",
+      "fase": "cottura",
+      "testo": "Scalda {{cocco-riso}} di latte di cocco con {{zucchero-riso}} di zucchero e {{sale-riso}} di sale. Mescola senza far bollire.",
+      "ingredienti": [
+        "cocco-riso",
+        "zucchero-riso",
+        "sale-riso"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Pentolino"
+      ],
+      "risultato": "Lo zucchero è sciolto e il latte è liscio."
+    },
+    {
+      "id": "assorbi",
+      "titolo": "Fai assorbire",
+      "fase": "assemblaggio",
+      "testo": "Versa il latte di cocco caldo sul riso appena cotto, mescola con delicatezza e copri.",
+      "ingredienti": [
+        "riso",
+        "cocco-riso"
+      ],
+      "durata": {
+        "minuti": 20,
+        "attesa": true
+      },
+      "attrezzatura": [
+        "Ciotola con coperchio"
+      ],
+      "risultato": "Il riso ha assorbito quasi tutto ed è cremoso."
+    },
+    {
+      "id": "salsa",
+      "titolo": "Prepara la salsa",
+      "fase": "cottura",
+      "testo": "Sciogli a freddo {{amido}} di amido in {{cocco-salsa}} di latte di cocco. Unisci {{zucchero-salsa}} di zucchero e {{sale-salsa}} di sale e porta a leggero bollore, mescolando.",
+      "ingredienti": [
+        "amido",
+        "cocco-salsa",
+        "zucchero-salsa",
+        "sale-salsa"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Pentolino"
+      ],
+      "risultato": "La salsa vela il cucchiaio."
+    },
+    {
+      "id": "impiatta",
+      "titolo": "Taglia il mango e servi",
+      "fase": "assemblaggio",
+      "testo": "Sbuccia e affetta {{mango}}. Metti il riso nei piatti, accanto al mango, versa la salsa e finisci con {{sesamo}} di sesamo.",
+      "ingredienti": [
+        "mango",
+        "sesamo"
+      ],
+      "durata": {
+        "minuti": 12,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Riso tiepido e mango fresco nello stesso boccone."
+    }
+  ],
+  "notaPorzioni": "Nel cestello il riso deve formare uno strato basso: per dosi grandi cuocilo in più volte.",
+  "note": [
+    "«Glutinoso» vuol dire appiccicoso: descrive l’amido del riso, non la presenza di glutine.",
+    "Serve il riso glutinoso vero: gli altri tipi non assorbono il cocco allo stesso modo."
+  ],
+  "sicurezza": [
+    "Servilo entro 2 ore dalla cottura. Se avanza, raffreddalo subito in frigorifero e consumalo entro il giorno dopo."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "resa": null
+}

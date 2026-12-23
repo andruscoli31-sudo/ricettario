@@ -1,0 +1,2887 @@
+[
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "167747",
+  "nomeFonte": "Lemon juice, raw",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 0.35
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 0.24
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 22
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 91
+   },
+   "fibre": {
+    "stato": "valore",
+    "valore": 0.3
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 6
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 0.08
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 6
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 8
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 103
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 1
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 0.05
+   },
+   "vitamina_a": {
+    "stato": "zero"
+   },
+   "vitamina_e": {
+    "stato": "valore",
+    "valore": 0.15
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "valore",
+    "valore": 38.7
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 20
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 0.04
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 0.006
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 0.021
+   },
+   "zuccheri": {
+    "stato": "valore",
+    "valore": 2.52
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 6.6
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "168883",
+  "nomeFonte": "Rice, white, glutinous, unenriched, uncooked",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 6.81
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 0.55
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 370
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 1548
+   },
+   "fibre": {
+    "stato": "valore",
+    "valore": 2.8
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 11
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 1.6
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 23
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 71
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 77
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 7
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 1.2
+   },
+   "vitamina_a": {
+    "stato": "zero"
+   },
+   "vitamina_e": {
+    "stato": "assente"
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "zero"
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 7
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 0.111
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 0.2
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 0.198
+   },
+   "zuccheri": {
+    "stato": "assente"
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 78.88
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "169230",
+  "nomeFonte": "Garlic, raw",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 6.36
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 0.5
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 149
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 623
+   },
+   "fibre": {
+    "stato": "valore",
+    "valore": 2.1
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 181
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 1.7
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 25
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 153
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 401
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 17
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 1.16
+   },
+   "vitamina_a": {
+    "stato": "zero"
+   },
+   "vitamina_e": {
+    "stato": "valore",
+    "valore": 0.08
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "valore",
+    "valore": 31.2
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 3
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 0.089
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 0.011
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 0.249
+   },
+   "zuccheri": {
+    "stato": "valore",
+    "valore": 1
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 30.96
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "169231",
+  "nomeFonte": "Ginger root, raw",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 1.82
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 0.75
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 80
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 333
+   },
+   "fibre": {
+    "stato": "valore",
+    "valore": 2
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 16
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 0.6
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 43
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 34
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 415
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 13
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 0.34
+   },
+   "vitamina_a": {
+    "stato": "zero"
+   },
+   "vitamina_e": {
+    "stato": "valore",
+    "valore": 0.26
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "valore",
+    "valore": 5
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 11
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 0.203
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 0.154
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 0.154
+   },
+   "zuccheri": {
+    "stato": "valore",
+    "valore": 1.7
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 15.77
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "169655",
+  "nomeFonte": "Sugars, granulated",
+  "valori": {
+   "proteine": {
+    "stato": "zero"
+   },
+   "grassi": {
+    "stato": "zero"
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 387
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 1618
+   },
+   "fibre": {
+    "stato": "zero"
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 1
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 0.05
+   },
+   "magnesio": {
+    "stato": "zero"
+   },
+   "fosforo": {
+    "stato": "zero"
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 2
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 1
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 0.01
+   },
+   "vitamina_a": {
+    "stato": "zero"
+   },
+   "vitamina_e": {
+    "stato": "zero"
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "zero"
+   },
+   "folati": {
+    "stato": "zero"
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "zero"
+   },
+   "monoinsaturi": {
+    "stato": "zero"
+   },
+   "polinsaturi": {
+    "stato": "zero"
+   },
+   "zuccheri": {
+    "stato": "valore",
+    "valore": 99.8
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 99.98
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "169698",
+  "nomeFonte": "Cornstarch",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 0.26
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 0.05
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 381
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 1594
+   },
+   "fibre": {
+    "stato": "valore",
+    "valore": 0.9
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 2
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 0.47
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 3
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 13
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 3
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 9
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 0.06
+   },
+   "vitamina_a": {
+    "stato": "zero"
+   },
+   "vitamina_e": {
+    "stato": "zero"
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "zero"
+   },
+   "folati": {
+    "stato": "zero"
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 0.009
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 0.016
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 0.025
+   },
+   "zuccheri": {
+    "stato": "zero"
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 90.37
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "169761",
+  "nomeFonte": "Wheat flour, white, all-purpose, unenriched",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 10.33
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 0.98
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 364
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 1523
+   },
+   "fibre": {
+    "stato": "valore",
+    "valore": 2.7
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 15
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 1.17
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 22
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 108
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 107
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 2
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 0.7
+   },
+   "vitamina_a": {
+    "stato": "zero"
+   },
+   "vitamina_e": {
+    "stato": "valore",
+    "valore": 0.06
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "zero"
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 26
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 0.155
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 0.087
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 0.413
+   },
+   "zuccheri": {
+    "stato": "valore",
+    "valore": 0.27
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 73.61
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "169910",
+  "nomeFonte": "Mangos, raw",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 0.82
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 0.38
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 60
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 250
+   },
+   "fibre": {
+    "stato": "valore",
+    "valore": 1.6
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 11
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 0.16
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 10
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 14
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 168
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 1
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 0.09
+   },
+   "vitamina_a": {
+    "stato": "valore",
+    "valore": 54
+   },
+   "vitamina_e": {
+    "stato": "valore",
+    "valore": 0.9
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "valore",
+    "valore": 36.4
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 43
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 0.092
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 0.14
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 0.071
+   },
+   "zuccheri": {
+    "stato": "valore",
+    "valore": 13.66
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 13.38
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "170000",
+  "nomeFonte": "Onions, raw",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 1.1
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 0.1
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 40
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 166
+   },
+   "fibre": {
+    "stato": "valore",
+    "valore": 1.7
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 23
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 0.21
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 10
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 29
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 146
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 4
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 0.17
+   },
+   "vitamina_a": {
+    "stato": "zero"
+   },
+   "vitamina_e": {
+    "stato": "valore",
+    "valore": 0.02
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "valore",
+    "valore": 7.4
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 19
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 0.042
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 0.013
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 0.017
+   },
+   "zuccheri": {
+    "stato": "valore",
+    "valore": 4.24
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 7.64
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "170005",
+  "nomeFonte": "Onions, spring or scallions (includes tops and bulb), raw",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 1.83
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 0.19
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 32
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 135
+   },
+   "fibre": {
+    "stato": "valore",
+    "valore": 2.6
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 72
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 1.48
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 20
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 37
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 276
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 16
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 0.39
+   },
+   "vitamina_a": {
+    "stato": "valore",
+    "valore": 50
+   },
+   "vitamina_e": {
+    "stato": "valore",
+    "valore": 0.55
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "valore",
+    "valore": 18.8
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 64
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 0.032
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 0.027
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 0.074
+   },
+   "zuccheri": {
+    "stato": "valore",
+    "valore": 2.33
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 4.74
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "170026",
+  "nomeFonte": "Potatoes, flesh and skin, raw",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 2.05
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 0.09
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 77
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 322
+   },
+   "fibre": {
+    "stato": "valore",
+    "valore": 2.1
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 12
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 0.81
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 23
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 57
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 425
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 6
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 0.3
+   },
+   "vitamina_a": {
+    "stato": "zero"
+   },
+   "vitamina_e": {
+    "stato": "valore",
+    "valore": 0.01
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "valore",
+    "valore": 19.7
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 15
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 0.025
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 0.002
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 0.042
+   },
+   "zuccheri": {
+    "stato": "valore",
+    "valore": 0.82
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 15.39
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "170150",
+  "nomeFonte": "Seeds, sesame seeds, whole, dried",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 17.73
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 49.67
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 573
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 2397
+   },
+   "fibre": {
+    "stato": "valore",
+    "valore": 11.8
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 975
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 14.55
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 351
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 629
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 468
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 11
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 7.75
+   },
+   "vitamina_a": {
+    "stato": "zero"
+   },
+   "vitamina_e": {
+    "stato": "valore",
+    "valore": 0.25
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "zero"
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 97
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 6.957
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 18.759
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 21.773
+   },
+   "zuccheri": {
+    "stato": "valore",
+    "valore": 0.3
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 11.65
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "170173",
+  "nomeFonte": "Nuts, coconut milk, canned (liquid expressed from grated meat and water)",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 2.02
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 21.33
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 197
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 824
+   },
+   "fibre": {
+    "stato": "assente"
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 18
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 3.3
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 46
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 96
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 220
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 13
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 0.56
+   },
+   "vitamina_a": {
+    "stato": "zero"
+   },
+   "vitamina_e": {
+    "stato": "assente"
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "valore",
+    "valore": 1
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 14
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 18.915
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 0.907
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 0.233
+   },
+   "zuccheri": {
+    "stato": "assente"
+   },
+   "carboidrati": {
+    "stato": "assente"
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "170189",
+  "nomeFonte": "Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 17
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 53.76
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 595
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 2489
+   },
+   "fibre": {
+    "stato": "valore",
+    "valore": 9.3
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 426
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 8.95
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 95
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 732
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 414
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 115
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 4.62
+   },
+   "vitamina_a": {
+    "stato": "valore",
+    "valore": 3
+   },
+   "vitamina_e": {
+    "stato": "valore",
+    "valore": 0.25
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "zero"
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 98
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 7.529
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 20.302
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 23.564
+   },
+   "zuccheri": {
+    "stato": "valore",
+    "valore": 0.49
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 11.89
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "170416",
+  "nomeFonte": "Parsley, fresh",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 2.97
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 0.79
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 36
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 151
+   },
+   "fibre": {
+    "stato": "valore",
+    "valore": 3.3
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 138
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 6.2
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 50
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 58
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 554
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 56
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 1.07
+   },
+   "vitamina_a": {
+    "stato": "valore",
+    "valore": 421
+   },
+   "vitamina_e": {
+    "stato": "valore",
+    "valore": 0.75
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "valore",
+    "valore": 133
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 152
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 0.132
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 0.295
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 0.124
+   },
+   "zuccheri": {
+    "stato": "valore",
+    "valore": 0.85
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 3.03
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "170923",
+  "nomeFonte": "Spices, cumin seed",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 17.81
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 22.27
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 375
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 1567
+   },
+   "fibre": {
+    "stato": "valore",
+    "valore": 10.5
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 931
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 66.36
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 366
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 499
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 1788
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 168
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 4.8
+   },
+   "vitamina_a": {
+    "stato": "valore",
+    "valore": 64
+   },
+   "vitamina_e": {
+    "stato": "valore",
+    "valore": 3.33
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "valore",
+    "valore": 7.7
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 10
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 1.535
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 14.04
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 3.279
+   },
+   "zuccheri": {
+    "stato": "valore",
+    "valore": 2.25
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 33.74
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "170932",
+  "nomeFonte": "Spices, pepper, red or cayenne",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 12.01
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 17.27
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 318
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 1331
+   },
+   "fibre": {
+    "stato": "valore",
+    "valore": 27.2
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 148
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 7.8
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 152
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 293
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 2014
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 30
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 2.48
+   },
+   "vitamina_a": {
+    "stato": "valore",
+    "valore": 2081
+   },
+   "vitamina_e": {
+    "stato": "valore",
+    "valore": 29.83
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "valore",
+    "valore": 76.4
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 106
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 3.26
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 2.75
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 8.37
+   },
+   "zuccheri": {
+    "stato": "valore",
+    "valore": 10.34
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 29.43
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "171025",
+  "nomeFonte": "Oil, sunflower, linoleic, (approx. 65%)",
+  "valori": {
+   "proteine": {
+    "stato": "zero"
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 100
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 884
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 3699
+   },
+   "fibre": {
+    "stato": "zero"
+   },
+   "calcio": {
+    "stato": "zero"
+   },
+   "ferro": {
+    "stato": "zero"
+   },
+   "magnesio": {
+    "stato": "zero"
+   },
+   "fosforo": {
+    "stato": "zero"
+   },
+   "potassio": {
+    "stato": "zero"
+   },
+   "sodio": {
+    "stato": "zero"
+   },
+   "zinco": {
+    "stato": "zero"
+   },
+   "vitamina_a": {
+    "stato": "zero"
+   },
+   "vitamina_e": {
+    "stato": "valore",
+    "valore": 41.08
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "zero"
+   },
+   "folati": {
+    "stato": "zero"
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 10.3
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 19.5
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 65.7
+   },
+   "zuccheri": {
+    "stato": "zero"
+   },
+   "carboidrati": {
+    "stato": "zero"
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "171287",
+  "nomeFonte": "Egg, whole, raw, fresh",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 12.56
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 9.51
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 143
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 599
+   },
+   "fibre": {
+    "stato": "zero"
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 56
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 1.75
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 12
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 198
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 138
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 142
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 1.29
+   },
+   "vitamina_a": {
+    "stato": "valore",
+    "valore": 160
+   },
+   "vitamina_e": {
+    "stato": "valore",
+    "valore": 1.05
+   },
+   "vitamina_d": {
+    "stato": "valore",
+    "valore": 2
+   },
+   "vitamina_c": {
+    "stato": "zero"
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 47
+   },
+   "vitamina_b12": {
+    "stato": "valore",
+    "valore": 0.89
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 3.126
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 3.658
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 1.911
+   },
+   "zuccheri": {
+    "stato": "valore",
+    "valore": 0.37
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 0.72
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "171413",
+  "nomeFonte": "Oil, olive, salad or cooking",
+  "valori": {
+   "proteine": {
+    "stato": "zero"
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 100
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 884
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 3699
+   },
+   "fibre": {
+    "stato": "zero"
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 1
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 0.56
+   },
+   "magnesio": {
+    "stato": "zero"
+   },
+   "fosforo": {
+    "stato": "zero"
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 1
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 2
+   },
+   "zinco": {
+    "stato": "zero"
+   },
+   "vitamina_a": {
+    "stato": "zero"
+   },
+   "vitamina_e": {
+    "stato": "valore",
+    "valore": 14.35
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "zero"
+   },
+   "folati": {
+    "stato": "zero"
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 13.808
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 72.961
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 10.523
+   },
+   "zuccheri": {
+    "stato": "zero"
+   },
+   "carboidrati": {
+    "stato": "zero"
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "171796",
+  "nomeFonte": "Beef, ground, 85% lean meat / 15% fat, raw (Includes foods for USDA's Food Distribution Program)",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 18.59
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 15
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 215
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 898
+   },
+   "fibre": {
+    "stato": "zero"
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 15
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 2.09
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 18
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 171
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 295
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 66
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 4.48
+   },
+   "vitamina_a": {
+    "stato": "valore",
+    "valore": 4
+   },
+   "vitamina_e": {
+    "stato": "valore",
+    "valore": 0.17
+   },
+   "vitamina_d": {
+    "stato": "valore",
+    "valore": 0.1
+   },
+   "vitamina_c": {
+    "stato": "zero"
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 6
+   },
+   "vitamina_b12": {
+    "stato": "valore",
+    "valore": 2.17
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 5.715
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 6.469
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 0.433
+   },
+   "zuccheri": {
+    "stato": "zero"
+   },
+   "carboidrati": {
+    "stato": "zero"
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "172449",
+  "nomeFonte": "Tofu, soft, prepared with calcium sulfate and magnesium chloride (nigari)",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 7.17
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 3.69
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 61
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 253
+   },
+   "fibre": {
+    "stato": "valore",
+    "valore": 0.2
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 111
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 1.11
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 27
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 92
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 120
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 8
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 0.64
+   },
+   "vitamina_a": {
+    "stato": "zero"
+   },
+   "vitamina_e": {
+    "stato": "valore",
+    "valore": 0.01
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "valore",
+    "valore": 0.2
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 44
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 0.533
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 0.814
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 2.081
+   },
+   "zuccheri": {
+    "stato": "valore",
+    "valore": 0.7
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 0.98
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "173468",
+  "nomeFonte": "Salt, table",
+  "valori": {
+   "proteine": {
+    "stato": "zero"
+   },
+   "grassi": {
+    "stato": "zero"
+   },
+   "energia_kcal": {
+    "stato": "zero"
+   },
+   "energia_kj": {
+    "stato": "zero"
+   },
+   "fibre": {
+    "stato": "zero"
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 24
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 0.33
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 1
+   },
+   "fosforo": {
+    "stato": "zero"
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 8
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 38758
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 0.1
+   },
+   "vitamina_a": {
+    "stato": "zero"
+   },
+   "vitamina_e": {
+    "stato": "zero"
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "zero"
+   },
+   "folati": {
+    "stato": "zero"
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "zero"
+   },
+   "monoinsaturi": {
+    "stato": "zero"
+   },
+   "polinsaturi": {
+    "stato": "zero"
+   },
+   "zuccheri": {
+    "stato": "zero"
+   },
+   "carboidrati": {
+    "stato": "zero"
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "173473",
+  "nomeFonte": "Rosemary, fresh",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 3.31
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 5.86
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 131
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 548
+   },
+   "fibre": {
+    "stato": "valore",
+    "valore": 14.1
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 317
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 6.65
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 91
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 66
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 668
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 26
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 0.93
+   },
+   "vitamina_a": {
+    "stato": "valore",
+    "valore": 146
+   },
+   "vitamina_e": {
+    "stato": "assente"
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "valore",
+    "valore": 21.8
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 109
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 2.838
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 1.16
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 0.901
+   },
+   "zuccheri": {
+    "stato": "assente"
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 6.6
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "173647",
+  "nomeFonte": "Beverages, water, tap, drinking",
+  "valori": {
+   "proteine": {
+    "stato": "zero"
+   },
+   "grassi": {
+    "stato": "zero"
+   },
+   "energia_kcal": {
+    "stato": "zero"
+   },
+   "energia_kj": {
+    "stato": "zero"
+   },
+   "fibre": {
+    "stato": "zero"
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 3
+   },
+   "ferro": {
+    "stato": "zero"
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 1
+   },
+   "fosforo": {
+    "stato": "zero"
+   },
+   "potassio": {
+    "stato": "zero"
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 4
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 0.01
+   },
+   "vitamina_a": {
+    "stato": "zero"
+   },
+   "vitamina_e": {
+    "stato": "zero"
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "zero"
+   },
+   "folati": {
+    "stato": "zero"
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "zero"
+   },
+   "monoinsaturi": {
+    "stato": "zero"
+   },
+   "polinsaturi": {
+    "stato": "zero"
+   },
+   "zuccheri": {
+    "stato": "zero"
+   },
+   "carboidrati": {
+    "stato": "zero"
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "173756",
+  "nomeFonte": "Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 20.47
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 6.04
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 378
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 1581
+   },
+   "fibre": {
+    "stato": "valore",
+    "valore": 12.2
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 57
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 4.31
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 79
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 252
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 718
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 24
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 2.76
+   },
+   "vitamina_a": {
+    "stato": "valore",
+    "valore": 3
+   },
+   "vitamina_e": {
+    "stato": "valore",
+    "valore": 0.82
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "valore",
+    "valore": 4
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 557
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 0.603
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 1.377
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 2.731
+   },
+   "zuccheri": {
+    "stato": "valore",
+    "valore": 10.7
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 50.75
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "173757",
+  "nomeFonte": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 8.86
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 2.59
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 164
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 686
+   },
+   "fibre": {
+    "stato": "valore",
+    "valore": 7.6
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 49
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 2.89
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 48
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 168
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 291
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 7
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 1.53
+   },
+   "vitamina_a": {
+    "stato": "valore",
+    "valore": 1
+   },
+   "vitamina_e": {
+    "stato": "valore",
+    "valore": 0.35
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "valore",
+    "valore": 1.3
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 172
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 0.269
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 0.583
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 1.156
+   },
+   "zuccheri": {
+    "stato": "valore",
+    "valore": 4.8
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 19.82
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "173800",
+  "nomeFonte": "Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained solids",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 7.05
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 2.77
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 139
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 583
+   },
+   "fibre": {
+    "stato": "valore",
+    "valore": 6.4
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 45
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 1.07
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 26
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 85
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 126
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 246
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 0.63
+   },
+   "vitamina_a": {
+    "stato": "valore",
+    "valore": 1
+   },
+   "vitamina_e": {
+    "stato": "valore",
+    "valore": 0.29
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "valore",
+    "valore": 0.1
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 48
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 0.214
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 0.488
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 0.967
+   },
+   "zuccheri": {
+    "stato": "valore",
+    "valore": 4.01
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 16.13
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "174277",
+  "nomeFonte": "Soy sauce made from soy and wheat (shoyu)",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 8.14
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 0.57
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 53
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 222
+   },
+   "fibre": {
+    "stato": "valore",
+    "valore": 0.8
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 33
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 1.45
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 74
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 166
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 435
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 5493
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 0.87
+   },
+   "vitamina_a": {
+    "stato": "zero"
+   },
+   "vitamina_e": {
+    "stato": "zero"
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "zero"
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 14
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 0.073
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 0.088
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 0.263
+   },
+   "zuccheri": {
+    "stato": "valore",
+    "valore": 0.4
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 4.13
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "175040",
+  "nomeFonte": "Leavening agents, baking soda",
+  "valori": {
+   "proteine": {
+    "stato": "zero"
+   },
+   "grassi": {
+    "stato": "zero"
+   },
+   "energia_kcal": {
+    "stato": "zero"
+   },
+   "energia_kj": {
+    "stato": "zero"
+   },
+   "fibre": {
+    "stato": "zero"
+   },
+   "calcio": {
+    "stato": "zero"
+   },
+   "ferro": {
+    "stato": "zero"
+   },
+   "magnesio": {
+    "stato": "zero"
+   },
+   "fosforo": {
+    "stato": "zero"
+   },
+   "potassio": {
+    "stato": "zero"
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 27360
+   },
+   "zinco": {
+    "stato": "zero"
+   },
+   "vitamina_a": {
+    "stato": "zero"
+   },
+   "vitamina_e": {
+    "stato": "zero"
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "zero"
+   },
+   "folati": {
+    "stato": "zero"
+   },
+   "vitamina_b12": {
+    "stato": "zero"
+   },
+   "saturi": {
+    "stato": "zero"
+   },
+   "monoinsaturi": {
+    "stato": "zero"
+   },
+   "polinsaturi": {
+    "stato": "zero"
+   },
+   "zuccheri": {
+    "stato": "zero"
+   },
+   "carboidrati": {
+    "stato": "zero"
+   }
+  }
+ },
+ {
+  "fonte": "usda-sr-legacy",
+  "idFonte": "175043",
+  "nomeFonte": "Leavening agents, yeast, baker's, active dry",
+  "valori": {
+   "proteine": {
+    "stato": "valore",
+    "valore": 40.44
+   },
+   "grassi": {
+    "stato": "valore",
+    "valore": 7.61
+   },
+   "energia_kcal": {
+    "stato": "valore",
+    "valore": 325
+   },
+   "energia_kj": {
+    "stato": "valore",
+    "valore": 1361
+   },
+   "fibre": {
+    "stato": "valore",
+    "valore": 26.9
+   },
+   "calcio": {
+    "stato": "valore",
+    "valore": 30
+   },
+   "ferro": {
+    "stato": "valore",
+    "valore": 2.17
+   },
+   "magnesio": {
+    "stato": "valore",
+    "valore": 54
+   },
+   "fosforo": {
+    "stato": "valore",
+    "valore": 637
+   },
+   "potassio": {
+    "stato": "valore",
+    "valore": 955
+   },
+   "sodio": {
+    "stato": "valore",
+    "valore": 51
+   },
+   "zinco": {
+    "stato": "valore",
+    "valore": 7.94
+   },
+   "vitamina_a": {
+    "stato": "zero"
+   },
+   "vitamina_e": {
+    "stato": "zero"
+   },
+   "vitamina_d": {
+    "stato": "zero"
+   },
+   "vitamina_c": {
+    "stato": "valore",
+    "valore": 0.3
+   },
+   "folati": {
+    "stato": "valore",
+    "valore": 2340
+   },
+   "vitamina_b12": {
+    "stato": "valore",
+    "valore": 0.07
+   },
+   "saturi": {
+    "stato": "valore",
+    "valore": 1.001
+   },
+   "monoinsaturi": {
+    "stato": "valore",
+    "valore": 4.309
+   },
+   "polinsaturi": {
+    "stato": "valore",
+    "valore": 0.017
+   },
+   "zuccheri": {
+    "stato": "zero"
+   },
+   "carboidrati": {
+    "stato": "valore",
+    "valore": 14.32
+   }
+  }
+ }
+]

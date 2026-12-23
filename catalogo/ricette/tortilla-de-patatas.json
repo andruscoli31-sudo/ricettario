@@ -1,0 +1,287 @@
+{
+  "id": "tortilla-de-patatas",
+  "nome": "Tortilla di patate",
+  "nomeOriginale": {
+    "testo": "Tortilla de patatas",
+    "lingua": "es"
+  },
+  "nomiAlternativi": [
+    "Tortilla española",
+    "Frittata spagnola di patate"
+  ],
+  "descrizione": "Patate cotte dolcemente nell’olio e legate dalle uova: alta, morbida e buona anche il giorno dopo.",
+  "portate": [
+    "secondo",
+    "antipasto"
+  ],
+  "sottocategorie": [
+    "Tapas"
+  ],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 20,
+    "cottura": 30,
+    "attesa": 15,
+    "totale": 65
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "frittura",
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Europa",
+      "paese": "Spagna"
+    }
+  ],
+  "notaOrigine": "Non è certo in quale zona della Spagna sia nata.",
+  "cucine": [
+    "spagna"
+  ],
+  "gruppi": [
+    {
+      "nome": null,
+      "righe": [
+        {
+          "id": "patate",
+          "forma": "patate-crude",
+          "testoOriginale": "600 g di patate, peso già sbucciate",
+          "quantita": 600,
+          "unita": "g",
+          "preparazione": "a fettine sottili",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 600,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "cipolla",
+          "forma": "cipolla-cruda",
+          "testoOriginale": "150 g di cipolla, peso già sbucciata",
+          "quantita": 150,
+          "unita": "g",
+          "preparazione": "affettata",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 150,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "uova",
+          "forma": "uova-intere",
+          "testoOriginale": "6 uova grandi",
+          "quantita": 6,
+          "unita": "pezzo",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "olio",
+          "forma": "olio-evo",
+          "testoOriginale": "300 ml di olio extravergine di oliva, per friggere",
+          "quantita": 300,
+          "unita": "ml",
+          "preparazione": "per friggere",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "quotaConsumata": {
+            "valore": 0.15,
+            "nota": "Stima: circa il 15% dell’olio resta nel piatto, il resto si scola"
+          },
+          "normalizzata": {
+            "valore": 300,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Conta la padella, non le porzioni: l’olio deve quasi coprire le patate."
+        },
+        {
+          "id": "sale",
+          "forma": "sale-fino",
+          "testoOriginale": "6 g di sale fino",
+          "quantita": 6,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 6,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungine circa tre quarti, assaggia e poi completa."
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "affetta",
+      "titolo": "Affetta patate e cipolla",
+      "fase": "preparazione",
+      "testo": "Taglia {{patate}} di patate a fettine di 3 millimetri e asciugale con un telo. Affetta {{cipolla}} di cipolla. Condisci tutto con metà del sale, cioè {{sale|0.5}}.",
+      "ingredienti": [
+        "patate",
+        "cipolla",
+        "sale"
+      ],
+      "durata": {
+        "minuti": 15,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Tagliere o mandolina",
+        "Telo pulito"
+      ],
+      "risultato": "Fettine sottili e regolari, ben asciutte."
+    },
+    {
+      "id": "friggi",
+      "titolo": "Cuoci dolcemente nell’olio",
+      "fase": "cottura",
+      "testo": "Scalda {{olio}} di olio in una padella antiaderente di 24 cm. Unisci patate e cipolla e cuoci a fuoco medio-basso, muovendole ogni tanto. Devono sobbollire, non dorare.",
+      "ingredienti": [
+        "olio",
+        "patate",
+        "cipolla"
+      ],
+      "durata": {
+        "minuti": 20,
+        "finoA": 22,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 130,
+        "dove": "olio"
+      },
+      "tecnica": "frittura",
+      "attrezzatura": [
+        "Padella antiaderente 24 cm"
+      ],
+      "risultato": "Le patate si spezzano con la forchetta e sono ancora chiare."
+    },
+    {
+      "id": "scola",
+      "titolo": "Scola e unisci alle uova",
+      "fase": "assemblaggio",
+      "testo": "Scola bene le patate in un colino. Sbatti {{uova}} con il sale rimasto, {{sale|0.5}}, poi unisci le patate intiepidite.",
+      "ingredienti": [
+        "uova",
+        "sale",
+        "patate"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Colino",
+        "Ciotola"
+      ],
+      "risultato": "Le patate sono tutte coperte dall’uovo."
+    },
+    {
+      "id": "riposa",
+      "titolo": "Lascia riposare",
+      "fase": "assemblaggio",
+      "testo": "Aspetta che le patate assorbano parte dell’uovo.",
+      "ingredienti": [
+        "patate",
+        "uova"
+      ],
+      "durata": {
+        "minuti": 10,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "Il composto è più denso."
+    },
+    {
+      "id": "primo-lato",
+      "titolo": "Cuoci il primo lato",
+      "fase": "cottura",
+      "testo": "Scalda nella stessa padella un velo dell’olio scolato. Versa il composto, compatta i bordi con una spatola e cuoci a fuoco medio-basso.",
+      "ingredienti": [
+        "olio",
+        "uova",
+        "patate"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Padella antiaderente 24 cm",
+        "Spatola"
+      ],
+      "risultato": "I bordi sono sodi e il centro è ancora umido."
+    },
+    {
+      "id": "gira",
+      "titolo": "Gira e completa",
+      "fase": "cottura",
+      "testo": "Copri con un piatto più largo della padella, rovescia con decisione e fai scivolare la tortilla di nuovo in padella. Usa due presine: l’olio scotta.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 71,
+        "dove": "cuore"
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Piatto largo",
+        "Presine"
+      ],
+      "risultato": "Il centro è rappreso, senza uovo liquido."
+    },
+    {
+      "id": "attendi",
+      "titolo": "Aspetta prima di tagliare",
+      "fase": "assemblaggio",
+      "testo": "Lascia riposare la tortilla sul piatto di servizio.",
+      "ingredienti": [],
+      "durata": {
+        "minuti": 5,
+        "attesa": true
+      },
+      "attrezzatura": [],
+      "risultato": "Si taglia a spicchi senza rompersi."
+    }
+  ],
+  "notaPorzioni": "Con 6 uova usa una padella di 24 cm. Per dosi doppie prepara due tortillas: una troppo alta resta cruda al centro.",
+  "note": [
+    "Una volta freddo, filtra l’olio avanzato: puoi riusarlo per un’altra cottura."
+  ],
+  "sicurezza": [
+    "Le uova vanno cotte fino a 71 °C al cuore: in Spagna si serve spesso più morbida, ma per bambini, anziani, donne in gravidanza e persone fragili il centro dev’essere ben rappreso.",
+    "Non lasciarla fuori dal frigorifero per più di 2 ore.",
+    "Non lasciare mai l’olio caldo senza sorveglianza."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "resa": null
+}

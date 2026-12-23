@@ -1,0 +1,678 @@
+[
+  {
+    "id": "ceci-secchi",
+    "base": "ceci",
+    "nome": "ceci secchi",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "173756",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "ceci-lessati",
+    "base": "ceci",
+    "nome": "ceci lessati",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "173757",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "ceci-in-scatola",
+    "base": "ceci",
+    "nome": "ceci in scatola, scolati",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "173800",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "tahina",
+    "base": "sesamo",
+    "nome": "tahina",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": [
+        "sesamo"
+      ]
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "170189",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "sesamo-semi",
+    "base": "sesamo",
+    "nome": "semi di sesamo",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": [
+        "sesamo"
+      ]
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "170150",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "limone-succo",
+    "base": "limone",
+    "nome": "succo di limone",
+    "densita": {
+      "valore": 1.031,
+      "nota": "USDA SR Legacy: 1 cup (236,6 ml) = 244 g"
+    },
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "167747",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "aglio-fresco",
+    "base": "aglio",
+    "nome": "aglio",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [
+      {
+        "unita": "spicchio",
+        "grammi": 3,
+        "origine": "da_tabella",
+        "nota": "USDA SR Legacy: 1 clove = 3 g"
+      }
+    ],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "169230",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "cumino-macinato",
+    "base": "cumino",
+    "nome": "cumino macinato",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [
+      {
+        "unita": "cucchiaino",
+        "grammi": 2.1,
+        "origine": "da_tabella",
+        "nota": "USDA SR Legacy: 1 tsp, whole = 2,1 g"
+      }
+    ],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "170923",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "olio-evo",
+    "base": "oliva-olio",
+    "nome": "olio extravergine di oliva",
+    "densita": {
+      "valore": 0.913,
+      "nota": "USDA SR Legacy: 1 cup (236,6 ml) = 216 g"
+    },
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "171413",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "prezzemolo-fresco",
+    "base": "prezzemolo",
+    "nome": "prezzemolo fresco",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "170416",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "acqua-potabile",
+    "base": "acqua",
+    "nome": "acqua",
+    "densita": {
+      "valore": 1,
+      "nota": "USDA SR Legacy: 1 litro = 1000 g"
+    },
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "173647",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "sale-fino",
+    "base": "sale",
+    "nome": "sale fino",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "173468",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "sale-grosso",
+    "base": "sale",
+    "nome": "sale grosso",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "173468",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "bicarbonato-di-sodio",
+    "base": "bicarbonato",
+    "nome": "bicarbonato di sodio",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [
+      {
+        "unita": "cucchiaino",
+        "grammi": 4.6,
+        "origine": "da_tabella",
+        "nota": "USDA SR Legacy: 1 tsp = 4,6 g"
+      }
+    ],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "175040",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "tofu-morbido",
+    "base": "tofu",
+    "nome": "tofu morbido",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": [
+        "soia"
+      ]
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "172449",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "manzo-macinato",
+    "base": "manzo",
+    "nome": "manzo macinato, crudo",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "171796",
+      "corrispondenza": "simile",
+      "nota": "Macinato USA con 15% di grassi: in Italia la quota cambia secondo il taglio."
+    }
+  },
+  {
+    "id": "pasta-doubanjiang",
+    "base": "doubanjiang",
+    "nome": "pasta doubanjiang",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": false,
+      "contiene": [
+        "soia",
+        "glutine"
+      ],
+      "nota": "La composizione cambia secondo la marca: spesso contiene soia e frumento."
+    },
+    "equivalenze": [],
+    "collegamento": null
+  },
+  {
+    "id": "douchi-secchi",
+    "base": "douchi",
+    "nome": "fagioli neri fermentati",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": false,
+      "contiene": [
+        "soia"
+      ],
+      "nota": "Alcuni prodotti contengono anche frumento."
+    },
+    "equivalenze": [],
+    "collegamento": null
+  },
+  {
+    "id": "pepe-di-sichuan-in-grani",
+    "base": "pepe-di-sichuan",
+    "nome": "pepe di Sichuan",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": null
+  },
+  {
+    "id": "olio-di-girasole",
+    "base": "girasole-olio",
+    "nome": "olio di girasole",
+    "densita": {
+      "valore": 0.921,
+      "nota": "USDA SR Legacy: 1 cup (236,6 ml) = 218 g"
+    },
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "171025",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "zenzero-fresco",
+    "base": "zenzero",
+    "nome": "zenzero fresco",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "169231",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "cipollotto-fresco",
+    "base": "cipollotto",
+    "nome": "cipollotti",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "170005",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "peperoncino-macinato",
+    "base": "peperoncino",
+    "nome": "peperoncino macinato",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [
+      {
+        "unita": "cucchiaino",
+        "grammi": 1.8,
+        "origine": "da_tabella",
+        "nota": "USDA SR Legacy: 1 tsp = 1,8 g"
+      }
+    ],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "170932",
+      "corrispondenza": "simile",
+      "nota": "Voce per peperoncino rosso o cayenna, senza distinzione di varietà."
+    }
+  },
+  {
+    "id": "amido-di-mais",
+    "base": "mais-amido",
+    "nome": "amido di mais",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "169698",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "salsa-di-soia-chiara",
+    "base": "soia-salsa",
+    "nome": "salsa di soia chiara",
+    "densita": {
+      "valore": 1.078,
+      "nota": "USDA SR Legacy: 1 cup (236,6 ml) = 255 g"
+    },
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": false,
+      "contiene": [
+        "soia",
+        "glutine"
+      ],
+      "nota": "Di solito contiene frumento: controlla l’etichetta."
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "174277",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "farina-0",
+    "base": "frumento",
+    "nome": "farina di frumento tipo 0",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": [
+        "glutine"
+      ]
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "169761",
+      "corrispondenza": "simile",
+      "nota": "Farina bianca USA non arricchita: la tipo 0 italiana è leggermente meno raffinata."
+    }
+  },
+  {
+    "id": "lievito-di-birra-secco",
+    "base": "lievito-di-birra",
+    "nome": "lievito di birra secco",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "175043",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "rosmarino-fresco",
+    "base": "rosmarino",
+    "nome": "rosmarino fresco",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "173473",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "patate-crude",
+    "base": "patate",
+    "nome": "patate, sbucciate",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "170026",
+      "corrispondenza": "simile",
+      "nota": "Patata cruda con la buccia: la voce per la sola polpa non è in SR Legacy."
+    }
+  },
+  {
+    "id": "cipolla-cruda",
+    "base": "cipolla",
+    "nome": "cipolla, sbucciata",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "170000",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "uova-intere",
+    "base": "uova-di-gallina",
+    "nome": "uova",
+    "pezzo": {
+      "singolare": "uovo",
+      "plurale": "uova"
+    },
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": [
+        "uova"
+      ]
+    },
+    "equivalenze": [
+      {
+        "unita": "pezzo",
+        "grammi": 50,
+        "origine": "da_tabella",
+        "nota": "USDA SR Legacy: 1 large = 50 g, senza guscio"
+      }
+    ],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "171287",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "riso-glutinoso-crudo",
+    "base": "riso",
+    "nome": "riso glutinoso, crudo",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "168883",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "latte-di-cocco",
+    "base": "cocco",
+    "nome": "latte di cocco in scatola",
+    "densita": {
+      "valore": 0.955,
+      "nota": "USDA SR Legacy: 1 cup (236,6 ml) = 226 g"
+    },
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "170173",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "zucchero-semolato",
+    "base": "canna-barbabietola-zucchero",
+    "nome": "zucchero semolato",
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "169655",
+      "corrispondenza": "esatta"
+    }
+  },
+  {
+    "id": "mango-fresco",
+    "base": "mango",
+    "nome": "mango maturo",
+    "pezzo": {
+      "singolare": "mango",
+      "plurale": "manghi"
+    },
+    "densita": null,
+    "parteEdibile": null,
+    "allergeni": {
+      "verificati": true,
+      "contiene": []
+    },
+    "equivalenze": [
+      {
+        "unita": "pezzo",
+        "grammi": 336,
+        "origine": "da_tabella",
+        "nota": "USDA SR Legacy: 1 fruit without refuse = 336 g"
+      }
+    ],
+    "collegamento": {
+      "fonte": "usda-sr-legacy",
+      "idFonte": "169910",
+      "corrispondenza": "esatta"
+    }
+  }
+]

@@ -1,0 +1,455 @@
+{
+  "id": "mapo-tofu",
+  "nome": "Mapo tofu",
+  "nomeOriginale": {
+    "testo": "麻婆豆腐",
+    "lingua": "zh-Hans",
+    "traslitterazione": "mápó dòufu"
+  },
+  "nomiAlternativi": [
+    "Tofu piccante del Sichuan",
+    "Ma po doufu"
+  ],
+  "descrizione": "Tofu morbidissimo in una salsa rossa, piccante e profumata, con il formicolio del pepe di Sichuan.",
+  "portate": [
+    "secondo",
+    "piatto_unico"
+  ],
+  "sottocategorie": [
+    "Da accompagnare con riso"
+  ],
+  "porzioni": 4,
+  "tempi": {
+    "preparazione": 20,
+    "cottura": 20,
+    "attesa": 0,
+    "totale": 40
+  },
+  "difficolta": "media",
+  "tecniche": [
+    "saltatura",
+    "lessatura",
+    "padella"
+  ],
+  "origini": [
+    {
+      "continente": "Asia",
+      "paese": "Cina",
+      "regione": "Sichuan",
+      "localita": "Chengdu"
+    }
+  ],
+  "cucine": [
+    "cina"
+  ],
+  "gruppi": [
+    {
+      "nome": "Per il tofu",
+      "righe": [
+        {
+          "id": "tofu",
+          "forma": "tofu-morbido",
+          "testoOriginale": "500 g di tofu morbido",
+          "quantita": 500,
+          "unita": "g",
+          "preparazione": "a cubetti di 2 cm",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 500,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "acqua-tofu",
+          "forma": "acqua-potabile",
+          "testoOriginale": "1 l di acqua per scottare il tofu",
+          "quantita": 1,
+          "unita": "l",
+          "preparazione": "per scottare il tofu",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "quotaConsumata": {
+            "valore": 0,
+            "nota": "Si scola"
+          },
+          "normalizzata": {
+            "valore": 1000,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    },
+    {
+      "nome": "Per la salsa",
+      "righe": [
+        {
+          "id": "manzo",
+          "forma": "manzo-macinato",
+          "testoOriginale": "120 g di manzo macinato",
+          "quantita": 120,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 120,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "olio",
+          "forma": "olio-di-girasole",
+          "testoOriginale": "40 ml di olio di girasole",
+          "quantita": 40,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "doubanjiang",
+          "forma": "pasta-doubanjiang",
+          "testoOriginale": "40 g di pasta doubanjiang",
+          "quantita": 40,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "È molto salata e piccante: aggiungila poco per volta."
+        },
+        {
+          "id": "douchi",
+          "forma": "douchi-secchi",
+          "testoOriginale": "10 g di fagioli neri fermentati",
+          "quantita": 10,
+          "unita": "g",
+          "preparazione": "sciacquati e tritati",
+          "ruolo": "facoltativo",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "aglio",
+          "forma": "aglio-fresco",
+          "testoOriginale": "2 spicchi di aglio",
+          "quantita": 2,
+          "unita": "spicchio",
+          "preparazione": "tritati",
+          "ruolo": "indispensabile",
+          "scala": "a_pezzi",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null
+        },
+        {
+          "id": "zenzero",
+          "forma": "zenzero-fresco",
+          "testoOriginale": "15 g di zenzero fresco",
+          "quantita": 15,
+          "unita": "g",
+          "preparazione": "tritato",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "peperoncino",
+          "forma": "peperoncino-macinato",
+          "testoOriginale": "1 cucchiaino di peperoncino macinato",
+          "quantita": 1,
+          "unita": "cucchiaino",
+          "ruolo": "facoltativo",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": null,
+          "conversione": null,
+          "avviso": "Il piccante non cresce in proporzione: parti da meno."
+        },
+        {
+          "id": "soia",
+          "forma": "salsa-di-soia-chiara",
+          "testoOriginale": "15 ml di salsa di soia chiara",
+          "quantita": 15,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 15,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Aggiungila alla fine, dopo aver assaggiato."
+        },
+        {
+          "id": "acqua",
+          "forma": "acqua-potabile",
+          "testoOriginale": "250 ml di acqua",
+          "quantita": 250,
+          "unita": "ml",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 250,
+            "unita": "ml"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    },
+    {
+      "nome": "Per finire",
+      "righe": [
+        {
+          "id": "amido",
+          "forma": "amido-di-mais",
+          "testoOriginale": "10 g di amido di mais",
+          "quantita": 10,
+          "unita": "g",
+          "preparazione": "sciolto in poca acqua fredda",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 10,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        },
+        {
+          "id": "pepe",
+          "forma": "pepe-di-sichuan-in-grani",
+          "testoOriginale": "4 g di pepe di Sichuan",
+          "quantita": 4,
+          "unita": "g",
+          "ruolo": "indispensabile",
+          "scala": "da_regolare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 4,
+            "unita": "g"
+          },
+          "conversione": "dichiarata",
+          "avviso": "Il formicolio si accumula: parti da metà e assaggia."
+        },
+        {
+          "id": "cipollotti",
+          "forma": "cipollotto-fresco",
+          "testoOriginale": "40 g di cipollotti",
+          "quantita": 40,
+          "unita": "g",
+          "preparazione": "a rondelle",
+          "ruolo": "indispensabile",
+          "scala": "lineare",
+          "peso": "netto",
+          "normalizzata": {
+            "valore": 40,
+            "unita": "g"
+          },
+          "conversione": "dichiarata"
+        }
+      ]
+    }
+  ],
+  "passaggi": [
+    {
+      "id": "prepara",
+      "titolo": "Prepara tutto prima di accendere",
+      "fase": "preparazione",
+      "testo": "Taglia {{tofu}} di tofu a cubetti di 2 cm. Trita {{aglio}} di aglio, {{zenzero}} di zenzero e {{douchi}} di fagioli neri. Affetta {{cipollotti}} di cipollotti. Sciogli {{amido}} di amido in 3 cucchiai dei {{acqua}} di acqua.",
+      "ingredienti": [
+        "tofu",
+        "aglio",
+        "zenzero",
+        "douchi",
+        "cipollotti",
+        "amido",
+        "acqua"
+      ],
+      "durata": {
+        "minuti": 18,
+        "attesa": false
+      },
+      "attrezzatura": [
+        "Tagliere",
+        "Ciotoline"
+      ],
+      "risultato": "Ogni ingrediente è pronto in una ciotolina: la cottura è veloce."
+    },
+    {
+      "id": "scotta",
+      "titolo": "Scotta il tofu",
+      "fase": "cottura",
+      "testo": "Porta {{acqua-tofu}} di acqua a un leggero fremito, immergi il tofu e spegni quando è ben caldo. Lascialo nell’acqua finché ti serve.",
+      "ingredienti": [
+        "tofu",
+        "acqua-tofu"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "tecnica": "lessatura",
+      "attrezzatura": [
+        "Casseruola"
+      ],
+      "risultato": "I cubetti sono più sodi e non si rompono."
+    },
+    {
+      "id": "pepe",
+      "titolo": "Tosta il pepe di Sichuan",
+      "fase": "cottura",
+      "testo": "Scalda {{pepe}} di pepe di Sichuan in padella asciutta a fuoco basso, muovendolo sempre. Pestalo al mortaio e tienilo da parte.",
+      "ingredienti": [
+        "pepe"
+      ],
+      "durata": {
+        "minuti": 3,
+        "attesa": false
+      },
+      "tecnica": "padella",
+      "attrezzatura": [
+        "Wok o padella larga",
+        "Mortaio"
+      ],
+      "risultato": "Profuma di agrumi e non è scurito."
+    },
+    {
+      "id": "carne",
+      "titolo": "Rosola la carne",
+      "fase": "cottura",
+      "testo": "Scalda {{olio}} di olio a fuoco vivace e sgrana {{manzo}} di manzo. Cuoci finché non resta nessuna parte rosa e i bordi sono croccanti.",
+      "ingredienti": [
+        "olio",
+        "manzo"
+      ],
+      "durata": {
+        "minuti": 4,
+        "attesa": false
+      },
+      "temperatura": {
+        "gradi": 71,
+        "dove": "cuore"
+      },
+      "tecnica": "saltatura",
+      "attrezzatura": [
+        "Wok o padella larga"
+      ],
+      "risultato": "Carne ben sgranata, completamente cotta."
+    },
+    {
+      "id": "aromi",
+      "titolo": "Fai rosso l’olio",
+      "fase": "cottura",
+      "testo": "Abbassa la fiamma. Unisci {{doubanjiang}} di doubanjiang e mescola 1 minuto. Aggiungi l’aglio, lo zenzero, i fagioli neri e {{peperoncino}} di peperoncino.",
+      "ingredienti": [
+        "doubanjiang",
+        "aglio",
+        "zenzero",
+        "douchi",
+        "peperoncino"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "tecnica": "saltatura",
+      "attrezzatura": [],
+      "risultato": "L’olio è rosso brillante e nulla è bruciato."
+    },
+    {
+      "id": "sobbolli",
+      "titolo": "Sobbolli il tofu nella salsa",
+      "fase": "cottura",
+      "testo": "Versa il resto dell’acqua, porta a bollore e aggiungi il tofu scolato. Muovilo spingendo piano con il dorso del mestolo. Assaggia e regola con {{soia}} di salsa di soia.",
+      "ingredienti": [
+        "acqua",
+        "tofu",
+        "soia"
+      ],
+      "durata": {
+        "minuti": 5,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Il tofu è insaporito e ancora intero."
+    },
+    {
+      "id": "addensa",
+      "titolo": "Addensa",
+      "fase": "cottura",
+      "testo": "Rimescola l’amido e versalo in tre volte, aspettando che la salsa torni a bollire dopo ogni aggiunta.",
+      "ingredienti": [
+        "amido"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "La salsa è lucida e vela il tofu."
+    },
+    {
+      "id": "finisci",
+      "titolo": "Finisci e servi",
+      "fase": "assemblaggio",
+      "testo": "Spolvera con il pepe pestato e i cipollotti. Porta subito in tavola, con riso bianco.",
+      "ingredienti": [
+        "pepe",
+        "cipollotti"
+      ],
+      "durata": {
+        "minuti": 2,
+        "attesa": false
+      },
+      "attrezzatura": [],
+      "risultato": "Bollente, con l’olio rosso in superficie."
+    }
+  ],
+  "notaPorzioni": "Per più di 6 persone cuoci in due volte: con la padella troppo piena la carne bollirebbe invece di rosolare.",
+  "note": [
+    "Il nome significa più o meno «tofu della signora butterata», dal soprannome attribuito alla cuoca che lo rese celebre a Chengdu.",
+    "La pasta doubanjiang si trova nei negozi di alimentari asiatici."
+  ],
+  "sicurezza": [
+    "Cuoci il macinato fino a 71 °C al cuore: non deve restare rosa.",
+    "Conserva gli avanzi in frigorifero entro 2 ore e consumali entro 2 giorni."
+  ],
+  "fonte": {
+    "tipo": "originale_ai",
+    "descrizione": "Creata con AI, da provare"
+  },
+  "autore": "Ricettario (testo generato con AI)",
+  "licenza": "CC BY-SA 4.0",
+  "stato": "da_provare",
+  "creata": "2026-12-23",
+  "immagine": null,
+  "resa": null
+}
