@@ -21,7 +21,7 @@ export function Home() {
       <div className="contenitore apertura"><h1>Da quale cucina partiamo?</h1><CercaDaHome /><Riprendi /></div>
       <div>
         <ul className="fasce">
-          {giro(cucine, 5, 1).map((c) => {
+          {giro(cucine, 5, 4).map((c) => {
             const sue = ricette.filter((x) => x.cucine.includes(c.id))
             return (
               <li key={c.id} data-cucina={c.id}><a href={urlRicette({ cucina: c.id })}>

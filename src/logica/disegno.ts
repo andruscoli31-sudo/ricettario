@@ -6,7 +6,7 @@
 export const STOVIGLIE = ['piatto', 'ciotola', 'padella', 'pentola', 'teglia', 'bicchiere', 'tagliere'] as const
 export const STRATI = [
   'salsa', 'ricciolo', 'cerchio', 'riso', 'pasta', 'cubi', 'dischi', 'fette', 'spicchi', 'foglie', 'strisce', 'palline', 'punti',
-  'anelli', 'pezzi', 'scaglie', 'fagioli', 'gamberi', 'macchie', 'gocce', 'triangoli', 'rotolo', 'rotolini',
+  'anelli', 'pezzi', 'scaglie', 'fagioli', 'gamberi', 'macchie', 'gocce', 'triangoli', 'rotolo', 'rotolini', 'uova',
 ] as const
 export type Strato = { tipo: (typeof STRATI)[number]; colore: string; secondo: string | null; quanti: number; scala: number }
 export type Disegno = { stoviglia: (typeof STOVIGLIE)[number]; bordo: string; fondo: string; strati: Strato[] }

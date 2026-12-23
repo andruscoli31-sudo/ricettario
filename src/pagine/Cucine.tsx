@@ -15,7 +15,7 @@ export function Cucine() {
           <ul>
             {cucine.filter((c) => c.continente === k).sort((a, b) => a.nome.localeCompare(b.nome, 'it')).map((c) => {
               const sue = ricette.filter((r) => r.cucine.includes(c.id))
-              const paesi = [...new Set(sue.flatMap((r) => r.paesi))].filter((p) => p !== c.nome).sort((a, b) => a.localeCompare(b, 'it'))
+              const paesi = [...new Set(sue.filter((r) => r.cucine[0] === c.id).flatMap((r) => r.paesi))].filter((p) => p !== c.nome).sort((a, b) => a.localeCompare(b, 'it'))
               return (
                 <li key={c.id} data-cucina={c.id}>
                   <a href={urlRicette({ cucina: c.id })}><Geometria cucina={c.id} /><strong>{c.nome}</strong><span>{sue.length} {sue.length === 1 ? 'ricetta' : 'ricette'}</span></a>

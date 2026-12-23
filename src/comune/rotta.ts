@@ -55,10 +55,12 @@ export function sistemaScorrimento() {
     scrollTo(0, posizioni.get(voce) ?? 0)
   }
 }
-addEventListener('scroll', () => {
+function segnaPosizione() {
   // Durante il cambio di pagina lo scorrimento appartiene ancora alla voce precedente.
   if ((history.state as { voce?: number } | null)?.voce === voce) posizioni.set(voce, scrollY)
-}, { passive: true })
+}
+addEventListener('scroll', segnaPosizione, { passive: true })
+addEventListener('click', segnaPosizione, true)
 
 type Valori = Record<string, string | number | null | undefined>
 export function url(percorso: string, valori: Valori = {}): string {

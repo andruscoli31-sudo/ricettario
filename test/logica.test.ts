@@ -1,9 +1,10 @@
 import { describe, expect, it } from 'vitest'
-import type { FormaCompleta, ProfiloNutrienti, RigaIngrediente } from '../src/modello/schema.ts'
+import type { FormaCompleta, ProfiloNutrienti, RigaIngrediente, VoceIndice } from '../src/modello/schema.ts'
 import { allergeniRicetta } from '../src/logica/allergeni.ts'
+import { leggiDisegno } from '../src/logica/disegno.ts'
 import { calcolaNutrienti, carboidratiDisponibili, saleDaSodio } from '../src/logica/nutrienti.ts'
 import { cambioGrande, fattorePorzioni, porzioniDaIngrediente, scala } from '../src/logica/porzioni.ts'
-import { filtra, NESSUN_FILTRO } from '../src/logica/ricerca.ts'
+import { distanza, filtra, NESSUN_FILTRO } from '../src/logica/ricerca.ts'
 import { sommaSpesa } from '../src/logica/spesa.ts'
 import { componiPassaggio } from '../src/logica/testo.ts'
 import { formattaMinuti, formattaQuantita, inGrammi } from '../src/logica/unita.ts'
@@ -20,7 +21,7 @@ const forma = (id: string, valori: ProfiloNutrienti['valori'] | null, x: Partial
 const v = (valore: number) => ({ stato: 'valore' as const, valore })
 const N = ['proteine', 'fibre'] as const
 const calcola = (righe: RigaIngrediente[], forme: Record<string, FormaCompleta>, porzioni = 2, resa: number | null = null) =>
-  calcolaNutrienti({ porzioni, resa, gruppi: [{ righe }] }, forme, N)
+  calcolaNutrienti({ porzioni, resa: resa ? { grammi: resa, origine: 'pesata' } : null, gruppi: [{ righe }] }, forme, N)
 
 describe('porzioni', () => {
   it('passa da 2 a 5 porzioni', () => {
@@ -111,6 +112,12 @@ describe('nutrienti', () => {
     expect(calcola([riga({}), riga({ id: 'c', unita: 'cucchiaio', quantita: 1 })], f).affidabilita).toBe('incompleta')
     expect(calcola([riga({}), riga({ id: 'g', forma: 'g' })], f).affidabilita).toBe('incompleta')
   })
+  it('senza dati per meno dell’1% del peso il valore è stimato, non incompleto', () => {
+    const f = { f: forma('f', { proteine: v(1), fibre: v(1) }), g: forma('g', null) }
+    const r = calcola([riga({ quantita: 1000 }), riga({ id: 'g', forma: 'g', quantita: 5 })], f)
+    expect(r.affidabilita).toBe('stimata')
+    expect(r.motivi.join()).toContain('meno dell’1% del peso: g')
+  })
   it('applica la parte edibile solo al peso lordo', () => {
     const f = { f: forma('f', { proteine: v(10), fibre: v(1) }, { parteEdibile: 0.5 }) }
     expect(calcola([riga({ peso: 'lordo' })], f).ricetta.proteine.valore).toBe(5)
@@ -136,7 +143,7 @@ describe('spesa', () => {
     }))
 })
 
-describe('testo, allergeni e ricerca', () => {
+describe('testo e allergeni', () => {
   it('le quantità nei passaggi seguono le porzioni', () => {
     const t = componiPassaggio({ testo: 'Versa {{r}} e poi {{r|0.5}}.' }, [riga({ quantita: 6 })], { f: {} }, 2)
     expect(t.map((p) => p.testo).join('')).toBe('Versa 12 g e poi 6 g.')
@@ -145,9 +152,54 @@ describe('testo, allergeni e ricerca', () => {
     const f = forma('f', null, { allergeni: { verificati: false, contiene: ['soia'] } })
     expect(allergeniRicetta({ gruppi: [{ nome: null, righe: [riga({})] }] }, { f })).toEqual({ contiene: ['soia'], nonVerificati: ['f'] })
   })
-  it('cerca senza badare a maiuscole e accenti', () => {
-    const r = [{ nome: 'Caffè', nomeOriginale: null, nomiAlternativi: [], ingredienti: ['zucchero'], portate: ['bevanda'], cucine: ['italia'], tempi: { totale: 10 }, difficolta: 'facile' }]
-    const cerca = (testo: string) => filtra(r as never, { ...NESSUN_FILTRO, testo }).length
-    expect([cerca('CAFFE'), cerca('zucch caf'), cerca('tè')]).toEqual([1, 1, 0])
+})
+
+describe('ricerca', () => {
+  const voce = (nome: string, x: object = {}) => ({
+    id: nome, nome, nomeOriginale: null, nomiAlternativi: [], ingredienti: [], portate: ['primo'], cucine: ['italia'], paesi: ['Italia'],
+    tecniche: ['padella'], tempi: { totale: 30 }, difficolta: 'facile', numeroIngredienti: 6, ...x,
+  }) as unknown as VoceIndice
+  const ricette = [
+    voce('Parmigiana di melanzane', { ingredienti: ['melanzane', 'mozzarella'], portate: ['secondo'], tempi: { totale: 90 } }),
+    voce('Caffè', { ingredienti: ['zucchero'], portate: ['bevanda'], numeroIngredienti: 2 }),
+    voce('Ceci speziati', { nomeOriginale: { lingua: 'hi', testo: 'चना मसाला', traslitterazione: 'canā masālā' }, ingredienti: ['ceci in scatola', 'garbanzo'], cucine: ['india'], paesi: ['India'] }),
+    voce('Hummus di ceci', { ingredienti: ['ceci secchi', 'tahina'], cucine: ['levante'], paesi: ['Libano'], tecniche: ['bollitura'] }),
+  ]
+  const cerca = (testo: string, x = {}) => filtra(ricette, { ...NESSUN_FILTRO, ...x, testo }).map((r) => r.nome)
+  it('non bada a maiuscole, accenti e parole vuote', () => {
+    expect(cerca('CAFFE')).toEqual(['Caffè'])
+    expect(cerca('zucch caf')).toEqual(['Caffè'])
+    expect(cerca('la parmigiana con le melanzane')).toEqual(['Parmigiana di melanzane'])
+    expect(cerca('tè')).toEqual([])
+  })
+  it('perdona i refusi', () => {
+    for (const t of ['parmiggiana', 'melenzane', 'parmigina', 'mozzarela']) expect(cerca(t)).toEqual(['Parmigiana di melanzane'])
+    expect(cerca('humus')).toEqual(['Hummus di ceci'])
+    expect(distanza('hummus', 'humums', 2)).toBe(1)
+  })
+  it('trova nomi originali, traslitterazioni e sinonimi', () => {
+    for (const t of ['चना', 'cana masala', 'garbanzo']) expect(cerca(t)).toEqual(['Ceci speziati'])
+  })
+  it('mette prima chi ha la parola nel nome', () => expect(cerca('ceci tahina')[0]).toBe('Hummus di ceci'))
+  it('combina i filtri', () => {
+    expect(cerca('', { portata: 'primo', tempo: 45, tecnica: 'bollitura' })).toEqual(['Hummus di ceci'])
+    expect(cerca('', { paese: 'India', ingredienti: 5 })).toEqual([])
+    expect(cerca('', { solo: new Set(['Caffè']) })).toEqual(['Caffè'])
+  })
+  it('resta veloce con 1.000 ricette', () => {
+    const parole = ['pomodoro', 'melanzane', 'zenzero', 'lenticchie rosse', 'coriandolo', 'parmigiano', 'latte di cocco', 'peperoncino', 'basilico', 'cipolla']
+    const mille = Array.from({ length: 1000 }, (_, i) => voce(`${parole[i % 10]} con ${parole[(i * 7 + 3) % 10]} ${i}`, { ingredienti: Array.from({ length: 12 }, (_, k) => parole[(i + k * 3) % 10]!) }))
+    filtra(mille, { ...NESSUN_FILTRO, testo: 'cocco' })
+    const inizio = performance.now()
+    for (const testo of ['pom', 'pomodro', 'coriandlo cocco', 'lenticie']) filtra(mille, { ...NESSUN_FILTRO, testo })
+    expect((performance.now() - inizio) / 4).toBeLessThan(50)
+  })
+})
+
+describe('disegni', () => {
+  it('legge la descrizione e rifiuta gli errori', () => {
+    expect(leggiDisegno('ciotola:#fff:#000000|cubi#fff/#c00*3@.5')).toMatchObject({ stoviglia: 'ciotola', strati: [{ tipo: 'cubi', secondo: '#c00', quanti: 3, scala: 0.5 }] })
+    expect(() => leggiDisegno('vaso:#fff:#000')).toThrow()
+    expect(() => leggiDisegno('piatto:#fff:#000|stelle#fff')).toThrow()
   })
 })

@@ -8,7 +8,7 @@ const BLOB = 'M4-118C62-122 112-74 118-14 124 50 78 112 14 118-54 124-112 78-118
 /** Grandezza di base di ogni pezzo: serve anche a distribuirli senza sovrapporli troppo. */
 const MISURA: Partial<Record<Strato['tipo'], number>> = {
   cubi: 30, dischi: 40, fette: 40, spicchi: 58, foglie: 20, strisce: 34, palline: 28, punti: 7, anelli: 22, pezzi: 40,
-  scaglie: 24, fagioli: 24, gamberi: 50, macchie: 40, gocce: 16, triangoli: 74, rotolini: 74,
+  scaglie: 24, fagioli: 24, gamberi: 50, macchie: 40, gocce: 16, triangoli: 74, rotolini: 74, uova: 62,
 }
 
 function Pezzo({ tipo, a, b, i }: { tipo: Strato['tipo']; a: string; b: string; i: number }): ReactNode {
@@ -28,6 +28,7 @@ function Pezzo({ tipo, a, b, i }: { tipo: Strato['tipo']; a: string; b: string; 
     case 'fagioli': return <><path d="M-13-1C-13-11 13-11 13-1 13 8 5 9 0 5-5 9-13 8-13-1Z" fill={a} /><path d="M-7-4Q0-8 6-4" stroke={b} strokeWidth="2.6" strokeLinecap="round" fill="none" /></>
     case 'gamberi': return <><path d="M17 12C24-10 4-24-12-16-24-9-22 8-10 12" fill="none" stroke={a} strokeWidth="14" strokeLinecap="round" /><path d="M14 0 22-4M8-11 13-18M-3-15-4-23M-14-10-20-16" stroke={b} strokeWidth="3" strokeLinecap="round" /><path d="M17 12 26 20M17 12 14 23" stroke={a} strokeWidth="6" strokeLinecap="round" /></>
     case 'macchie': return <path d={i % 2 ? 'M-20-3C-14-17 8-16 17-7 24 4 9 15-3 13-16 13-25 8-20-3Z' : 'M-17 4C-21-9-6-18 6-14 20-12 22 4 13 11 2 18-13 14-17 4Z'} fill={a} />
+    case 'uova': return <><path d="M-29-4C-24-27 12-30 25-12 36 8 15 30-6 26-28 27-35 12-29-4Z" fill={a} /><circle r="12" fill={b} cy="1" /><path d="M-6-3Q-2-8 4-6" stroke="#fff" strokeWidth="2.4" strokeLinecap="round" fill="none" opacity=".8" /></>
     case 'gocce': return <><circle r="8" fill={a} opacity=".6" /><path d="M-4-3Q-1-6 3-4" stroke="#fff" strokeWidth="1.8" strokeLinecap="round" fill="none" opacity=".8" /></>
     case 'triangoli': return <><path d="M-34 20 0-30 34 20Q0 34-34 20Z" fill={scuro} transform="translate(0 4)" /><path d="M-34 20 0-30 34 20Q0 34-34 20Z" fill={a} /><path d="M-16 12Q0 18 16 12M-9-4Q0 0 9-4" stroke={b} strokeWidth="4" strokeLinecap="round" fill="none" /></>
     case 'rotolini': return <><rect x="-37" y="-13" width="74" height="30" rx="14" fill={scuro} /><rect x="-37" y="-16" width="74" height="30" rx="14" fill={a} /><path d="M-24-5H-6M4-5H24" stroke={b} strokeWidth="7" strokeLinecap="round" opacity=".85" /></>
