@@ -38,7 +38,7 @@ export function Cucina({ id, porzioni }: { id: string; porzioni: number | null }
           <p className="testo-passaggio"><TestoPassaggio passaggio={p} scheda={scheda} fattore={s.fattore} /></p>
           <IngredientiPassaggio passaggio={p} scheda={scheda} fattore={s.fattore} />
           <DettagliPassaggio passaggio={p} />
-          <p className="risultato"><strong>Pronto quando:</strong> {p.risultato}</p>
+          {p.risultato && <p className="risultato"><strong>Pronto quando:</strong> {p.risultato}</p>}
           <TimerPassaggio ricetta={s.ricetta} passaggio={p} />
         </div>
         <BarraTimer />

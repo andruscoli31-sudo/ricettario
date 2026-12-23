@@ -14,7 +14,7 @@ const riga = (x: Partial<RigaIngrediente>): RigaIngrediente => ({
   peso: 'netto', normalizzata: null, conversione: null, ...x,
 })
 const forma = (id: string, valori: ProfiloNutrienti['valori'] | null, x: Partial<FormaCompleta> = {}): FormaCompleta => ({
-  id, base: id, nome: id, densita: null, parteEdibile: null, allergeni: { verificati: true, contiene: [] }, equivalenze: [],
+  id, base: id, nome: id, categoria: 'legumi', densita: null, parteEdibile: null, allergeni: { verificati: true, contiene: [] }, equivalenze: [],
   collegamento: valori && { fonte: 'prova', idFonte: id, corrispondenza: 'esatta' },
   nutrienti: valori && { fonte: 'prova', idFonte: id, nomeFonte: id, valori }, ...x,
 })

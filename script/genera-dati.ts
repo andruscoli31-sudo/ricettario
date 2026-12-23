@@ -60,5 +60,5 @@ const dati = {
   nutrienti: aggiungi('nutrienti', Object.fromEntries(forme.flatMap((f) => (f.nutrienti ? [[f.id, f.nutrienti]] : [])))),
 }
 scrivi('file.json', file)
-const indice: Indice = { cucine: c.cucine.filter((x) => pubblicate.some((r) => r.cucine.includes(x.id))), ricette, dati }
+const indice: Indice = { categorie: c.categorie, cucine: c.cucine.filter((x) => pubblicate.some((r) => r.cucine.includes(x.id))), ricette, dati }
 console.log(`Generati indice (${Math.round(scrivi('indice.json', indice).byte / 1024)} KB), ${pubblicate.length} schede e il catalogo degli ingredienti`)

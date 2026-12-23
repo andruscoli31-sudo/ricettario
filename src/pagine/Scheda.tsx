@@ -1,4 +1,5 @@
 import { useEffect } from 'react'
+import { AllaSpesa, AltreAzioni } from '../comune/AzioniScheda.tsx'
 import { DIFFICOLTA } from '../comune/etichette.ts'
 import { usePreferiti } from '../comune/ganci.ts'
 import { Geometria } from '../comune/geometrie.tsx'
@@ -25,14 +26,14 @@ export function Scheda({ id, porzioni: richieste, fissa }: { id: string; porzion
       <header className="insegna">
         <ImmaginePiatto r={r} grande />
         <div className="insegna-testo">
-          <Geometria cucina={r.cucine[0]!} />
+          <Geometria cucina={r.cucine[0] ?? ''} />
           <h1>{r.nome}</h1><NomeOriginale ricetta={r} />
           <p className="etichette">{scheda.cucine.map((c) => <a key={c.id} href={urlRicette({ cucina: c.id })}>{c.nome}</a>)}<StatoVerifica stato={r.stato} /></p>
           <BottoneCuore id={r.id} nome={r.nome} preferito={preferiti.has(r.id)} />
         </div>
       </header>
       <div className="contenitore">
-        <p className="descrizione">{r.descrizione}</p>
+        {r.descrizione ? <p className="descrizione">{r.descrizione}</p> : <br />}
         <section className="tempo" aria-label="Tempi">
           <LineaTempo passaggi={r.passaggi} />
           <dl>
@@ -42,13 +43,14 @@ export function Scheda({ id, porzioni: richieste, fissa }: { id: string; porzion
             <div><dt>Difficoltà</dt><dd>{DIFFICOLTA[r.difficolta]}</dd></div>
           </dl>
         </section>
-        <div className="azioni"><Porzioni id={r.id} porzioni={porzioni} /><a className="pulsante" href={urlCucina(r.id, porzioni)}><IconaCappello />Inizia a cucinare</a></div>
+        <div className="azioni"><Porzioni id={r.id} porzioni={porzioni} /><a className="pulsante" href={urlCucina(r.id, porzioni)}><IconaCappello />Inizia a cucinare</a><AllaSpesa scheda={scheda} porzioni={porzioni} /></div>
+        <AltreAzioni scheda={scheda} porzioni={porzioni} />
         <AvvisoPorzioni scheda={scheda} porzioni={porzioni} />
         <section className="blocco"><h2>Ingredienti</h2><div><Ingredienti scheda={scheda} porzioni={porzioni} /><DaIngrediente key={fissa} scheda={scheda} porzioni={porzioni} fissa={fissa} /></div></section>
         <section className="blocco"><h2>Passaggi</h2>
           <ol className="binario">{r.passaggi.map((p, i) => (
             <li key={p.id} className={p.durata.attesa ? 'attesa' : p.fase}>
-              <h3>{i + 1}. {p.titolo}</h3><DettagliPassaggio passaggio={p} /><p><TestoPassaggio passaggio={p} scheda={scheda} fattore={fattore} /></p><p className="risultato">{p.risultato}</p>
+              <h3>{i + 1}. {p.titolo}</h3><DettagliPassaggio passaggio={p} /><p><TestoPassaggio passaggio={p} scheda={scheda} fattore={fattore} /></p>{p.risultato && <p className="risultato">{p.risultato}</p>}
             </li>
           ))}</ol>
         </section>

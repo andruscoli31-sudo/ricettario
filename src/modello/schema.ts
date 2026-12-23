@@ -4,7 +4,7 @@
  */
 import { z } from 'zod'
 
-const Id = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'ID non valido: minuscole, cifre e trattini')
+export const Id = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'ID non valido: minuscole, cifre e trattini')
 const Testo = z.string().trim().min(1)
 const Data = z.string().regex(/^\d{4}-\d{2}-\d{2}$/)
 
@@ -218,7 +218,8 @@ export const Ricetta = z.object({
   note: z.array(Testo).default([]),
   sicurezza: z.array(Testo).default([]),
   fonte: z.object({
-    tipo: z.enum(['originale_ai', 'licenza_aperta']),
+    /** `personale` è solo per le ricette sul dispositivo: nel catalogo è un errore. */
+    tipo: z.enum(['originale_ai', 'licenza_aperta', 'personale']),
     descrizione: Testo,
     link: z.url().optional(),
   }),
@@ -229,6 +230,29 @@ export const Ricetta = z.object({
   immagine: Immagine.nullable(),
   /** Illustrazione usata quando manca la foto; la sintassi è in src/logica/disegno.ts. */
   disegno: Testo.optional(),
+})
+
+/** Solo indirizzi web normali: un file ricevuto non deve poter portare link di altro tipo. */
+const Web = z.url({ protocol: /^https?$/ })
+
+/** Ricetta scritta dalla persona: può essere meno completa di quelle del catalogo. */
+export const RicettaPersonale = Ricetta.extend({
+  id: z.string().regex(/^mia-[a-z0-9-]{4,40}$/),
+  descrizione: z.string(),
+  tecniche: z.array(z.enum(TECNICHE)),
+  origini: z.array(Luogo),
+  cucine: z.array(Id),
+  tempi: z.object({ preparazione: z.number().min(0), cottura: z.number().min(0), attesa: z.number().min(0), totale: z.number().min(0) }),
+  passaggi: z.array(Passaggio.extend({
+    risultato: z.string(),
+    durata: z.object({ minuti: z.number().min(0), finoA: z.number().positive().optional(), attesa: z.boolean() }),
+  })).min(1),
+  fonte: z.object({ tipo: z.enum(['originale_ai', 'licenza_aperta', 'personale']), descrizione: Testo, link: Web.optional() }),
+  immagine: Immagine.extend({ file: z.string().regex(/^foto\/[a-z0-9-]+\.webp$/), urlLicenza: Web, link: Web }).nullable(),
+})
+export const FormaCompletaSchema = Forma.extend({ categoria: Testo, nutrienti: ProfiloNutrienti.nullable() })
+export const SchedaPersonale = z.object({
+  ricetta: RicettaPersonale, forme: z.record(Id, FormaCompletaSchema), cucine: z.array(Cucina),
 })
 
 export type Categoria = z.infer<typeof Categoria>
@@ -268,16 +292,16 @@ export type VoceIndice = Pick<Ricetta,
 }
 
 /** Catalogo degli ingredienti, caricato quando serve. */
-export type CatalogoIngredienti = { categorie: Categoria[]; basi: IngredienteBase[]; forme: Forma[] }
+export type CatalogoIngredienti = { categorie: Categoria[]; basi: IngredienteBase[]; forme: Omit<FormaCompleta, 'nutrienti'>[] }
 /** Profili nutrizionali per ID di forma. */
 export type CatalogoNutrienti = Record<string, ProfiloNutrienti>
 /** Quello che serve per usare l'app senza rete: percorsi relativi e byte. */
 export type ElencoFile = { schede: [string, number][]; foto: [string, number][]; dati: [string, number][] }
 
-/** `dati`: versione dei file caricati solo quando servono. */
-export type Indice = { cucine: Cucina[]; ricette: VoceIndice[]; dati: Record<'ingredienti' | 'nutrienti', string> }
+/** `categorie`: serve alla spesa. `dati`: versione dei file caricati solo quando servono. */
+export type Indice = { cucine: Cucina[]; categorie: Categoria[]; ricette: VoceIndice[]; dati: Record<'ingredienti' | 'nutrienti', string> }
 
-export type FormaCompleta = Forma & { nutrienti: ProfiloNutrienti | null }
+export type FormaCompleta = Forma & { categoria: string; nutrienti: ProfiloNutrienti | null }
 
 /** Scheda completa: la ricetta con le sole forme che usa. */
 export type SchedaRicetta = { ricetta: Ricetta; forme: Record<string, FormaCompleta>; cucine: Cucina[] }

@@ -152,7 +152,7 @@ export function LineaTempo({ passaggi, corrente }: { passaggi: Passaggio[]; corr
   return (
     <ol className="linea-tempo" aria-label="La ricetta nel tempo">
       {passaggi.map((p, i) => (
-        <li key={p.id} style={{ flexGrow: Math.sqrt(p.durata.minuti) }} aria-current={i === corrente ? 'step' : undefined}
+        <li key={p.id} style={{ flexGrow: Math.sqrt(p.durata.minuti || 1) }} aria-current={i === corrente ? 'step' : undefined}
           className={`${p.durata.attesa ? 'attesa' : p.fase} ${corrente !== undefined && i < corrente ? 'fatto' : ''}`}>
           <span className="solo-lettori">{p.titolo}, {durataPassaggio(p)}{p.durata.attesa && ' di attesa'}</span>
         </li>
@@ -164,7 +164,7 @@ export function LineaTempo({ passaggi, corrente }: { passaggi: Passaggio[]; corr
 export function DettagliPassaggio({ passaggio: p }: { passaggio: Passaggio }) {
   return (
     <ul className="dettagli-passaggio">
-      <li><IconaOrologio width={18} height={18} />{durataPassaggio(p)}{p.durata.attesa && ' di attesa'}</li>
+      {p.durata.minuti > 0 && <li><IconaOrologio width={18} height={18} />{durataPassaggio(p)}{p.durata.attesa && ' di attesa'}</li>}
       {p.temperatura && <li><IconaTermometro width={18} height={18} />{p.temperatura.gradi} °C {DOVE[p.temperatura.dove]}</li>}
     </ul>
   )
@@ -261,7 +261,7 @@ export function Fonte({ scheda }: { scheda: SchedaRicetta }) {
   return (
     <>
       <p>{fonte.descrizione}. {fonte.link && <a href={fonte.link} target="_blank" rel="noreferrer">Fonte</a>}</p>
-      <p>{autore}. Testo con licenza {licenza}.</p>
+      <p>{autore}.{licenza !== 'Uso personale' && ` Testo con licenza ${licenza}.`}</p>
       {immagine ? <CreditoFoto immagine={immagine} /> : <p>Illustrazione originale del progetto: non è la foto del piatto.</p>}
     </>
   )

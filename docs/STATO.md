@@ -1,6 +1,6 @@
 # Stato del progetto
 
-Aggiornato il 23/12/2026. **Fase 1 completata.** Design scelto: "Colori", con la foto del piatto; se la foto manca, il piatto disegnato.
+Aggiornato il 23/12/2026. **Fasi 1 e 2 completate.** Design scelto: "Colori", con la foto del piatto; se la foto manca, il piatto disegnato.
 
 ## Fatto
 
@@ -11,18 +11,30 @@ Aggiornato il 23/12/2026. **Fase 1 completata.** Design scelto: "Colori", con la
 - Uso senza rete: all'avvio si salvano app e indice; le schede quando si aprono; "Uso senza rete" le scarica tutte dopo aver mostrato il peso.
 - 48 foto da Wikimedia Commons, guardate una per una. Le altre 8 ricette hanno l'illustrazione.
 
+- Spesa da più ricette: somma solo la stessa forma con unità compatibili, voci libere, spunte, quantità già in casa, note.
+- In casa: inserimento rapido, ricette possibili, che cosa manca, dispensa di base modificabile.
+- Ricette personali: modulo in quattro tappe con bozza salvata, copia modificabile di quelle del catalogo.
+- Condivisione dal menu del telefono: link per il catalogo, file per ricette personali e liste. Chi riceve vede un'anteprima e conferma.
+- Copia completa e ripristino, con riepilogo e conferma; avviso se manca una copia recente.
+
 ## Limiti
 
 - **Nessuna ricetta è stata cucinata.** Le foto mostrano il piatto, non la nostra ricetta.
 - **Resa** ignota per i piatti cotti: niente valori per 100 g.
 - Timer, suono e schermo attivo provati solo in un browser automatico, non su un telefono vero.
-- "In casa", "Spesa" e "Aggiungi alla spesa" arrivano con la fase 2, per non mostrare pulsanti vuoti.
+- Il menu di condivisione di un telefono vero non è stato provato: nel browser automatico si prova lo scaricamento del file.
+- Le ricette personali non hanno ancora foto proprie.
 
 ## Scelte
 
 - Le foto si cercano e scaricano con il workflow "Foto" (modificare `catalogo/foto-richieste.json` su un ramo `claude/`): da qui Wikimedia blocca le richieste. Poi `script/sistema-foto.py`. Contatto dichiarato: il link del repository, scelta approvata.
 - Le illustrazioni sono descritte da una riga di testo nella ricetta (`disegno`, sintassi in `src/logica/disegno.ts`).
 - Navigazione con `#` nell'indirizzo: funziona su GitHub Pages e senza rete.
+- I file scambiati finiscono in `.ricettario.txt`: i menu di condivisione dei telefoni rifiutano i `.json`. Dentro c'è JSON, controllato con Zod (`src/modello/file.ts`, caricato solo quando si apre un file).
+- Il ripristino sostituisce tutto, non unisce. L'avviso per la copia arriva dopo 7 giorni con dati da perdere, poi ogni 30.
+- Una voce spuntata torna da prendere se poi ne serve di più. Le modifiche a mano sono legate alla forma, non alla ricetta.
+- In casa, una forma diversa dello stesso ingrediente si segnala ma conta come mancante.
+- Senza rete si usa anche la copia di una scheda di una versione precedente.
 - L'app si aggiorna solo quando si tocca "Aggiorna", mai durante la cottura.
 - I timer si propongono fino a 3 ore: oltre, un browser non è affidabile.
 - Nutrienti: compresi gli ingredienti facoltativi, esclusi quelli "q.b.". Un ingrediente senza dati fino all'1% del peso rende il valore "stimato"; oltre, "incompleto".
