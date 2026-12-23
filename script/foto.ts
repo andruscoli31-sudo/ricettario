@@ -37,9 +37,10 @@ async function interroga(parametri: Record<string, string>, larghezza: number) {
   for (let giro = 0; seguito && giro < 8; giro++) {
     const q = new URLSearchParams({ action: 'query', format: 'json', prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: String(larghezza), ...parametri, ...seguito })
     const j = await (await prendi(`https://commons.wikimedia.org/w/api.php?${q}`)).json() as { continue?: Record<string, string>; query?: { pages: Record<string, Pagina> } }
-    for (const [id, p] of Object.entries(j.query?.pages ?? {})) pagine[id] = { ...pagine[id], ...p }
-    // "gsroffset" aprirebbe un'altra pagina di risultati: non serve.
-    seguito = j.continue && !('gsroffset' in j.continue) ? j.continue : undefined
+    for (const [id, p] of Object.entries(j.query?.pages ?? {})) if (!pagine[id]?.imageinfo) pagine[id] = { ...pagine[id], ...p }
+    // Con le sole pagine già complete, "gsroffset" aprirebbe altri risultati: non servono.
+    console.log(`giro ${giro}: ${Object.values(pagine).filter((p) => p.imageinfo).length}/${Object.keys(pagine).length} pagine`, JSON.stringify(j.continue ?? null))
+    seguito = j.continue && Object.values(pagine).some((p) => !p.imageinfo) ? j.continue : undefined
   }
   return Object.values(pagine).sort((a, b) => (a.index ?? 0) - (b.index ?? 0)).flatMap((p) => {
     const i = p.imageinfo?.[0]
@@ -53,7 +54,9 @@ async function interroga(parametri: Record<string, string>, larghezza: number) {
 const elenco: Record<string, unknown> = {}
 if (process.argv[2] === 'cerca') {
   for (const [ricetta, testo] of Object.entries(richieste.cerca)) {
-    const adatte = (await interroga({ generator: 'search', gsrnamespace: '6', gsrlimit: '40', gsrsearch: testo }, 330))
+    const trovate = await interroga({ generator: 'search', gsrnamespace: '6', gsrlimit: '30', gsrsearch: testo }, 330)
+    console.log(ricetta, 'trovate', trovate.length, [...new Set(trovate.map((f) => `${f.tipo} ${f.licenza}`))].join('; '))
+    const adatte = trovate
       .filter((f) => f.tipo === 'image/jpeg' && f.larghezza >= 1400 && LICENZE.test(f.licenza)).slice(0, 14)
     for (const [n, f] of adatte.entries()) writeFileSync(join(USCITA, `${ricetta}-${n}.jpg`), Buffer.from(await (await prendi(f.miniatura)).arrayBuffer()))
     elenco[ricetta] = adatte
