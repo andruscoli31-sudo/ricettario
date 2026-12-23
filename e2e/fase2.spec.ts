@@ -260,8 +260,12 @@ test('la bozza conserva l’ultima modifica se la pagina si chiude subito su un 
     await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 })
     await expect(nome).toHaveValue(testo)
   }
+  // Lo stesso vale per una bozza buttata via: non deve tornare.
+  await cdp.send('Emulation.setCPUThrottlingRate', { rate: 12 })
   await page.getByRole('button', { name: 'Ricomincia da capo' }).click()
   await expect(nome).toHaveValue('')
   await page.reload()
+  await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 })
   await expect(nome).toHaveValue('')
+  await expect(page.getByText('Hai ripreso la bozza')).toHaveCount(0)
 })
