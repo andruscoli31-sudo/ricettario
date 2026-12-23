@@ -1,157 +1,48 @@
 {
-  "cerca": {
-    "spaghetti-aglio-olio": [
-      "aglio olio peperoncino",
-      "spaghetti aglio olio"
-    ],
-    "minestrone-di-verdure": [
-      "Category:Minestrone",
-      "minestrone"
-    ],
-    "parmigiana-di-melanzane": [
-      "parmigiana melanzane",
-      "Category:Parmigiana"
-    ],
-    "pesto-di-basilico": [
-      "pesto genovese",
-      "Category:Pesto"
-    ],
-    "pollo-alla-cacciatora": [
-      "pollo cacciatora",
-      "chicken cacciatore"
-    ],
-    "panna-cotta-ai-frutti": [
-      "Category:Panna cotta",
-      "panna cotta"
-    ],
-    "gazpacho-andaluz": [
-      "Category:Gazpacho",
-      "gazpacho"
-    ],
-    "gambas-al-ajillo": [
-      "Category:Gambas al ajillo"
-    ],
-    "paella-de-verduras": [
-      "vegetable paella",
-      "paella vegetariana"
-    ],
-    "ratatouille": [
-      "Category:Ratatouille",
-      "ratatouille"
-    ],
-    "omelette-alle-erbe": [
-      "omelette herbs",
-      "French omelette"
-    ],
-    "vinaigrette": [
-      "Category:Vinaigrette",
-      "vinaigrette"
-    ],
-    "crepes-dolci": [
-      "Category:Crêpes",
-      "crepes"
-    ],
-    "insalata-greca": [
-      "Category:Greek salads",
-      "horiatiki",
-      "greek salad feta"
-    ],
-    "tzatziki": [
-      "Category:Tzatziki",
-      "tzatziki"
-    ],
-    "tabbule": [
-      "Category:Tabbouleh",
-      "tabbouleh"
-    ],
-    "falafel": [
-      "Category:Falafel",
-      "falafel"
-    ],
-    "mujaddara": [
-      "mujaddara",
-      "mujadara",
-      "Category:Mujaddara"
-    ],
-    "mercimek-corbasi": [
-      "mercimek",
-      "Category:Lentil soups"
-    ],
-    "menemen": [
-      "Category:Menemen (food)",
-      "menemen egg tomato"
-    ],
-    "couscous-alle-verdure": [
-      "couscous vegetables",
-      "Category:Couscous"
-    ],
-    "te-alla-menta": [
-      "moroccan mint tea",
-      "Category:Maghrebi mint tea"
-    ],
-    "dal-tadka": [
-      "dal tadka",
-      "Category:Dal"
-    ],
-    "chana-masala": [
-      "Category:Chana masala",
-      "chana masala"
-    ],
-    "lassi-al-mango": [
-      "Category:Mango lassi"
-    ],
-    "chapati": [
-      "Category:Chapati",
-      "chapati"
-    ],
-    "fanqie-chao-jidan": [
-      "tomato scrambled eggs chinese",
-      "Category:Stir-fried tomato and scrambled eggs",
-      "番茄炒蛋"
-    ],
-    "dan-chao-fan": [
-      "Category:Yangzhou fried rice",
-      "egg fried rice"
-    ],
-    "pai-huanggua": [
-      "拍黄瓜",
-      "smashed cucumber",
-      "cucumber salad chinese garlic"
-    ],
-    "misoshiru": [
-      "Category:Miso soup",
-      "miso soup"
-    ],
-    "oyakodon": [
-      "Category:Oyakodon",
-      "oyakodon"
-    ],
-    "bibimbap": [
-      "Category:Bibimbap",
-      "bibimbap"
-    ],
-    "pico-de-gallo": [
-      "Category:Pico de gallo",
-      "pico de gallo"
-    ],
-    "misir-wat": [
-      "misir wat",
-      "injera lentils",
-      "Category:Wat (food)"
-    ],
-    "gulyas": [
-      "Category:Goulash soup",
-      "gulyásleves",
-      "goulash soup"
-    ],
-    "scones": [
-      "Category:Scones",
-      "scones"
-    ],
-    "pao-de-queijo": [
-      "Category:Pão de queijo",
-      "pão de queijo"
-    ]
-  },
-  "scarica": {}
+  "cerca": {},
+  "scarica": {
+    "risotto-allo-zafferano": "File:Risotto alla Milanese.JPG",
+    "pasta-e-fagioli": "File:Pasta e fagioli cannellini.jpg",
+    "crema-pasticcera": "File:Pastry cream.jpg",
+    "soupe-a-l-oignon": "File:Soupe à l'oignon.jpg",
+    "limonata-alla-menta": "File:Mint lemonade (Homemade).jpg",
+    "shakshuka": "File:Shakshuka by Calliopejen1.jpg",
+    "raita-di-cetriolo": "File:Kheere Ka Raita.JPG",
+    "palak-paneer": "File:Palak Paneer (Cottage cheese in spinach gravy).jpg",
+    "gaeng-khiao-wan": "File:Thai green chicken curry and roti.jpg",
+    "goi-cuon": "File:Gỏi cuốn.jpg",
+    "guacamole": "File:El tango guacamole.jpg",
+    "jollof-rice": "File:Jollof (Jollof- Rice).jpg",
+    "pancakes": "File:Blueberry Pancake - Nowhere Man 2025-07-10.jpg",
+    "quinoa-con-verdure": "File:Summer Quinoa Salad (Vegan) (7475479352).jpg",
+    "spaghetti-aglio-olio": "File:Spaghetti aglio e olio KB.jpg",
+    "minestrone-di-verdure": "File:Homemade minestrone.jpg",
+    "parmigiana-di-melanzane": "File:Parmigiana di melanzane.jpg",
+    "pesto-di-basilico": "File:Pesto alla genovese.jpg",
+    "pollo-alla-cacciatora": "File:Flickr preppybyday 4618397089--Chicken cacciatore.jpg",
+    "panna-cotta-ai-frutti": "File:Panacota Il Buco Sabadell.JPG",
+    "gazpacho-andaluz": "File:Gazpacho - La Ola.JPG",
+    "gambas-al-ajillo": "File:2014-07-11 23-57-48 - Benidorm - 50711441746.jpg",
+    "ratatouille": "File:Ratatouille mit Hüttenkäse.jpg",
+    "crepes-dolci": "File:Crepe au beurre.JPG",
+    "insalata-greca": "File:Horiatiki salad.jpg",
+    "tzatziki": "File:Tzatziki01.jpg",
+    "tabbule": "File:Flickr - cyclonebill - Tabbouleh.jpg",
+    "falafel": "File:Falafel - Spain.JPG",
+    "mujaddara": "File:Mujaddara.jpg",
+    "mercimek-corbasi": "File:Mercimek in çanak.jpg",
+    "menemen": "File:Menemen in a sahan.jpg",
+    "couscous-alle-verdure": "File:Liat Portal for Foodie Disorder - Algerian Couscous with Vegetables.jpg",
+    "te-alla-menta": "File:Mint tea, Marrakesh.jpg",
+    "dal-tadka": "File:CLIMG 20150614 222039.jpg",
+    "chana-masala": "File:Chana masala.jpg",
+    "chapati": "File:Chappathi - ചപ്പാത്തി.JPG",
+    "fanqie-chao-jidan": "File:Hunan cuisine, stir-fried tomato with eggs.jpg",
+    "pai-huanggua": "File:Кинеска салата со краставица и лук.jpg",
+    "oyakodon": "File:Oyakodon 003.jpg",
+    "bibimbap": "File:Bibimbap 3.jpg",
+    "pico-de-gallo": "File:Mmm... Pico de Gallo (5923456035).jpg",
+    "scones": "File:Baking (9677274995).jpg",
+    "pao-de-queijo": "File:Cheesebread.jpg"
+  }
 }

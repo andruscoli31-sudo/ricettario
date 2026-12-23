@@ -71,7 +71,8 @@ if (process.argv[2] === 'cerca') {
 } else {
   for (const [ricetta, titolo] of Object.entries(richieste.scarica)) {
     const [f] = await interroga({ titles: titolo }, 1600)
-    if (!f || !LICENZE.test(f.licenza)) throw new Error(`${ricetta}: licenza non ammessa o file assente`)
+    if (!f || !LICENZE.test(f.licenza)) { console.log(`${ricetta}: licenza non ammessa o file assente`); continue }
+    console.log(ricetta, f.licenza)
     writeFileSync(join(USCITA, `${ricetta}.jpg`), Buffer.from(await (await prendi(f.miniatura)).arrayBuffer()))
     elenco[ricetta] = f
   }
